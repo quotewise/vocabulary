@@ -1,0 +1,2929 @@
+{
+  "name": "The Quote Vocabulary",
+  "description": "Words for finding, checking and using quotations: what each one means, and how to tell it from the words it gets confused with. A label on a quote is a claim by whoever shows it. These definitions are a standard to hold that claim to, on Quotewise or anywhere else.",
+  "version": "1.0.0",
+  "released": "2026-12-31",
+  "url": "https://quotewise.io/vocabulary/",
+  "repository": "https://github.com/quotewise/vocabulary",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "reuse": "Use these terms freely. If you reuse our wording, credit us; if you adapt it, share it under the same license.",
+  "credit_line": "\"The Quote Vocabulary\" by Quotewise, https://quotewise.io/vocabulary/, CC BY-SA 4.0",
+  "groups": [
+    {
+      "id": "attribution-types",
+      "name": "Attribution types",
+      "description": "What the evidence says about the person credited. Each quote gets one."
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence and sources",
+      "description": "What you found, and what it is worth."
+    },
+    {
+      "id": "wording",
+      "name": "Wording",
+      "description": "How the words compare with the words in the source."
+    },
+    {
+      "id": "people",
+      "name": "People and origins",
+      "description": "Who the words come from, and who passed them on."
+    },
+    {
+      "id": "errors",
+      "name": "How errors spread",
+      "description": "Named patterns that put the wrong name or wording on a line."
+    },
+    {
+      "id": "usage",
+      "name": "Using a quote",
+      "description": "The job a quote does in a piece of writing, and how to credit it."
+    }
+  ],
+  "chooser": [
+    {
+      "id": "checked",
+      "question": "Has anyone checked the evidence for this quote? A name beside it on a page or a post does not count.",
+      "answers": [
+        {
+          "answer": "No, or you cannot tell",
+          "term": "unchecked"
+        },
+        {
+          "answer": "Yes",
+          "question": "saying"
+        }
+      ]
+    },
+    {
+      "id": "saying",
+      "question": "Is it a proverb or folk saying credited to a people, a tradition or no one, rather than to a named person?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "term": "traditional"
+        },
+        {
+          "answer": "No",
+          "question": "ruled-out"
+        }
+      ]
+    },
+    {
+      "id": "ruled-out",
+      "question": "Does positive evidence rule out the named speaker as the origin? A search that found nothing does not.",
+      "answers": [
+        {
+          "answer": "Yes",
+          "question": "true-source"
+        },
+        {
+          "answer": "No",
+          "question": "rivals"
+        }
+      ]
+    },
+    {
+      "id": "true-source",
+      "question": "Is the true source identified: another speaker, or an earlier print that names no one?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "question": "made-famous"
+        },
+        {
+          "answer": "No",
+          "question": "online"
+        }
+      ]
+    },
+    {
+      "id": "made-famous",
+      "question": "Did the named speaker really say or write the line, and make it famous?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "term": "popularized"
+        },
+        {
+          "answer": "No",
+          "term": "misattribution"
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "question": "Does it look like a social-media-era fabrication: no trace before about 2008, and found only on quote sites and social posts?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "term": "digital-apocrypha"
+        },
+        {
+          "answer": "No",
+          "term": "apocryphal"
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "question": "Does evidence support two or more named speakers, with none ruled out?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "term": "disputed"
+        },
+        {
+          "answer": "No",
+          "question": "primary"
+        }
+      ]
+    },
+    {
+      "id": "primary",
+      "question": "Is a primary source documented for these words, or for the original words behind them?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "question": "wording"
+        },
+        {
+          "answer": "No",
+          "term": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "wording",
+      "question": "How does the wording compare with that source?",
+      "answers": [
+        {
+          "answer": "The same words",
+          "term": "direct"
+        },
+        {
+          "answer": "The same meaning in other words",
+          "term": "paraphrased"
+        },
+        {
+          "answer": "Their words, joined from separate documented statements",
+          "term": "composite"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "id": "direct",
+      "term": "Direct",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "they really said it",
+        "confirmed quote",
+        "it's in their book",
+        "there is a recording"
+      ],
+      "definition": "A primary source is documented for these words in the named speaker's name: a book, letter, recording, transcript or post of their own. The label says the source is identified. It does not say that whoever shows the label has read it.",
+      "tests": [
+        {
+          "versus": "attributed",
+          "how_to_tell": "Can you name the work and where the line appears in it? If yes, direct. If all you have is other people crediting the speaker, attributed."
+        },
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Compare the wording with the source. Direct keeps the words; paraphrased keeps only the meaning."
+        },
+        {
+          "versus": "verbatim",
+          "how_to_tell": "Verbatim is about the wording. Direct is about the source. A verbatim copy of a website is not direct."
+        }
+      ],
+      "tell_user": "Name the source, the year and the place in it. If you have not seen the source yourself, say who reported it.",
+      "example": {
+        "text": "Time you enjoy wasting is not wasted time.",
+        "credited_to": "Marthe Troly-Curtin",
+        "why": "The words are printed on page 256 of her novel Phrynette Married (1912). The line is often credited to Bertrand Russell or John Lennon.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Time You Enjoy Wasting Is Not Wasted Time",
+            "url": "https://quoteinvestigator.com/2010/06/11/time-you-enjoy/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/vu7dw2/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "DIRECT"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "The types answer one question, what the evidence says about the speaker, and follow the attribution whitepaper by Quotewise. \"Direct\" is an ordinary word, and we know of no single origin for this use.",
+          "url": "https://quotewise.io/about/methodology/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "attributed",
+      "term": "Attributed",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "everyone says they said it",
+        "credited to",
+        "no source found",
+        "can't find where they said it"
+      ],
+      "definition": "One speaker is credited, but only on indirect or secondary evidence. No primary source is documented, and nothing rules the speaker out.",
+      "tests": [
+        {
+          "versus": "direct",
+          "how_to_tell": "Direct needs a documented primary source. Many sites repeating the credit do not add up to one."
+        },
+        {
+          "versus": "disputed",
+          "how_to_tell": "Disputed needs evidence for a second named speaker. Doubt about the only speaker is not enough."
+        },
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Apocryphal needs evidence against the speaker. A search that found nothing is not evidence against."
+        },
+        {
+          "versus": "unchecked",
+          "how_to_tell": "Attributed is a finding: someone looked at the evidence. Unchecked means no one has."
+        }
+      ],
+      "tell_user": "Say \"attributed to\", and say that no primary source is documented. If you searched, say where.",
+      "example": {
+        "text": "I often quote myself. It adds spice to my conversation.",
+        "credited_to": "George Bernard Shaw",
+        "why": "Reader's Digest printed it under Shaw's name in June 1943, during his lifetime, with no source. It has not been found in his own work, and nothing rules him out.",
+        "sources": [
+          {
+            "title": "Quote Investigator: I Often Quote Myself",
+            "url": "https://quoteinvestigator.com/2020/08/05/spice/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/vdgnjq/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "ATTRIBUTED"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Simple English Wikiquote needs only that \"many people believe\" the quote is from that person. Here, someone must have looked at the evidence.",
+      "footnotes": [
+        {
+          "text": "English Wikiquote uses the word in the same way: \"Quotes sourced to a reputable secondary publication but not to an original work appear in an 'Attributed' section.\"",
+          "url": "https://en.wikiquote.org/wiki/Wikiquote:Sourced_and_Unsourced_sections"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "popularized",
+      "term": "Popularized",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "they made it famous",
+        "they were quoting someone else",
+        "they said it but didn't come up with it"
+      ],
+      "definition": "The named speaker really said or wrote the line and made it famous, but someone else said it first, and that earlier source is identified.",
+      "tests": [
+        {
+          "versus": "misattribution",
+          "how_to_tell": "Did the named speaker ever use the line? If yes, and their use made it famous, popularized. If they never used it, misattribution."
+        },
+        {
+          "versus": "direct",
+          "how_to_tell": "Direct credits the origin. Popularized credits the person who spread it and names the origin separately."
+        }
+      ],
+      "tell_user": "Give both names: who said it first, and who made it famous.",
+      "example": {
+        "text": "We are the ones we have been waiting for.",
+        "credited_to": "Alice Walker",
+        "why": "Walker made the line the title of a book, and says in it that the poet June Jordan wrote it. The line ends Jordan's \"Poem for South African Women.\"",
+        "sources": [
+          {
+            "title": "Alice Walker, excerpt from We Are the Ones We Have Been Waiting For",
+            "url": "https://www.feminist.com/resources/artspeech/genwom/wearetheones.html"
+          },
+          {
+            "title": "June Jordan, Poem for South African Women",
+            "url": "https://www.junejordan.net/poem-for-south-african-women.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/a7uybf/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "POPULARIZED"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "paraphrased",
+      "term": "Paraphrased",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "not their exact words",
+        "they said something like it",
+        "a cleaned-up version",
+        "a summary in quotation marks"
+      ],
+      "definition": "The meaning is the named speaker's and the wording is not. The original statement is documented, and this version changes its words.",
+      "tests": [
+        {
+          "versus": "composite",
+          "how_to_tell": "Composite keeps the speaker's words and changes how they are joined. Paraphrased changes the words."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "A variant is another wording of the same line. Paraphrased is the verdict that this wording is not what the credited speaker said."
+        },
+        {
+          "versus": "excerpt",
+          "how_to_tell": "An excerpt is shorter but keeps the words. A paraphrase replaces them."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "If the speaker's own work documents the thought, a rewording is paraphrased, whoever reworded it. If the thought is someone else's, misattribution."
+        }
+      ],
+      "tell_user": "Take off the quotation marks or give the original wording, and link to the original.",
+      "example": {
+        "text": "History will be kind to me for I intend to write it.",
+        "credited_to": "Winston Churchill",
+        "why": "What he told the House of Commons on January 23, 1948 was that it would be better \"to leave the past to history, especially as I propose to write that history myself.\"",
+        "sources": [
+          {
+            "title": "Hansard, January 23, 1948",
+            "url": "https://api.parliament.uk/historic-hansard/commons/1948/jan/23/foreign-affairs"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/wuia57/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "PARAPHRASED"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"paraphrase\": \"a restatement of a text, passage, or work giving the meaning in another form\".",
+          "url": "https://www.merriam-webster.com/dictionary/paraphrase"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "composite",
+      "term": "Composite",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "stitched from two speeches",
+        "parts of different quotes joined together",
+        "spliced quote",
+        "two quotes merged into one"
+      ],
+      "definition": "The words are the named speaker's own, but they were joined from separate statements into one the speaker never made as a whole. Each part is documented.",
+      "tests": [
+        {
+          "versus": "elision",
+          "how_to_tell": "An elision cuts one continuous passage, keeps its order and marks the cut. A composite joins separate statements and usually hides the join."
+        },
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Ask what is wrong with the line. If it is the join, it is composite, even if a few words were trimmed. If the words were replaced, it is paraphrased."
+        },
+        {
+          "versus": "direct",
+          "how_to_tell": "Each part may be direct. The assembled line is not."
+        }
+      ],
+      "tell_user": "Say that the line was assembled, and give each part with its own source.",
+      "example": {
+        "text": "Thank God, I have done my duty. Kiss me, Hardy.",
+        "credited_to": "Horatio Nelson",
+        "why": "His surgeon recorded both. \"Kiss me, Hardy\" came first. After Hardy kissed him, Nelson said: \"Now I am satisfied. Thank God, I have done my duty.\" The familiar line joins the two in the wrong order.",
+        "sources": [
+          {
+            "title": "William Beatty, Authentic Narrative of the Death of Lord Nelson (1807)",
+            "url": "https://en.wikisource.org/wiki/Authentic_Narrative_of_the_Death_of_Lord_Nelson"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/ga6q2t/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "COMPOSITE"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Walter Kaufmann used \"composite quotations\" for the practice in \"The Hegel Myth and Its Method\": \"Sentences are picked out of various contexts, often out of different books, and arranged so that they seem more or less continuous\". It is the earliest use we found, not a proven first.",
+          "url": "https://jstor.org/stable/10.2307/2181420"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "disputed",
+      "term": "Disputed",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "two people get credit for it",
+        "nobody agrees who said it",
+        "both claim it"
+      ],
+      "definition": "Evidence supports two or more named speakers, and rules none of them out.",
+      "tests": [
+        {
+          "versus": "attributed",
+          "how_to_tell": "Count the speakers the evidence supports. One, attributed. Two or more, disputed."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "If the evidence rules out every speaker but one, the question is settled and the losing credits are misattributions."
+        },
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Being credited to several names is not enough. If the evidence rules the speaker out and supports no one else, it is apocryphal."
+        }
+      ],
+      "tell_user": "Name each speaker and the evidence for each. Do not pick one.",
+      "example": {
+        "text": "How can they tell?",
+        "credited_to": "Dorothy Parker and Wilson Mizner",
+        "why": "The remark answers the news that Calvin Coolidge was dead. A 1936 book gives it to Parker and a 1938 Esquire article gives it to Mizner. Parker has the stronger case, but both may have said it.",
+        "sources": [
+          {
+            "title": "Quote Investigator: He Is Dead. How Can They Tell?",
+            "url": "https://quoteinvestigator.com/2014/07/04/silent/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/hw6zv9/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "DISPUTED"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known. We found no published definition for quotations.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "apocryphal",
+      "term": "Apocryphal",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "they never said it",
+        "a legend",
+        "too good to be true",
+        "probably made up long ago"
+      ],
+      "definition": "Positive evidence rules out the named speaker, no true source has been identified, and the line does not show the pattern of a social-media-era fabrication.",
+      "tests": [
+        {
+          "versus": "attributed",
+          "how_to_tell": "Ask what counts against the speaker: an anachronism, a denial, a first appearance long after their death. If the only answer is \"we could not find it\", or the line was first printed soon after they died, attributed."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "If you can point to the true source, misattribution. If you cannot, apocryphal."
+        },
+        {
+          "versus": "digital-apocrypha",
+          "how_to_tell": "Look at the trail. A line in print or in talk before social media is apocryphal. One with no trace before about 2008 is digital apocrypha."
+        }
+      ],
+      "tell_user": "Say that the evidence is against this person having said it, give that evidence, and say that the true source is unknown.",
+      "example": {
+        "text": "The hottest places in hell are reserved for those who, in times of great moral crisis, maintain their neutrality.",
+        "credited_to": "Dante Alighieri",
+        "why": "The line is not in the Inferno, and it contradicts the poem, which does not put the neutral in the hottest place. It seems to have grown out of a misreading of Dante, and no one person is known to have written it.",
+        "sources": [
+          {
+            "title": "Quote Investigator: The Hottest Places in Hell",
+            "url": "https://quoteinvestigator.com/2015/01/14/hottest/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/d58czi/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "APOCRYPHAL"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be evidence against the speaker, and no known true source.",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"apocryphal\", sense 1: \"of doubtful authenticity : spurious\".",
+          "url": "https://www.merriam-webster.com/dictionary/apocryphal"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "digital-apocrypha",
+      "term": "Digital apocrypha",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "an internet fake",
+        "a made-up meme quote",
+        "only on quote sites"
+      ],
+      "definition": "A line made in the social-media era and attached to a famous name. Positive evidence rules out the named speaker, the true author is unknown, there is no trace of the line before about 2008, and it is found only on quote sites and social posts.",
+      "tests": [
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Both have an unknown true source. Digital apocrypha also has a datable beginning online."
+        },
+        {
+          "versus": "attributed",
+          "how_to_tell": "Finding a line only on quote sites is a warning, not proof. You also need evidence against the speaker, such as a first appearance long after their death."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "If the real author is found, the line becomes a misattribution."
+        }
+      ],
+      "tell_user": "Say that the line appears to have started online, give the earliest appearance you found, and do not credit the famous name.",
+      "example": {
+        "text": "The only thing you absolutely have to know is the location of the library.",
+        "credited_to": "Albert Einstein",
+        "why": "The oldest appearance Quotewise has found is a social media post from November 2010, 55 years after Einstein died. It is not in the standard collections of his quotations.",
+        "sources": [
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/n8c3wu/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "DIGITAL_APOCRYPHA"
+      ],
+      "quotewise_term": true,
+      "other_usage": "Scholars of games and online fiction have used the phrase for stories outside an official canon. That is a different meaning.",
+      "footnotes": [
+        {
+          "text": "We found no earlier source for the term in this sense.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "misattribution",
+      "term": "Misattribution",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "wrong person credited",
+        "misattributed",
+        "someone else said it",
+        "that wasn't Einstein"
+      ],
+      "definition": "Positive evidence rules out the named speaker, and the true source is identified: another speaker, or an earlier print that names no one.",
+      "tests": [
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Misattribution is the stronger claim. You must be able to point to the true source."
+        },
+        {
+          "versus": "popularized",
+          "how_to_tell": "Check whether the named speaker ever used the line. If they did and made it famous, popularized."
+        },
+        {
+          "versus": "disputed",
+          "how_to_tell": "If the evidence still supports the named speaker as well as someone else, disputed."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "A misattribution has the wrong person. A misquotation has the wrong words."
+        }
+      ],
+      "tell_user": "Lead with the true source, then say who usually gets the credit.",
+      "example": {
+        "text": "Only the dead have seen the end of war.",
+        "credited_to": "Plato",
+        "why": "The philosopher George Santayana wrote it in Soliloquies in England (1922). It is not in Plato's works. General Douglas MacArthur credited it to Plato in a 1962 speech.",
+        "sources": [
+          {
+            "title": "Plato and his dialogues: frequently asked questions",
+            "url": "https://plato-dialogues.org/faq/faq008.htm"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/y3k9xp/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "MISATTRIBUTION",
+        "misattributed"
+      ],
+      "quotewise_term": false,
+      "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds for listing a quote as misattributed, and does not require the true source. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"misattribute\": \"to attribute wrongly\".",
+          "url": "https://www.merriam-webster.com/dictionary/misattribute"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "traditional",
+      "term": "Traditional",
+      "group": "attribution-types",
+      "everyday_phrases": [
+        "it's an old saying",
+        "a proverb",
+        "folk wisdom",
+        "nobody in particular said it"
+      ],
+      "definition": "The line is a proverb or folk saying credited to a people, a tradition or no one. No individual author is expected.",
+      "tests": [
+        {
+          "versus": "anonymous",
+          "how_to_tell": "An anonymous line had an author whose name is lost. A traditional line belongs to a culture."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "A proverb credited to a named person is not traditional under that name. If the proverb is documented first, that credit is a misattribution."
+        }
+      ],
+      "tell_user": "Credit the tradition, such as \"Danish proverb\", only if a source for that tradition is on record. Otherwise say \"proverb\".",
+      "example": {
+        "text": "Call on God, but row away from the rocks.",
+        "credited_to": "Indian proverb",
+        "why": "Proverb collections list it as an Indian saying, and no author is expected.",
+        "sources": [
+          {
+            "title": "The Matti Kuusi database of proverbs",
+            "url": "https://mattikuusiproverbtypology.fi/m6books/m6books-rp-288"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/vkv6se/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "TRADITIONAL"
+      ],
+      "quotewise_term": false,
+      "other_usage": "The folklorist Archer Taylor held that the definition of a proverb is \"too difficult to repay the undertaking\". This entry defines a label for credit, not the proverb itself.",
+      "footnotes": [
+        {
+          "text": "Wolfgang Mieder (1985) calls a proverb \"a short, generally known sentence of the folk\" that is \"handed down from generation to generation\". Read as quoted by Damien Villers in Proverbium.",
+          "url": "https://naklada.ffos.hr/casopisi/index.php/proverbium/article/download/556/699"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "unchecked",
+      "term": "Unchecked",
+      "group": "evidence",
+      "everyday_phrases": [
+        "I copied it from a website",
+        "haven't looked it up",
+        "found it online",
+        "no idea if it's real"
+      ],
+      "definition": "Whoever presents the quote has not looked at the evidence for it. Unchecked describes the research, not the quote, so it is not an attribution type.",
+      "tests": [
+        {
+          "versus": "attributed",
+          "how_to_tell": "Attributed says someone looked and found only indirect evidence. Unchecked says no one looked. Seeing a name beside the quote on a page or a post is not looking."
+        },
+        {
+          "versus": "not-traced",
+          "how_to_tell": "Not traced means a search was made and found nothing. Unchecked means there was no search."
+        }
+      ],
+      "tell_user": "Say that you have not checked it. Do not turn a site's label into your own finding.",
+      "example": {
+        "text": "What you seek is seeking you.",
+        "credited_to": "Rumi",
+        "why": "This Goodreads page gives a name and no poem, translator or date. If you repeat the credit from there and look no further, what you have is unchecked.",
+        "sources": [
+          {
+            "title": "Goodreads: What you seek is seeking you",
+            "url": "https://www.goodreads.com/quotes/83089-what-you-seek-is-seeking-you"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "An ordinary word. Its use here as a declared research state is ours.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "primary-source",
+      "term": "Primary source",
+      "group": "evidence",
+      "everyday_phrases": [
+        "the original",
+        "where they actually said it",
+        "first-hand source"
+      ],
+      "definition": "The work, recording, manuscript or post in which the speaker's words appear first-hand. A scan or a facsimile of it counts.",
+      "tests": [
+        {
+          "versus": "secondary-source",
+          "how_to_tell": "Is this the place where the speaker said it, or a report that they said it? A biography that quotes a letter is secondary; the letter is primary."
+        },
+        {
+          "versus": "earliest-known-appearance",
+          "how_to_tell": "The earliest appearance you can find may be a newspaper report. It is early, but it is not primary unless the words are first-hand there."
+        }
+      ],
+      "tell_user": "Give the work, the year and the page or timestamp, so that someone else can check it.",
+      "example": {
+        "text": "I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman.",
+        "credited_to": "Virginia Woolf",
+        "why": "The primary source is page 74 of her own book.",
+        "sources": [
+          {
+            "title": "Virginia Woolf, A Room of One's Own (1929), page 74",
+            "url": "https://en.wikisource.org/wiki/Page:A_Room_of_One%27s_Own_(Hogarth_1929).djvu/78"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/s5teaz/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "primary_source"
+      ],
+      "quotewise_term": false,
+      "other_usage": "The W3C's PROV standard asks for knowledge recorded at the time, \"without benefit from hindsight\". Archivists also accept an eyewitness's later recollection, and so does this entry when the speaker is the eyewitness.",
+      "footnotes": [
+        {
+          "text": "Society of American Archivists, Dictionary of Archives Terminology, \"primary source\": \"material that contains firsthand accounts of events and that was created contemporaneous to those events or later recalled by an eyewitness\".",
+          "url": "https://dictionary.archivists.org/entry/primary-source.html"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "secondary-source",
+      "term": "Secondary source",
+      "group": "evidence",
+      "everyday_phrases": [
+        "someone quoting them",
+        "a book about them",
+        "a report of what they said"
+      ],
+      "definition": "A work that reports the speaker's words instead of carrying them first-hand, such as a biography, a news story or a dictionary of quotations.",
+      "tests": [
+        {
+          "versus": "primary-source",
+          "how_to_tell": "Ask whose work it is. If someone other than the speaker decided what to quote, it is usually secondary."
+        },
+        {
+          "versus": "quote-aggregator",
+          "how_to_tell": "A secondary source answers for its claims and usually cites them. An aggregator collects lines and cites nothing."
+        }
+      ],
+      "tell_user": "Name it as a report: \"quoted in\". Follow its citation to the primary source when it gives one.",
+      "example": {
+        "text": "Success is never final, failure is never fatal.",
+        "credited_to": "Winston Churchill",
+        "why": "A 1971 biography of the football coach Joe Paterno has him saying that Churchill said this. The book is a secondary source for Churchill's words, and no good evidence stands behind it.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Success Is Never Final",
+            "url": "https://quoteinvestigator.com/2013/09/03/success-final/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "corroborating"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Society of American Archivists, Dictionary of Archives Terminology, \"secondary source\".",
+          "url": "https://dictionary.archivists.org/entry/secondary-source.html"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "earliest-known-appearance",
+      "term": "Earliest known appearance",
+      "group": "evidence",
+      "everyday_phrases": [
+        "first time it was printed",
+        "how old is this quote",
+        "the first mention"
+      ],
+      "definition": "The oldest dated appearance of a line that anyone has found so far. It can always be replaced by an older one, which is called antedating.",
+      "tests": [
+        {
+          "versus": "primary-source",
+          "how_to_tell": "Earliest is about the date. Primary is about whose words the document carries."
+        },
+        {
+          "versus": "sighting",
+          "how_to_tell": "Every earliest known appearance is a sighting. Only one sighting at a time is the earliest."
+        }
+      ],
+      "tell_user": "Say \"earliest known\", never \"first\", and give the date and the place.",
+      "example": {
+        "text": "Insanity is doing the same thing over and over again and expecting different results.",
+        "credited_to": "Albert Einstein",
+        "why": "The earliest close match found so far is from 1981: a report about an Al-Anon meeting in The Knoxville News-Sentinel, October 11. Einstein died in 1955.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again",
+            "url": "https://quoteinvestigator.com/2017/03/23/same/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "earliest_known"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "The Oxford English Dictionary asks contributors for \"earlier (antedating) evidence\" of words. Quotation research uses the same method.",
+          "url": "https://www.oed.com/information/using-the-oed/contributing-to-the-oed/making-sure-your-contribution-to-the-oed-is-useful"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "corroborating-evidence",
+      "term": "Corroborating evidence",
+      "group": "evidence",
+      "everyday_phrases": [
+        "another source agrees",
+        "it backs it up",
+        "supporting evidence"
+      ],
+      "definition": "Independent evidence that supports the attribution without being the primary source.",
+      "tests": [
+        {
+          "versus": "primary-source",
+          "how_to_tell": "Corroboration supports a claim about the source. It does not replace the source."
+        },
+        {
+          "versus": "propagation-artifact",
+          "how_to_tell": "Ask where it got the line. Ten pages that copied one page are one witness, not ten."
+        }
+      ],
+      "tell_user": "Say how many independent sources agree, not how many pages repeat the line.",
+      "example": {
+        "text": "Okay, Houston, we've had a problem here.",
+        "credited_to": "Jack Swigert",
+        "why": "The recording of the Apollo 13 radio call is the primary source. Jim Lovell, who was aboard, later wrote that Swigert said it. His account is corroborating evidence.",
+        "sources": [
+          {
+            "title": "Wikipedia: Houston, we have a problem, quoting the transcript and Lovell",
+            "url": "https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/r7iv6f/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "corroborating"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"corroborate\": \"to support or help prove with evidence or authority\".",
+          "url": "https://www.merriam-webster.com/dictionary/corroborate"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "refuting-evidence",
+      "term": "Refuting evidence",
+      "group": "evidence",
+      "everyday_phrases": [
+        "proof they didn't say it",
+        "it can't be them",
+        "the dates don't work"
+      ],
+      "definition": "Evidence that counts against the named speaker: an anachronism, a denial by the speaker, a first appearance long after their death, or an earlier print that credits someone else or no one.",
+      "tests": [
+        {
+          "versus": "negative-search",
+          "how_to_tell": "Refuting evidence is something you found. A negative search is something you did not find."
+        },
+        {
+          "versus": "disputed",
+          "how_to_tell": "Evidence against one speaker is not evidence for another. Disputed needs support for two."
+        }
+      ],
+      "tell_user": "State the fact that counts against the speaker, with its date and source.",
+      "example": {
+        "text": "Don't walk in front of me…I may not follow. Don't walk behind me, I may not lead. Walk beside me…just be my friend.",
+        "credited_to": "Albert Camus",
+        "why": "The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
+            "url": "https://quoteinvestigator.com/2015/08/23/friend/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/udqpg9/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "refuting"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"refute\": \"to prove wrong by argument or evidence\".",
+          "url": "https://www.merriam-webster.com/dictionary/refute"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "negative-search",
+      "term": "Negative search",
+      "group": "evidence",
+      "everyday_phrases": [
+        "I looked and it isn't there",
+        "searched their works",
+        "no results"
+      ],
+      "definition": "A recorded search of a named collection that did not find the line. It says what was searched, how and when.",
+      "tests": [
+        {
+          "versus": "refuting-evidence",
+          "how_to_tell": "A negative search rules nothing out on its own, even when it covers the speaker's complete works. Letters get lost and words get spoken."
+        },
+        {
+          "versus": "not-traced",
+          "how_to_tell": "A negative search is one search. Not traced is the outcome after the reasonable searches are done."
+        }
+      ],
+      "tell_user": "Name what you searched. \"Not found in the Collected Works\" is useful; \"no evidence\" is not.",
+      "example": {
+        "text": "The most effective way to destroy people is to deny and obliterate their own understanding of their history.",
+        "credited_to": "George Orwell",
+        "why": "In June 2024 Snopes reported two searches: the Orwell Society's publicity officer searched the digitized Orwell library, and Snopes searched 1984. Neither found the line.",
+        "sources": [
+          {
+            "title": "Snopes: the Orwell quote about destroying people",
+            "url": "https://www.snopes.com/fact-check/george-orwell-destroying-people/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "negative_search"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Genealogists use the same term. Thomas W. Jones: \"A search that yields no useful evidence; compare with negative evidence\".",
+          "url": "https://familysearch.brightspotcdn.com/ef/f4/6f1e19da4506a2e177c6d22c1925/jones-indirectandnegative-rt.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "not-traced",
+      "term": "Researched and not traced",
+      "group": "evidence",
+      "everyday_phrases": [
+        "looked everywhere",
+        "source unknown after research",
+        "we tried"
+      ],
+      "definition": "Research was done and nothing was found that settles who said the line. It is a complete answer, and it reopens when new evidence arrives.",
+      "tests": [
+        {
+          "versus": "unchecked",
+          "how_to_tell": "Unchecked means nobody has looked."
+        },
+        {
+          "versus": "disputed",
+          "how_to_tell": "Disputed needs evidence for two speakers. Not traced has settled evidence for none."
+        },
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Not finding a line is not evidence that it is false. The attribution type stays attributed."
+        }
+      ],
+      "tell_user": "Say \"attributed to X; researched and not traced\", and list where you looked.",
+      "example": {
+        "text": "Man is a clever animal who behaves like an imbecile.",
+        "credited_to": "Albert Schweitzer",
+        "why": "Quotewise searched in December 2026 and found no work of Schweitzer's that contains it, and no evidence that anyone else said it. The quotation site WIST lists it only as attributed.",
+        "sources": [
+          {
+            "title": "WIST: Albert Schweitzer",
+            "url": "https://wist.info/author/schweitzer-albert/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/9mxpt9/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Our own phrase, from the Quotewise attribution methodology.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "propagation-artifact",
+      "term": "Propagation artifact",
+      "group": "evidence",
+      "everyday_phrases": [
+        "the page that spread it",
+        "where the mistake came from",
+        "a meme image"
+      ],
+      "definition": "A page, post, image or book that shows a wrong credit or wording spreading. It is evidence of how the error traveled, not of who said the line.",
+      "tests": [
+        {
+          "versus": "corroborating-evidence",
+          "how_to_tell": "If it copied the line from somewhere else and adds no evidence of its own, it is a propagation artifact."
+        },
+        {
+          "versus": "sighting",
+          "how_to_tell": "A propagation artifact is a sighting used for one purpose: to show how an error spread."
+        }
+      ],
+      "tell_user": "Use it to explain the mistake. Never count it as support.",
+      "example": {
+        "text": "I cannot believe that the purpose of life is to be happy.",
+        "credited_to": "Gary Keller",
+        "why": "The passage is Leo Rosten's. A Goodreads page shows it under Keller's name, which tells you how the wrong credit spreads and nothing about who wrote it.",
+        "sources": [
+          {
+            "title": "Goodreads: the passage under Gary Keller's name",
+            "url": "https://www.goodreads.com/quotes/6577656-i-cannot-believe-that-the-purpose-of-life-is-to"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/7n5mst/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "propagation_artifact"
+      ],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Our own phrase, from the Quotewise attribution methodology.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "warranted-relay",
+      "term": "Warranted relay",
+      "group": "evidence",
+      "everyday_phrases": [
+        "cited in",
+        "I haven't seen the original myself",
+        "a scholar says it's on page 7"
+      ],
+      "definition": "A citation taken from a named researcher or work that identifies the primary source, passed on by someone who has not seen that source. The researcher named is answerable for it.",
+      "tests": [
+        {
+          "versus": "primary-source",
+          "how_to_tell": "The primary source is the document. A warranted relay is a trustworthy report that the document says so."
+        },
+        {
+          "versus": "quote-aggregator",
+          "how_to_tell": "A relay is warranted only when it names a primary source that someone could check."
+        }
+      ],
+      "tell_user": "Cite both: the primary source, and \"as cited in\" the work where you found it.",
+      "example": {
+        "text": "Well-behaved women seldom make history.",
+        "credited_to": "Laurel Thatcher Ulrich",
+        "why": "Quote Investigator identifies the source as Ulrich's 1976 article in American Quarterly, volume 28, page 20. If you cite the article on that authority without reading it, say so.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Well-Behaved Women Seldom Make History",
+            "url": "https://quoteinvestigator.com/2012/11/03/well-behaved-women/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/uf8ec3/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "relayed"
+      ],
+      "quotewise_term": true,
+      "other_usage": "The Chicago Manual of Style writes \"quoted in\" where APA Style writes \"as cited in\".",
+      "footnotes": [
+        {
+          "text": "The name is ours. The practice is old: APA Style tells writers to name the primary source and write \"as cited in\" the work they used, and some citation guides mark an unseen source \"non vidi\" (not seen).",
+          "url": "https://apastyle.apa.org/style-grammar-guidelines/citations/secondary-sources"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "sighting",
+      "term": "Sighting",
+      "group": "evidence",
+      "everyday_phrases": [
+        "where I saw it",
+        "a place it appears",
+        "a mention"
+      ],
+      "definition": "One recorded appearance of a quote in one place: a page of a book, a post, a moment in a video, an inscription. A sighting records that the line was there. It does not say that the credit is right.",
+      "tests": [
+        {
+          "versus": "citation",
+          "how_to_tell": "A sighting is the appearance. A citation is a formatted reference to it."
+        },
+        {
+          "versus": "primary-source",
+          "how_to_tell": "Some sightings are primary sources. Most are not."
+        }
+      ],
+      "tell_user": "Give the place and the date you saw it, and keep an archived copy if it is online.",
+      "example": {
+        "text": "Don't walk in front of me — I may not follow; don't walk behind — I may not lead; walk beside me and just be my friend.",
+        "credited_to": "Albert Camus",
+        "why": "In December 1971 a Trenton newspaper described a sign with these words in a drug treatment center. That is a sighting: the words were there, under that name. Camus did not write them.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
+            "url": "https://quoteinvestigator.com/2015/08/23/friend/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "QuoteSighting"
+      ],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "An ordinary word. Its use for a recorded appearance of a quote is ours; we know of no earlier origin.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "compendium",
+      "term": "Compendium",
+      "group": "evidence",
+      "everyday_phrases": [
+        "a book of quotations",
+        "a quote book",
+        "a dictionary of quotations",
+        "an anthology"
+      ],
+      "definition": "A published collection of quotations chosen by an editor, such as a dictionary of quotations.",
+      "tests": [
+        {
+          "versus": "quote-aggregator",
+          "how_to_tell": "A compendium has an editor who chose the lines and can be named. The best ones cite a source for each."
+        },
+        {
+          "versus": "primary-source",
+          "how_to_tell": "A compendium reports what others said, so it is a secondary source for every line except its editor's own."
+        }
+      ],
+      "tell_user": "Cite the compendium as the place where you found the line, then follow its citation.",
+      "example": {
+        "text": "A dwarf standing on the shoulders of a giant may see farther than a giant himself.",
+        "credited_to": "Robert Burton",
+        "why": "Bartlett's Familiar Quotations prints the line and says where it comes from: The Anatomy of Melancholy, \"Democritus to the Reader.\"",
+        "sources": [
+          {
+            "title": "Bartlett's Familiar Quotations: Robert Burton",
+            "url": "https://www.bartleby.com/lit-hub/familiar-quotations/robert-burton-1577-1640-john-bartlett"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/cad4jf/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"compendium\", sense 2b: \"collection, compilation\".",
+          "url": "https://www.merriam-webster.com/dictionary/compendium"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "quote-aggregator",
+      "term": "Quote aggregator",
+      "group": "evidence",
+      "everyday_phrases": [
+        "a quote site",
+        "one of those quote websites",
+        "quotes with no source"
+      ],
+      "definition": "A site, app or account that collects quotations in bulk and usually gives a name with no source.",
+      "tests": [
+        {
+          "versus": "compendium",
+          "how_to_tell": "Ask who chose the lines and what each one cites. If the answers are \"nobody\" and \"nothing\", it is an aggregator."
+        },
+        {
+          "versus": "secondary-source",
+          "how_to_tell": "An aggregator's credit is a lead to check, not evidence."
+        }
+      ],
+      "tell_user": "Do not cite it as evidence. If it is all you have, call the quote unchecked.",
+      "example": {
+        "text": "Throw me to the wolves and I'll return leading the pack.",
+        "credited_to": "Unknown",
+        "why": "The Goodreads page has the line, the word \"Unknown\" and a count of likes. It has no source and names no editor.",
+        "sources": [
+          {
+            "title": "Goodreads: Throw me to the wolves",
+            "url": "https://www.goodreads.com/quotes/1290632-throw-me-to-the-wolves-i-ll-return-leading-the"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"aggregator\": \"someone or something that gathers together materials from a variety of sources\". Origin of the full phrase not known.",
+          "url": "https://www.merriam-webster.com/dictionary/aggregator"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "verbatim",
+      "term": "Verbatim",
+      "group": "wording",
+      "everyday_phrases": [
+        "word for word",
+        "exact words",
+        "the exact quote"
+      ],
+      "definition": "The wording matches the source being cited, word for word. Differences in spelling, punctuation or capitals that the citing style allows are not differences in wording.",
+      "tests": [
+        {
+          "versus": "direct",
+          "how_to_tell": "Verbatim compares two texts. Direct says that a primary source is documented."
+        },
+        {
+          "versus": "excerpt",
+          "how_to_tell": "A verbatim excerpt keeps every word it takes. It does not take every word."
+        }
+      ],
+      "tell_user": "Say what it matches: \"verbatim from the 1854 first edition\".",
+      "example": {
+        "text": "I have nothing to offer but blood, toil, tears and sweat.",
+        "credited_to": "Winston Churchill",
+        "why": "This matches the published text of his speech of May 13, 1940 word for word. The shorter \"blood, sweat and tears\" does not.",
+        "sources": [
+          {
+            "title": "International Churchill Society: Blood, Toil, Tears and Sweat",
+            "url": "https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/blood-toil-tears-and-sweat-2/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/c9ryx7/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "VERBATIM"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"verbatim\": \"in the exact words : word for word\".",
+          "url": "https://www.merriam-webster.com/dictionary/verbatim"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "misquotation",
+      "term": "Misquotation",
+      "group": "wording",
+      "everyday_phrases": [
+        "people get it wrong",
+        "that's not quite how it goes",
+        "the famous version is wrong"
+      ],
+      "definition": "A wording that is passed around as someone's exact words when the documented words are different.",
+      "tests": [
+        {
+          "versus": "misattribution",
+          "how_to_tell": "Right person, wrong words: misquotation. Wrong person: misattribution."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "A variant is any other wording, and it may be the speaker's own. A misquotation is presented as exact and is not."
+        },
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Misquotation names the mistake. Paraphrased is the attribution type for the line that results, when it keeps the speaker's meaning."
+        }
+      ],
+      "tell_user": "Give the documented wording first, then the popular one.",
+      "example": {
+        "text": "Houston, we have a problem.",
+        "credited_to": "Jim Lovell",
+        "why": "The crew of Apollo 13 said \"we've had a problem.\" The present tense comes from the 1995 film.",
+        "sources": [
+          {
+            "title": "NASA: Houston, We've Had a Problem",
+            "url": "https://www.nasa.gov/history/houston-weve-had-a-problem/"
+          },
+          {
+            "title": "Wikipedia: Houston, we have a problem",
+            "url": "https://en.wikipedia.org/wiki/Houston,_we_have_a_problem"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"misquotation\": \"the act or an instance of quoting something or someone incorrectly\".",
+          "url": "https://www.merriam-webster.com/dictionary/misquotation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "variant",
+      "term": "Variant",
+      "group": "wording",
+      "everyday_phrases": [
+        "another version",
+        "worded slightly differently",
+        "the same quote with small changes"
+      ],
+      "definition": "Another wording of the same line.",
+      "tests": [
+        {
+          "versus": "revision",
+          "how_to_tell": "If the speaker or their editor changed it on purpose, it is a revision. If you do not know why it differs, call it a variant."
+        },
+        {
+          "versus": "canonical-wording",
+          "how_to_tell": "The canonical wording is the one chosen as the reference. Every other wording is a variant of it."
+        },
+        {
+          "versus": "translation",
+          "how_to_tell": "A variant is in the same language. A translation is not."
+        }
+      ],
+      "tell_user": "Say which wording you are using and where it comes from.",
+      "example": {
+        "text": "That's one small step for man, one giant leap for mankind.",
+        "credited_to": "Neil Armstrong",
+        "why": "This is what listeners heard. Armstrong said he meant \"one small step for a man.\" The two wordings are variants of one line.",
+        "sources": [
+          {
+            "title": "Apollo 11 Lunar Surface Journal: One Small Step",
+            "url": "https://apollojournals.org/alsj/a11/a11.step.html"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "variant"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Merriam-Webster describes a variant as varying from a standard form. Textual editors use it for any difference between texts, as this entry does.",
+      "footnotes": [
+        {
+          "text": "Modern Language Association, Guidelines for Editors of Scholarly Editions, glossary, \"variants\": \"Textual differences between two or more texts.\"",
+          "url": "https://www.mla.org/Resources/Guidelines-and-Data/Reports-and-Professional-Guidelines/Guidelines-for-Editors-of-Scholarly-Editions"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "excerpt",
+      "term": "Excerpt",
+      "group": "wording",
+      "everyday_phrases": [
+        "part of a longer quote",
+        "just the famous bit",
+        "a piece of the passage"
+      ],
+      "definition": "A part taken from one longer passage, with its words unchanged.",
+      "tests": [
+        {
+          "versus": "elision",
+          "how_to_tell": "An excerpt takes a piece. An elision is a cut inside the piece."
+        },
+        {
+          "versus": "composite",
+          "how_to_tell": "An excerpt comes from one passage. A composite joins several."
+        }
+      ],
+      "tell_user": "Check that the part means the same alone as it does in the passage, and link to the whole passage if you can.",
+      "example": {
+        "text": "When a man is tired of London, he is tired of life.",
+        "credited_to": "Samuel Johnson",
+        "why": "It is the middle of a longer sentence: \"No, Sir, when a man is tired of London, he is tired of life; for there is in London all that life can afford.\"",
+        "sources": [
+          {
+            "title": "James Boswell, The Life of Samuel Johnson (1791)",
+            "url": "https://www.gutenberg.org/files/1564/1564-h/1564-h.htm"
+          },
+          {
+            "title": "The full passage on Quotewise",
+            "url": "https://quotewise.io/q/inq3zu/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "excerpt_of"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Merriam-Webster does not require the words to be unchanged. Archivists do, and so does this entry.",
+      "footnotes": [
+        {
+          "text": "Society of American Archivists, Dictionary of Archives Terminology, \"excerpt\": \"A portion of a larger work reproduced without change to the content.\"",
+          "url": "https://dictionary.archivists.org/entry/excerpt.html"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "elision",
+      "term": "Elision",
+      "group": "wording",
+      "everyday_phrases": [
+        "the dot dot dot",
+        "words left out",
+        "shortened with an ellipsis"
+      ],
+      "definition": "Words left out from inside a quoted passage, with the cut marked, usually by an ellipsis.",
+      "tests": [
+        {
+          "versus": "composite",
+          "how_to_tell": "An elision stays within one continuous passage and in its original order. If the pieces come from different statements, it is a composite."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "A marked cut that keeps the meaning is fair. An unmarked cut, or one that changes the meaning, is a misquotation."
+        }
+      ],
+      "tell_user": "Mark every cut, and never cut a word that changes the meaning, such as \"not\".",
+      "example": {
+        "text": "No man is an island, entire of itself . . . any man's death diminishes me, because I am involved in mankind.",
+        "credited_to": "John Donne",
+        "why": "Both parts come from one passage, in their original order. The dots mark the lines about the clod and the promontory that were left out.",
+        "sources": [
+          {
+            "title": "The New York Times review of For Whom the Bell Tolls, October 20, 1940",
+            "url": "https://www.nytimes.com/1940/10/20/archives/the-new-novel-by-hemingway-for-whom-the-bell-tolls-is-the-best-book.html"
+          },
+          {
+            "title": "The full passage on Quotewise",
+            "url": "https://quotewise.io/q/43hb2b/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"elision\", sense 2: \"the act or an instance of omitting something\".",
+          "url": "https://www.merriam-webster.com/dictionary/elision"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "translation",
+      "term": "Translation",
+      "group": "wording",
+      "everyday_phrases": [
+        "it was said in another language",
+        "the English version",
+        "what does the original say"
+      ],
+      "definition": "The line in a language other than the one it was said or written in. The words belong to the translator, and the thought to the speaker.",
+      "tests": [
+        {
+          "versus": "literal-translation",
+          "how_to_tell": "Most published translations aim to read well. A literal translation follows the original word by word."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "Two translations of one line are not variants of each other. Each is a translation of the original."
+        }
+      ],
+      "tell_user": "Name the translator, and give the original wording if you have it.",
+      "example": {
+        "text": "Whereof one cannot speak, thereof one must be silent.",
+        "credited_to": "Ludwig Wittgenstein, translated by C. K. Ogden",
+        "why": "Wittgenstein wrote \"Wovon man nicht sprechen kann, darüber muss man schweigen.\" Pears and McGuinness translated the same sentence as \"What we cannot speak about we must pass over in silence.\"",
+        "sources": [
+          {
+            "title": "Tractatus Logico-Philosophicus, German and both translations side by side",
+            "url": "https://people.umass.edu/klement/tlp/tlp.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/69f8g4/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "translation",
+        "intra_translation",
+        "cross_translation"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"translation\": \"a rendering from one language into another\".",
+          "url": "https://www.merriam-webster.com/dictionary/translation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "literal-translation",
+      "term": "Literal translation",
+      "group": "wording",
+      "everyday_phrases": [
+        "word-for-word translation",
+        "what it actually says"
+      ],
+      "definition": "A translation that stays as close as it can to the original's words and order, even where it reads awkwardly.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "Use a literal translation to show what the original says. Use a published translation to quote it."
+        },
+        {
+          "versus": "verbatim",
+          "how_to_tell": "A literal translation is not verbatim. Only the original language can be verbatim."
+        }
+      ],
+      "tell_user": "Label it as literal, and say who made it.",
+      "example": {
+        "text": "Seven times falling down, eight times rising up.",
+        "credited_to": "Japanese proverb",
+        "why": "This follows the Japanese \"nana korobi ya oki\" piece by piece. The version people quote in English is \"Fall down seven times, stand up eight.\"",
+        "sources": [
+          {
+            "title": "Wiktionary: nana korobi ya oki",
+            "url": "https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "SIL Glossary of Linguistic Terms, citing Larson 1984: \"a translation that follows closely the form of the source language\".",
+          "url": "https://glossary.sil.org/term/literal-translation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "revision",
+      "term": "Revision",
+      "group": "wording",
+      "everyday_phrases": [
+        "they reworded it later",
+        "the second edition says it differently",
+        "an updated version"
+      ],
+      "definition": "A later wording made on purpose by the speaker or an editor of their work, such as a line changed between two editions.",
+      "tests": [
+        {
+          "versus": "variant",
+          "how_to_tell": "A revision is a variant with a known hand and a known date."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "The speaker's own change is not a mistake. Both wordings are theirs."
+        }
+      ],
+      "tell_user": "Say which edition or date the wording comes from.",
+      "example": {
+        "text": "A host, of golden daffodils",
+        "credited_to": "William Wordsworth",
+        "why": "The poem said \"dancing Daffodils\" when it was first published in 1807. Wordsworth changed the word to \"golden\" for the 1815 edition. Both are his.",
+        "sources": [
+          {
+            "title": "Wikipedia: I Wandered Lonely as a Cloud",
+            "url": "https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/ut8qij/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "revision_of"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "W3C, PROV-DM: \"A revision is a derivation for which the resulting entity is a revised version of some original.\"",
+          "url": "https://www.w3.org/TR/prov-dm/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "canonical-wording",
+      "term": "Canonical wording",
+      "group": "wording",
+      "everyday_phrases": [
+        "the correct version",
+        "the official wording",
+        "which version should I use"
+      ],
+      "definition": "The wording chosen as the reference for a line, because it has the best evidence. Other wordings are recorded against it.",
+      "tests": [
+        {
+          "versus": "verbatim",
+          "how_to_tell": "Canonical is a choice among wordings. Verbatim says a wording matches one source."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "The best-known wording is often a variant. Fame does not make a wording canonical."
+        }
+      ],
+      "tell_user": "Say why this wording is the reference, for example \"as printed in the first edition\".",
+      "example": {
+        "text": "That's one small step for a man, one giant leap for mankind.",
+        "credited_to": "Neil Armstrong",
+        "why": "Quotewise uses the wording Armstrong said he intended as the reference, and records \"for man\" as a variant. Another collection could choose the wording people heard, as long as it says so.",
+        "sources": [
+          {
+            "title": "Apollo 11 Lunar Surface Journal: One Small Step",
+            "url": "https://apollojournals.org/alsj/a11/a11.step.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/wbzazq/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "canonical"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of the phrase not known. Editors of printed texts have a related idea, the \"copy-text\", a term W. W. Greg credits to R. B. McKerrow's edition of Nashe. A copy-text is the base an editor starts from and may depart from.",
+          "url": "https://socrates.acadiau.ca/courses/engl/rcunningham/Fall2008/4313-5013/pdf/Greg.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "nested-quote",
+      "term": "Nested quote",
+      "group": "wording",
+      "everyday_phrases": [
+        "a quote inside a quote",
+        "quoting someone who is quoting someone",
+        "she said that he said"
+      ],
+      "definition": "One person's quoted words with another person's words quoted inside them.",
+      "tests": [
+        {
+          "versus": "relayer",
+          "how_to_tell": "The nested quote is the text. The relayer is the person whose words are on the outside."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "Crediting the inner words to the outer speaker turns a nested quote into a misattribution."
+        }
+      ],
+      "tell_user": "Credit the inner words to the inner speaker, and name the person who reported them.",
+      "example": {
+        "text": "It was the poet June Jordan who wrote 'We are the ones we have been waiting for.'",
+        "credited_to": "Alice Walker",
+        "why": "The sentence is Walker's. The words inside the quotation marks are Jordan's.",
+        "sources": [
+          {
+            "title": "Alice Walker, excerpt from We Are the Ones We Have Been Waiting For",
+            "url": "https://www.feminist.com/resources/artspeech/genwom/wearetheones.html"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "nested"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of the phrase not known. The MLA Style Center covers how to punctuate \"a quotation within a quotation\".",
+          "url": "https://style.mla.org/quoted-material-in-quoted-material/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "originator",
+      "term": "Originator",
+      "group": "people",
+      "everyday_phrases": [
+        "who said it first",
+        "the author of the quote",
+        "where it comes from"
+      ],
+      "definition": "The person, character, group, work or tradition that the words come from. It is wider than \"author\" or \"speaker\", because a line can come from a film, a proverb or a committee.",
+      "tests": [
+        {
+          "versus": "relayer",
+          "how_to_tell": "The originator made the words. The relayer passed them on."
+        },
+        {
+          "versus": "popularized",
+          "how_to_tell": "The person who made a line famous is not always its originator."
+        }
+      ],
+      "tell_user": "Name the originator first. Name anyone else by their part: translator, relayer, actor.",
+      "example": {
+        "text": "We are the ones we have been waiting for.",
+        "credited_to": "June Jordan",
+        "why": "Jordan is the originator. Alice Walker, who is often credited, made the line famous and named Jordan as its author.",
+        "sources": [
+          {
+            "title": "June Jordan, Poem for South African Women",
+            "url": "https://www.junejordan.net/poem-for-south-african-women.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/fpi5s4/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "originator"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"originator\": \"someone or something that originates or gives rise to something\".",
+          "url": "https://www.merriam-webster.com/dictionary/originator"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "character",
+      "term": "Character",
+      "group": "people",
+      "everyday_phrases": [
+        "a line from a movie",
+        "a character said it, not the writer",
+        "from a novel"
+      ],
+      "definition": "A fictional speaker. The words are the character's inside the story and the writer's outside it.",
+      "tests": [
+        {
+          "versus": "originator",
+          "how_to_tell": "A character's opinion is not the writer's opinion. Do not report \"Shakespeare believed\" on the strength of what Polonius says."
+        },
+        {
+          "versus": "pen-name",
+          "how_to_tell": "A pen name is a real person's other name. A character is not a person."
+        }
+      ],
+      "tell_user": "Name the character, the work and the writer.",
+      "example": {
+        "text": "You never really understand a person until you consider things from his point of view.",
+        "credited_to": "Atticus Finch, in To Kill a Mockingbird by Harper Lee",
+        "why": "Atticus says it to his daughter Scout in chapter 3. A full credit names the character, the book and the writer.",
+        "sources": [
+          {
+            "title": "SparkNotes: Atticus Finch quotes",
+            "url": "https://www.sparknotes.com/lit/mocking/quotes/character/atticus/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/u7gbck/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "character"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: \"it was spoken by a character in his novel\" and \"may not reflect Maugham's personal viewpoint\".",
+          "url": "https://quoteinvestigator.com/2021/01/26/only-praise/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "tradition",
+      "term": "Tradition",
+      "group": "people",
+      "everyday_phrases": [
+        "an African proverb",
+        "where a proverb comes from",
+        "a people's saying"
+      ],
+      "definition": "A culture or people credited as the source of its proverbs and folk sayings.",
+      "tests": [
+        {
+          "versus": "lore",
+          "how_to_tell": "A tradition is old and recognized beyond its own members. Lore belongs to a small or recent group."
+        },
+        {
+          "versus": "traditional",
+          "how_to_tell": "Tradition is who gets the credit. Traditional is the attribution type."
+        },
+        {
+          "versus": "collective",
+          "how_to_tell": "A collective is a group of people you could list. A tradition is not."
+        }
+      ],
+      "tell_user": "Name the tradition as narrowly as a source supports. \"African proverb\" is usually a sign that nobody checked.",
+      "example": {
+        "text": "Fall down seven times, stand up eight.",
+        "credited_to": "Japanese proverb",
+        "why": "The credit goes to Japanese tradition. There is no single speaker to name.",
+        "sources": [
+          {
+            "title": "Wiktionary: fall seven times, stand up eight",
+            "url": "https://en.wiktionary.org/wiki/fall_seven_times,_stand_up_eight"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/k8iqxr/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "tradition"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "The study of such sayings took its English name in 1846, when William Thoms coined \"folk-lore\" in a letter to The Athenaeum.",
+          "url": "https://blogs.loc.gov/folklife/2014/08/the-two-first-folk-lore-columns/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "lore",
+      "term": "Lore",
+      "group": "people",
+      "everyday_phrases": [
+        "something my dad always says",
+        "an office saying",
+        "people on Twitter say"
+      ],
+      "definition": "The sayings of a family, a team, a workplace or an online community, passed around inside the group with no settled author.",
+      "tests": [
+        {
+          "versus": "tradition",
+          "how_to_tell": "Lore is living and local. A tradition is historical and widely recognized."
+        },
+        {
+          "versus": "anonymous",
+          "how_to_tell": "With lore, the group is known and the author is not. With anonymous, neither is known."
+        }
+      ],
+      "tell_user": "Credit the group: \"a saying in my family\".",
+      "example": {
+        "text": "Slow is smooth, smooth is fast.",
+        "credited_to": "military units, often the Navy SEALs",
+        "why": "The saying was passed around in military training, and no author is known. It has since spread well beyond the units that used it.",
+        "sources": [
+          {
+            "title": "Wiktionary: slow is smooth, smooth is fast",
+            "url": "https://en.wiktionary.org/wiki/slow_is_smooth,_smooth_is_fast"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "lore"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"lore\": \"traditional knowledge or belief\".",
+          "url": "https://www.merriam-webster.com/dictionary/lore"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "collective",
+      "term": "Collective",
+      "group": "people",
+      "everyday_phrases": [
+        "the band said it",
+        "the Founding Fathers",
+        "written by a group"
+      ],
+      "definition": "A named group whose members can be listed and which is credited as one voice, such as a band or the signers of a declaration.",
+      "tests": [
+        {
+          "versus": "tradition",
+          "how_to_tell": "You can list the members of a collective."
+        },
+        {
+          "versus": "originator",
+          "how_to_tell": "If one member is documented as the author, credit that person and mention the group."
+        }
+      ],
+      "tell_user": "Credit the group, and add the member who wrote or said the line when that is known.",
+      "example": {
+        "text": "Individuals and interactions over processes and tools",
+        "credited_to": "the authors of the Agile Manifesto",
+        "why": "Seventeen named people signed the manifesto and speak in it as \"we.\"",
+        "sources": [
+          {
+            "title": "Manifesto for Agile Software Development",
+            "url": "https://agilemanifesto.org/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "collective"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "IFLA Library Reference Model (2017), \"Collective Agent\": \"A gathering or organization of persons bearing a particular name and capable of acting as a unit\".",
+          "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "anonymous",
+      "term": "Anonymous",
+      "group": "people",
+      "everyday_phrases": [
+        "nobody knows who wrote it",
+        "author lost",
+        "anon"
+      ],
+      "definition": "The line has an author, and research has not been able to identify one. It is a finding.",
+      "tests": [
+        {
+          "versus": "unknown",
+          "how_to_tell": "Anonymous comes after the research. Unknown comes before it."
+        },
+        {
+          "versus": "traditional",
+          "how_to_tell": "A traditional line is not expected to have one author."
+        }
+      ],
+      "tell_user": "Say \"anonymous\" only if someone has looked. Give the earliest known appearance.",
+      "example": {
+        "text": "Insanity is doing the same thing over and over again and expecting different results.",
+        "credited_to": "Anonymous",
+        "why": "Many researchers have looked for an author. The evidence points to a twelve-step community, where members do not give their names, and no one has been identified.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again",
+            "url": "https://quoteinvestigator.com/2017/03/23/same/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "anonymous"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Merriam-Webster treats \"anonymous\" as covering any unknown author. Style guides keep it for works signed that way. Here, it means that research was done and found no author.",
+      "footnotes": [
+        {
+          "text": "Thompson Rivers University Library's Chicago guide separates a work signed \"Anonymous\" from one whose author is unknown.",
+          "url": "https://libguides.tru.ca/chicago/books-noauthor"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "unknown",
+      "term": "Unknown",
+      "group": "people",
+      "everyday_phrases": [
+        "no name on it",
+        "not sure who said it",
+        "author not listed"
+      ],
+      "definition": "The author has not been identified, and the research has not been done.",
+      "tests": [
+        {
+          "versus": "anonymous",
+          "how_to_tell": "Unknown is a gap to fill. Anonymous is an answer."
+        },
+        {
+          "versus": "unchecked",
+          "how_to_tell": "Unknown is about a quote with no name. Unchecked can be about a quote with a name that nobody has tested."
+        }
+      ],
+      "tell_user": "Say \"author not yet identified\", not \"anonymous\".",
+      "example": {
+        "text": "Throw me to the wolves and I'll return leading the pack.",
+        "credited_to": "Unknown",
+        "why": "The page says \"Unknown\" and does not say that anyone looked. If you research the line and still find no author, it becomes anonymous.",
+        "sources": [
+          {
+            "title": "Goodreads: Throw me to the wolves",
+            "url": "https://www.goodreads.com/quotes/1290632-throw-me-to-the-wolves-i-ll-return-leading-the"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "unknown"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Thompson Rivers University Library's Chicago guide separates a work signed \"Anonymous\" from one whose author is unknown. The research test used here is ours.",
+          "url": "https://libguides.tru.ca/chicago/books-noauthor"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "pen-name",
+      "term": "Pen name",
+      "group": "people",
+      "everyday_phrases": [
+        "not their real name",
+        "a pseudonym",
+        "wrote as"
+      ],
+      "definition": "A name that a writer publishes under instead of their own.",
+      "tests": [
+        {
+          "versus": "ghostwriter",
+          "how_to_tell": "A pen name hides who the credited person is. A ghostwriter is a different person from the one credited."
+        },
+        {
+          "versus": "anonymous",
+          "how_to_tell": "A pen name is a credit. Anonymous is the lack of one."
+        }
+      ],
+      "tell_user": "Use the name the work was published under, and add the legal name if it is public and helps the reader.",
+      "example": {
+        "text": "What do we live for, if it is not to make life less difficult to each other?",
+        "credited_to": "George Eliot",
+        "why": "George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Middlemarch.",
+        "sources": [
+          {
+            "title": "George Eliot, Middlemarch, chapter 72",
+            "url": "https://en.wikisource.org/wiki/Middlemarch_(1874)/Chapter_72"
+          },
+          {
+            "title": "Wikipedia: George Eliot",
+            "url": "https://en.wikipedia.org/wiki/George_Eliot"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/jqex3m/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "pen_name_of"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"pen name\": \"an author's pseudonym\".",
+          "url": "https://www.merriam-webster.com/dictionary/pen%20name"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "ghostwriter",
+      "term": "Ghostwriter",
+      "group": "people",
+      "everyday_phrases": [
+        "a speechwriter wrote it",
+        "someone else wrote it for them"
+      ],
+      "definition": "A person who writes words that another person delivers or publishes as their own, by agreement.",
+      "tests": [
+        {
+          "versus": "misattribution",
+          "how_to_tell": "Crediting the speaker of a ghostwritten line is not a misattribution. The speaker adopted the words and is answerable for them."
+        },
+        {
+          "versus": "relayer",
+          "how_to_tell": "A ghostwriter supplies the words. A relayer reports them."
+        }
+      ],
+      "tell_user": "Credit the person who delivered or signed it, and add the writer when that is documented.",
+      "example": {
+        "text": "Mr. Gorbachev, tear down this wall!",
+        "credited_to": "Ronald Reagan",
+        "why": "Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to write the speech and producing the draft. The quote is still Reagan's.",
+        "sources": [
+          {
+            "title": "Peter Robinson, \"Tear Down This Wall,\" National Archives, Prologue, Summer 2007",
+            "url": "https://www.archives.gov/publications/prologue/2007/summer/berlin.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/kpyiw8/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"ghostwrite\": \"to write (a speech, a book, etc.) for another who is the presumed or credited author\".",
+          "url": "https://www.merriam-webster.com/dictionary/ghostwrite"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "relayer",
+      "term": "Relayer",
+      "group": "people",
+      "everyday_phrases": [
+        "I heard it from",
+        "as told by",
+        "a friend once told me"
+      ],
+      "definition": "A person who reports another person's words. The report is only as good as the relayer's access and memory.",
+      "tests": [
+        {
+          "versus": "originator",
+          "how_to_tell": "Ask who first put the words together, not who you heard them from."
+        },
+        {
+          "versus": "popularized",
+          "how_to_tell": "A relayer names the other speaker. When the relayer's own fame takes over the credit, the line may end up popularized or misattributed."
+        }
+      ],
+      "tell_user": "Name both: \"X, as reported by Y\", with the date of the report.",
+      "example": {
+        "text": "When a man is tired of London, he is tired of life.",
+        "credited_to": "Samuel Johnson",
+        "why": "Johnson said it in conversation. We have it because James Boswell wrote it down, so Boswell is the relayer.",
+        "sources": [
+          {
+            "title": "James Boswell, The Life of Samuel Johnson (1791)",
+            "url": "https://www.gutenberg.org/files/1564/1564-h/1564-h.htm"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/gxd3h9/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "An ordinary word. Its use for this part in a quote's history is ours.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "churchillian-drift",
+      "term": "Churchillian Drift",
+      "group": "errors",
+      "everyday_phrases": [
+        "it always ends up credited to someone famous",
+        "witty lines go to Churchill"
+      ],
+      "definition": "The way a line moves from a lesser-known originator to a more famous person whose reputation fits it.",
+      "tests": [
+        {
+          "versus": "quotation-magnet",
+          "how_to_tell": "Drift is the movement. The magnet is the person it moves to."
+        },
+        {
+          "versus": "matthew-effect",
+          "how_to_tell": "Churchillian Drift is about quotations. The Matthew Effect is about credit in general."
+        }
+      ],
+      "tell_user": "Treat a perfect match between a line and a famous personality as a reason to check it.",
+      "example": {
+        "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+        "credited_to": "Winston Churchill",
+        "why": "The saying grew out of older ones over several decades. By the 1960s it was credited to Churchill, with no real evidence.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Success Is Never Final",
+            "url": "https://quoteinvestigator.com/2013/09/03/success-final/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/hyrrev/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019.",
+          "url": "https://quoteinvestigator.com/2019/11/14/churchillian-drift/"
+        },
+        {
+          "text": "Rees described it again in 2009: \"the actual originator of a quotation is often elbowed to one side and replaced by someone more famous\".",
+          "url": "https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "quotation-magnet",
+      "term": "Quotation magnet",
+      "group": "errors",
+      "everyday_phrases": [
+        "Einstein, Twain, Churchill again",
+        "every quote is credited to them"
+      ],
+      "definition": "A famous person to whom many lines are credited that they never said, such as Mark Twain or Albert Einstein.",
+      "tests": [
+        {
+          "versus": "churchillian-drift",
+          "how_to_tell": "The magnet is a person. The drift is what happens to the line."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "A magnet's name is a warning. It is not a verdict on any one line."
+        }
+      ],
+      "tell_user": "Ask for a primary source before you credit a line to a magnet.",
+      "example": {
+        "text": "The definition of insanity is doing the same experiment and expecting different results.",
+        "credited_to": "Albert Einstein",
+        "why": "The saying is not Einstein's, and the link to him appeared many years after his death. His name attracts lines about science and intelligence.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again",
+            "url": "https://quoteinvestigator.com/2017/03/23/same/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/qkdx46/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use.",
+          "url": "https://grammarphobia.com/blog/2013/01/quote-magnets.html"
+        },
+        {
+          "text": "Ralph Keyes uses \"flypaper figure\" for the same thing in The Quote Verifier (2006).",
+          "url": "https://ralphkeyes.com/books/quote-verifier"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "matthew-effect",
+      "term": "Matthew Effect",
+      "group": "errors",
+      "everyday_phrases": [
+        "the famous get the credit",
+        "credit goes to the bigger name"
+      ],
+      "definition": "The tendency of people who are already well known to receive more credit than lesser-known people for similar or shared work.",
+      "tests": [
+        {
+          "versus": "churchillian-drift",
+          "how_to_tell": "The Matthew Effect explains why drift happens. It covers science, art and business as well as quotations."
+        },
+        {
+          "versus": "stigler-s-law",
+          "how_to_tell": "The Matthew Effect says who gains the credit. Stigler's Law says the originator seldom does."
+        }
+      ],
+      "tell_user": "Use it to explain a pattern of credit, not as evidence about one line.",
+      "example": {
+        "text": "We read to know we are not alone.",
+        "credited_to": "C. S. Lewis",
+        "why": "William Nicholson wrote it for Shadowlands (1993), a film about Lewis. The credit went to the more famous of the two.",
+        "sources": [
+          {
+            "title": "C. S. Lewis Foundation: Quotes Misattributed to C. S. Lewis",
+            "url": "https://www.cslewis.org/aboutus/faq/quotes-misattributed/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/2fvuyj/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "Merton described credit in science. Its use for quotations is an extension.",
+      "footnotes": [
+        {
+          "text": "Named by Robert K. Merton in \"The Matthew Effect in Science\", Science 159 (1968), after a verse in the Gospel of Matthew.",
+          "url": "https://garfield.library.upenn.edu/merton/matthew1.pdf"
+        },
+        {
+          "text": "Merton later wrote that he had drawn so much on Harriet Zuckerman's study that \"clearly, the paper should have appeared under joint authorship\". Isis 79 (1988).",
+          "url": "https://garfield.library.upenn.edu/merton/matthewii.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "stigler-s-law",
+      "term": "Stigler's Law",
+      "group": "errors",
+      "everyday_phrases": [
+        "nothing is named after who invented it",
+        "named after the wrong person"
+      ],
+      "definition": "The observation that no scientific discovery is named after its original discoverer. In quotation research it is a reminder that a line's usual name and its origin are different facts.",
+      "tests": [
+        {
+          "versus": "churchillian-drift",
+          "how_to_tell": "Stigler's Law is about the names of discoveries. Churchillian Drift is about who is credited with a line."
+        }
+      ],
+      "tell_user": "Mention it as background. It proves nothing about a given quote.",
+      "example": {
+        "text": "Generally there is Stigler's law of eponymy that says that a scientific notion is never attributed to the right person; in particular, the law is not due to Stigler.",
+        "credited_to": "Dennis Lindley",
+        "why": "Stigler himself credited the idea to the sociologist Robert K. Merton, so the law is an example of itself.",
+        "sources": [
+          {
+            "title": "Wikiquote: Dennis Lindley, Understanding Uncertainty (2006), page xv",
+            "url": "https://en.wikiquote.org/wiki/Dennis_Lindley"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/h944mf/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "The law is about scientific discoveries. Its use for quotations is an extension.",
+      "footnotes": [
+        {
+          "text": "Stephen M. Stigler, \"Stigler's Law of Eponymy\" (1980): \"No scientific discovery is named after its original discoverer.\" Stigler credits the ideas in the paper to Robert K. Merton.",
+          "url": "https://doi.org/10.1111/j.2164-0947.1980.tb02775.x"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "paraphrase-hardening",
+      "term": "Paraphrase hardening",
+      "group": "errors",
+      "everyday_phrases": [
+        "a summary that turned into a quote",
+        "someone added quotation marks"
+      ],
+      "definition": "What happens when a summary of someone's view gains quotation marks as it is repeated, and then passes for their own words.",
+      "tests": [
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Paraphrase hardening is the process. Paraphrased is the attribution type of the line that results."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "Many misquotations start as slips of memory. This one starts as an honest summary."
+        }
+      ],
+      "tell_user": "Look for the first version without quotation marks, and credit the summary to the person who wrote it.",
+      "example": {
+        "text": "I disapprove of what you say, but I will defend to the death your right to say it.",
+        "credited_to": "Voltaire",
+        "why": "Evelyn Beatrice Hall probably wrote it in 1906, in The Friends of Voltaire, to describe his attitude. It is not in Voltaire's works.",
+        "sources": [
+          {
+            "title": "Quote Investigator: I Disapprove of What You Say",
+            "url": "https://quoteinvestigator.com/2015/06/01/defend-say/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/ecinr6/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin not known. A few recent web pages use the phrase. Quote Investigator describes a case, a paraphrase that gained quotation marks and Albert Einstein's name.",
+          "url": "https://quoteinvestigator.com/2013/09/18/intuitive-mind/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "epigraph",
+      "term": "Epigraph",
+      "group": "usage",
+      "everyday_phrases": [
+        "the quote at the start of a book",
+        "a quote above the first chapter"
+      ],
+      "definition": "A quotation set at the head of a book, chapter or article to open its question or theme.",
+      "tests": [
+        {
+          "versus": "pull-quote",
+          "how_to_tell": "An epigraph comes from another work. A pull quote is taken from the piece itself."
+        },
+        {
+          "versus": "closer",
+          "how_to_tell": "An epigraph raises the question. A closer comes at the end."
+        }
+      ],
+      "tell_user": "Suggest a line that the piece makes clearer, not one that states its conclusion.",
+      "example": {
+        "text": "No man is an island, entire of itself",
+        "credited_to": "John Donne",
+        "why": "Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (1940) and took his title from it.",
+        "sources": [
+          {
+            "title": "The New York Times review of For Whom the Bell Tolls, October 20, 1940",
+            "url": "https://www.nytimes.com/1940/10/20/archives/the-new-novel-by-hemingway-for-whom-the-bell-tolls-is-the-best-book.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/43hb2b/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"epigraph\", sense 2: \"a quotation set at the beginning of a literary work or one of its divisions to suggest its theme\".",
+          "url": "https://www.merriam-webster.com/dictionary/epigraph"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "borrowed-authority",
+      "term": "Borrowed authority",
+      "group": "usage",
+      "everyday_phrases": [
+        "a big name to back me up",
+        "an expert who agrees"
+      ],
+      "definition": "A quotation used because the reader trusts the speaker on this subject.",
+      "tests": [
+        {
+          "versus": "evidence-quote",
+          "how_to_tell": "Borrowed authority depends on who is speaking. An evidence quote depends on what they saw or did."
+        }
+      ],
+      "tell_user": "Check that this is the speaker's own field, and that a source is on record. A famous name on an unsourced line is the riskiest quote in a piece.",
+      "example": {
+        "text": "Omit needless words.",
+        "credited_to": "William Strunk Jr.",
+        "why": "An editor who puts this in a style guide is relying on Strunk's standing as the author of The Elements of Style.",
+        "sources": [
+          {
+            "title": "William Strunk Jr., The Elements of Style, rule 13",
+            "url": "https://www.gutenberg.org/files/37134/37134-h/37134-h.htm"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of the phrase not known. The argument behind it is old: John Locke wrote that it \"may be called argumentum ad verecundiam\". An Essay Concerning Human Understanding, IV.xvii.19.",
+          "url": "https://freddoso.com//courses/439/locke0417.htm"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "evidence-quote",
+      "term": "Evidence quote",
+      "group": "usage",
+      "everyday_phrases": [
+        "someone who was there",
+        "a first-hand account"
+      ],
+      "definition": "A quotation from someone who was there, or who did the thing, used to show what happened.",
+      "tests": [
+        {
+          "versus": "borrowed-authority",
+          "how_to_tell": "Ask whether the line would still count if the reader had never heard of the speaker. If yes, it is an evidence quote."
+        },
+        {
+          "versus": "primary-source",
+          "how_to_tell": "The evidence quote is the line you use. The primary source is where it is documented."
+        }
+      ],
+      "tell_user": "Choose specific wording: a number, a decision or a moment. Give the source and the year.",
+      "example": {
+        "text": "Okay, Houston, we've had a problem here.",
+        "credited_to": "Jack Swigert",
+        "why": "A history of Apollo 13 quotes it to show what the crew reported, and when. It would count even if you had never heard of Swigert.",
+        "sources": [
+          {
+            "title": "NASA: Houston, We've Had a Problem",
+            "url": "https://www.nasa.gov/history/houston-weve-had-a-problem/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/r7iv6f/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "The name is ours, for a common practice.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "counterpoint",
+      "term": "Counterpoint",
+      "group": "usage",
+      "everyday_phrases": [
+        "a quote that disagrees",
+        "the other side"
+      ],
+      "definition": "A quotation that puts the strongest fair version of the view a piece argues against.",
+      "tests": [
+        {
+          "versus": "borrowed-authority",
+          "how_to_tell": "Borrowed authority supports the writer. A counterpoint tests them."
+        },
+        {
+          "versus": "refuting-evidence",
+          "how_to_tell": "A counterpoint opposes an argument. Refuting evidence opposes an attribution."
+        }
+      ],
+      "tell_user": "Quote a real person who held the view, on the view itself, and in context.",
+      "example": {
+        "text": "Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)",
+        "credited_to": "Walt Whitman",
+        "why": "A writer arguing that good thinkers are consistent could quote Whitman against that view, and then answer him.",
+        "sources": [
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/h5iex8/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"counterpoint\": \"a complementing or contrasting item : opposite\". The word comes from music.",
+          "url": "https://www.merriam-webster.com/dictionary/counterpoint"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "closer",
+      "term": "Closer",
+      "group": "usage",
+      "everyday_phrases": [
+        "a quote to end on",
+        "a last line"
+      ],
+      "definition": "A quotation used as the last line of a piece to leave its idea with the reader.",
+      "tests": [
+        {
+          "versus": "epigraph",
+          "how_to_tell": "A closer ends the piece. An epigraph opens it."
+        },
+        {
+          "versus": "pull-quote",
+          "how_to_tell": "A closer is part of the text. A pull quote repeats the text for display."
+        }
+      ],
+      "tell_user": "Read the ending without it. If the writer's own last line is better, say so.",
+      "example": {
+        "text": "What do we live for, if it is not to make life less difficult to each other?",
+        "credited_to": "George Eliot",
+        "why": "A speaker could end a thank-you talk to volunteers on this question.",
+        "sources": [
+          {
+            "title": "George Eliot, Middlemarch, chapter 72",
+            "url": "https://en.wikisource.org/wiki/Middlemarch_(1874)/Chapter_72"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known. Journalists call the last line of a story the \"kicker\", whether or not it is a quotation.",
+          "url": "https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "pull-quote",
+      "term": "Pull quote",
+      "group": "usage",
+      "everyday_phrases": [
+        "the big quote in the middle of an article",
+        "a highlighted line"
+      ],
+      "definition": "A short passage taken from a piece and set in large type inside the same piece to draw the reader in.",
+      "tests": [
+        {
+          "versus": "epigraph",
+          "how_to_tell": "A pull quote comes from the piece itself. An epigraph comes from somewhere else."
+        },
+        {
+          "versus": "excerpt",
+          "how_to_tell": "A pull quote is an excerpt that is shown beside its own source."
+        }
+      ],
+      "tell_user": "Keep the words exactly as they stand in the piece.",
+      "example": {
+        "text": "Well-behaved women seldom make history.",
+        "credited_to": "Laurel Thatcher Ulrich",
+        "why": "A magazine that reprinted Ulrich's article could set this sentence in large type beside the paragraph it comes from.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Well-Behaved Women Seldom Make History",
+            "url": "https://quoteinvestigator.com/2012/11/03/well-behaved-women/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"pull quote\".",
+          "url": "https://www.merriam-webster.com/dictionary/pull-quote"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "credit-line",
+      "term": "Credit line",
+      "group": "usage",
+      "everyday_phrases": [
+        "the name under the quote",
+        "the dash and the name",
+        "how do I credit it"
+      ],
+      "definition": "The short line shown with a quote that says who said it and, at its best, where and when.",
+      "tests": [
+        {
+          "versus": "citation",
+          "how_to_tell": "A credit line is for readers and is short. A citation follows a style and lets someone find the source."
+        },
+        {
+          "versus": "attributed",
+          "how_to_tell": "A name in a credit line is a claim by whoever shows it. Attributed is a finding about the evidence."
+        }
+      ],
+      "tell_user": "Give the name, the work and the year. If the evidence is weak, write \"attributed to\".",
+      "example": {
+        "text": "When a man is tired of London, he is tired of life.",
+        "credited_to": "Samuel Johnson",
+        "why": "A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of Samuel Johnson (1791).",
+        "sources": [
+          {
+            "title": "James Boswell, The Life of Samuel Johnson (1791)",
+            "url": "https://www.gutenberg.org/files/1564/1564-h/1564-h.htm"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"credit line\", sense 2: \"a line, note, or name that acknowledges the source of an item\".",
+          "url": "https://www.merriam-webster.com/dictionary/credit%20line"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "citation",
+      "term": "Citation",
+      "group": "usage",
+      "everyday_phrases": [
+        "a footnote",
+        "how do I cite this",
+        "MLA, Chicago or APA"
+      ],
+      "definition": "A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.",
+      "tests": [
+        {
+          "versus": "sighting",
+          "how_to_tell": "A sighting is any recorded appearance, including a post or a video. A citation is a formatted reference to one."
+        },
+        {
+          "versus": "credit-line",
+          "how_to_tell": "A credit line names the speaker. A citation leads to the source."
+        }
+      ],
+      "tell_user": "Cite the source you used. If you did not see the original, write \"as cited in\".",
+      "example": {
+        "text": "I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman.",
+        "credited_to": "Virginia Woolf",
+        "why": "In MLA style, the list of works cited has \"Woolf, Virginia. A Room of One's Own. Hogarth Press, 1929.\" and the sentence that uses the quote ends with (74).",
+        "sources": [
+          {
+            "title": "Virginia Woolf, A Room of One's Own (1929), page 74",
+            "url": "https://en.wikisource.org/wiki/Page:A_Room_of_One%27s_Own_(Hogarth_1929).djvu/78"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "citation"
+      ],
+      "quotewise_term": false,
+      "other_usage": "\"Citation\" can also mean the act of quoting, or the quoted passage. Here, it means only the formatted reference.",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"citation\".",
+          "url": "https://www.merriam-webster.com/dictionary/citation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    }
+  ]
+}
