@@ -8,4 +8,4 @@ Each change to a definition is listed here with the reason for it.
 
 ## 1.0.0 (2026-12-31)
 
-First release: 56 terms in six groups, and nine questions that lead to the right attribution type.
+First release: 57 terms in six groups, and nine questions that lead to the right attribution type.

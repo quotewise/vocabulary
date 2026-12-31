@@ -1,6 +1,6 @@
 {
   "name": "The Quote Vocabulary",
-  "description": "Words for finding, checking and using quotations: what each one means, and how to tell it from the words it gets confused with. A label on a quote is a claim by whoever shows it. These definitions are a standard to hold that claim to, on Quotewise or anywhere else.",
+  "description": "This is a reference for anyone who looks up, checks or uses quotations. Each entry defines one word, shows how it differs from the words it is confused with, and gives a real quote as an example. Calling a quote \"misattributed\" or \"apocryphal\" makes a claim about the evidence, and these definitions say what that claim should mean, on Quotewise or anywhere else.",
   "version": "1.0.0",
   "released": "2026-12-31",
   "url": "https://quotewise.io/vocabulary/",
@@ -102,7 +102,7 @@
     },
     {
       "id": "made-famous",
-      "question": "Did the named speaker really say or write the line, and make it famous?",
+      "question": "Is the named speaker on record saying the line, or using it as a title or motto? Printing it as a quotation from someone else does not count.",
       "answers": [
         {
           "answer": "Yes",
@@ -198,7 +198,7 @@
         },
         {
           "versus": "verbatim",
-          "how_to_tell": "Verbatim is about the wording. Direct is about the source. A verbatim copy of a website is not direct."
+          "how_to_tell": "Verbatim says that the wording matches a text. Direct says that a primary source is documented. A line copied exactly from a quote site is verbatim and not direct."
         }
       ],
       "tell_user": "Name the source, the year and the place in it. If you have not seen the source yourself, say who reported it.",
@@ -299,18 +299,18 @@
         "they were quoting someone else",
         "they said it but didn't come up with it"
       ],
-      "definition": "The named speaker really said or wrote the line and made it famous, but someone else said it first, and that earlier source is identified.",
+      "definition": "The named speaker is on record saying the line, or using it as a title or motto, and helped make it known. Someone else said it first, and that earlier source is identified. Often the speaker credits the source, or has acknowledged that the line is not their own.",
       "tests": [
         {
           "versus": "misattribution",
-          "how_to_tell": "Did the named speaker ever use the line? If yes, and their use made it famous, popularized. If they never used it, misattribution."
+          "how_to_tell": "Look for a record of the named speaker saying the line: a speech, an interview, a title. If there is one, popularized. If they only quoted the originator in a book, and a reader then credited the line to them, misattribution."
         },
         {
           "versus": "direct",
           "how_to_tell": "Direct credits the origin. Popularized credits the person who spread it and names the origin separately."
         }
       ],
-      "tell_user": "Give both names: who said it first, and who made it famous.",
+      "tell_user": "Give both names: who said it first, and who made it known. Say whether the second person credited the first.",
       "example": {
         "text": "We are the ones we have been waiting for.",
         "credited_to": "Alice Walker",
@@ -627,7 +627,7 @@
         "someone else said it",
         "that wasn't Einstein"
       ],
-      "definition": "Positive evidence rules out the named speaker, and the true source is identified: another speaker, or an earlier print that names no one.",
+      "definition": "Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker is not on record saying the line, or only printed it as a quotation from someone else.",
       "tests": [
         {
           "versus": "apocryphal",
@@ -635,7 +635,7 @@
         },
         {
           "versus": "popularized",
-          "how_to_tell": "Check whether the named speaker ever used the line. If they did and made it famous, popularized."
+          "how_to_tell": "If the named speaker is on record saying the line, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution."
         },
         {
           "versus": "disputed",
@@ -1101,7 +1101,9 @@
           }
         ]
       },
-      "quotewise_labels": [],
+      "quotewise_labels": [
+        "not_traced"
+      ],
       "quotewise_term": true,
       "other_usage": "",
       "footnotes": [
@@ -1321,7 +1323,7 @@
       "tests": [
         {
           "versus": "compendium",
-          "how_to_tell": "Ask who chose the lines and what each one cites. If the answers are \"nobody\" and \"nothing\", it is an aggregator."
+          "how_to_tell": "Look for a named editor and for a source with each line. An aggregator has neither."
         },
         {
           "versus": "secondary-source",
@@ -1415,7 +1417,7 @@
       "tests": [
         {
           "versus": "misattribution",
-          "how_to_tell": "Right person, wrong words: misquotation. Wrong person: misattribution."
+          "how_to_tell": "A misquotation has the right person and the wrong words. A misattribution has the wrong person."
         },
         {
           "versus": "variant",
@@ -1764,7 +1766,7 @@
         },
         {
           "versus": "variant",
-          "how_to_tell": "The best-known wording is often a variant. Fame does not make a wording canonical."
+          "how_to_tell": "The best-known wording is often a variant. The canonical wording is the one with the best evidence."
         }
       ],
       "tell_user": "Say why this wording is the reference, for example \"as printed in the first edition\".",
@@ -2098,7 +2100,7 @@
         "author lost",
         "anon"
       ],
-      "definition": "The line has an author, and research has not been able to identify one. It is a finding.",
+      "definition": "The line has an author, and research has not been able to identify one.",
       "tests": [
         {
           "versus": "unknown",
@@ -2148,7 +2150,7 @@
       "tests": [
         {
           "versus": "anonymous",
-          "how_to_tell": "Unknown is a gap to fill. Anonymous is an answer."
+          "how_to_tell": "Unknown means that nobody has researched the author yet. Anonymous means that someone did and could not identify one."
         },
         {
           "versus": "unchecked",
@@ -2584,6 +2586,10 @@
       "definition": "A quotation set at the head of a book, chapter or article to open its question or theme.",
       "tests": [
         {
+          "versus": "endograph",
+          "how_to_tell": "An epigraph stands before the text begins. An endograph is a quotation inside the text."
+        },
+        {
           "versus": "pull-quote",
           "how_to_tell": "An epigraph comes from another work. A pull quote is taken from the piece itself."
         },
@@ -2621,6 +2627,74 @@
       "replaced_by": null
     },
     {
+      "id": "endograph",
+      "term": "Endograph",
+      "group": "usage",
+      "everyday_phrases": [
+        "a quote in the middle of a chapter",
+        "a quote inside the text",
+        "one author quoting another"
+      ],
+      "definition": "A quotation set inside the body of a work, where one writer quotes another in the running text.",
+      "tests": [
+        {
+          "versus": "epigraph",
+          "how_to_tell": "An epigraph stands at the head of the work or chapter, before the text begins. An endograph is inside the text."
+        },
+        {
+          "versus": "closer",
+          "how_to_tell": "A closer is the last line of the piece. An endograph has more of the writer's own text after it."
+        },
+        {
+          "versus": "pull-quote",
+          "how_to_tell": "An endograph quotes someone else. A pull quote repeats the piece's own words."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "The words belong to the person quoted. Crediting an endograph to the author of the book it appears in is a misattribution."
+        }
+      ],
+      "tell_user": "Credit the person quoted, and name the work where you found it: \"T. S. Eliot, quoted in Martin Luther King Jr., Letter from a Birmingham Jail\".",
+      "example": {
+        "text": "The last temptation is the greatest treason: To do the right deed for the wrong reason.",
+        "credited_to": "T. S. Eliot",
+        "why": "Martin Luther King Jr. quotes the line inside his \"Letter from a Birmingham Jail\" (1963), introduces it with \"As T. S. Eliot has said\", and goes on writing. It comes from Eliot's play Murder in the Cathedral (1935).",
+        "sources": [
+          {
+            "title": "Letter from a Birmingham Jail, African Studies Center, University of Pennsylvania",
+            "url": "https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html"
+          },
+          {
+            "title": "The International T. S. Eliot Society: popular quotations attributed to Eliot",
+            "url": "https://sites.lsa.umich.edu/tseliotsociety/resources-and-projects/popular-quotations-attributed-to-t-s-eliot"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/9kryy3/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "In mathematics, an endograph is the set of points on or below the graph of a function, also called a hypograph.",
+      "footnotes": [
+        {
+          "text": "Coined at Quotewise in July 2026 to pair with \"epigraph\". It joins the Greek éndon (ἔνδον), \"within\", to gráphein (γράφειν), \"to write\", so it means \"written within\". The first part has nothing to do with the English word \"end\". For éndon, see Wiktionary, \"endo-\".",
+          "url": "https://en.wiktionary.org/wiki/endo-"
+        },
+        {
+          "text": "Merriam-Webster.com, \"-graph\": from the Greek graphein, \"to write\".",
+          "url": "https://www.merriam-webster.com/dictionary/-graph"
+        },
+        {
+          "text": "Wiktionary, \"endograph\", for the use in mathematics.",
+          "url": "https://en.wiktionary.org/wiki/endograph"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
       "id": "borrowed-authority",
       "term": "Borrowed authority",
       "group": "usage",
@@ -2635,7 +2709,7 @@
           "how_to_tell": "Borrowed authority depends on who is speaking. An evidence quote depends on what they saw or did."
         }
       ],
-      "tell_user": "Check that this is the speaker's own field, and that a source is on record. A famous name on an unsourced line is the riskiest quote in a piece.",
+      "tell_user": "Check that this is the speaker's own field, and that a source is on record.",
       "example": {
         "text": "Omit needless words.",
         "credited_to": "William Strunk Jr.",
@@ -2718,7 +2792,7 @@
       "tests": [
         {
           "versus": "borrowed-authority",
-          "how_to_tell": "Borrowed authority supports the writer. A counterpoint tests them."
+          "how_to_tell": "Borrowed authority supports the writer's argument. A counterpoint states the case against it."
         },
         {
           "versus": "refuting-evidence",

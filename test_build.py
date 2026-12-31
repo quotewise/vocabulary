@@ -37,6 +37,20 @@ class BuildTest(unittest.TestCase):
         for text in ("### Alpha", "### Beta", "Source for alpha.", "Source for beta.", "CC BY-SA 4.0", "9.8.7"):
             self.assertIn(text, md)
 
+    def test_contents_link_every_term_and_a_rule_parts_the_entries(self):
+        md = render(DATA)
+        self.assertIn("- [Group](#g): [Alpha](#alpha), [Beta](#beta)", md)
+        self.assertIn('\n---\n\n<a id="beta"></a>\n### Beta', md)
+        self.assertNotIn('---\n\n<a id="alpha">', md)
+
+    def test_own_term_says_whether_quotewise_stores_a_label(self):
+        data = copy.deepcopy(DATA)
+        data["terms"][0].update(quotewise_term=True, quotewise_labels=["x"])
+        data["terms"][1].update(quotewise_term=True)
+        md = render(data)
+        self.assertIn("**Our own term.** Quotewise label: `x`", md)
+        self.assertIn("**Our own term.** Quotewise has no stored label for it.", md)
+
     def test_unknown_term_is_named(self):
         data = copy.deepcopy(DATA)
         data["terms"][0]["tests"][0]["versus"] = "gamma"

@@ -41,8 +41,13 @@ def link(url, text):
     return f"[{text}]({url})" if url else text
 
 
+def anchor(id):
+    """A permanent link target. It sits on the line above its heading, so a link lands on the heading."""
+    return f'<a id="{id}"></a>'
+
+
 def render_term(t, names, first_note):
-    out = [f'<a id="{t["id"]}"></a>', f"### {t['term']}", ""]
+    out = [anchor(t["id"]), f"### {t['term']}", ""]
     if t["retired"]:
         target = t["replaced_by"]
         out += [f"*Retired. Use [{names[target]}](#{target}) instead.*" if target else "*Retired.*", ""]
@@ -56,15 +61,18 @@ def render_term(t, names, first_note):
     if t["tell_user"]:
         out += [f"**What to tell people:** {t['tell_user']}", ""]
     if e := t["example"]:
-        credit = f" (credited to {e['credited_to']})" if e["credited_to"] else ""
-        out += [f"**Example:** \"{e['text']}\"{credit}. {e['why']}", ""]
+        out += ["**Example**", "", f"> {e['text']}"]
+        out += [">", f"> Credited to {e['credited_to']}"] if e["credited_to"] else []
+        out += ["", e["why"], ""]
         out += [f"- {link(s['url'], s['title'])}" for s in e["sources"]] + [""]
     if t["other_usage"]:
         out += [f"**Used differently elsewhere:** {t['other_usage']}", ""]
-    if t["quotewise_labels"]:
-        out += ["**Quotewise label:** " + ", ".join(f"`{x}`" for x in t["quotewise_labels"]), ""]
+    labels = ", ".join(f"`{x}`" for x in t["quotewise_labels"])
     if t["quotewise_term"]:
-        out += ["*Our own term for this.*", ""]
+        label = f"Quotewise label: {labels}" if labels else "Quotewise has no stored label for it."
+        out += [f"**Our own term.** {label}", ""]
+    elif labels:
+        out += [f"**Quotewise label:** {labels}", ""]
     return out
 
 
@@ -84,6 +92,18 @@ def render(data):
         "",
         f"Credit line: {data['credit_line']}",
         "",
+        anchor("contents"),
+        "## Contents",
+        "",
+        "- [Which word do I need?](#which-word)",
+    ]
+    for g in data["groups"]:
+        terms = [f"[{t['term']}](#{t['id']})" for t in data["terms"] if t["group"] == g["id"] and not t["retired"]]
+        out.append(f"- [{g['name']}](#{g['id']}): " + ", ".join(terms))
+    out += [
+        "- [Sources](#sources)",
+        "",
+        anchor("which-word"),
         "## Which word do I need?",
         "",
         "Start at question 1 with the quote you have.",
@@ -92,17 +112,23 @@ def render(data):
     for n, q in enumerate(data["chooser"], 1):
         out.append(f"{n}. {q['question']}")
         for a in q["answers"]:
-            to = f"[{names[a['term']]}](#{a['term']})" if "term" in a else f"go to question {questions[a['question']]}"
+            if "term" in a:
+                to = f"**[{names[a['term']]}](#{a['term']})**"
+            else:
+                to = f"go to question {questions[a['question']]}"
             out.append(f"   - {a['answer']}: {to}")
     out.append("")
     notes = []
     for g in data["groups"]:
-        out += [f"## {g['name']}", "", g["description"], ""]
+        out += [anchor(g["id"]), f"## {g['name']}", "", g["description"], ""]
+        rule = []  # goes between entries, so it is empty before the first
         for t in data["terms"]:
             if t["group"] == g["id"]:
-                out += render_term(t, names, len(notes) + 1)
+                out += rule + render_term(t, names, len(notes) + 1)
                 notes += t["footnotes"]
-    out += ["## Sources", ""]
+                rule = ["---", ""]
+        out += ["[Back to contents](#contents)", ""]
+    out += [anchor("sources"), "## Sources", ""]
     for n, f in enumerate(notes, 1):
         out.append(f"[^{n}]: {f['text']}" + (f" <{f['url']}>" if f["url"] else ""))
     return "\n".join(out).rstrip() + "\n"

@@ -2,7 +2,7 @@
 
 <!-- Generated from vocabulary.json by build.py. Edit the JSON, not this file. -->
 
-Words for finding, checking and using quotations: what each one means, and how to tell it from the words it gets confused with. A label on a quote is a claim by whoever shows it. These definitions are a standard to hold that claim to, on Quotewise or anywhere else.
+This is a reference for anyone who looks up, checks or uses quotations. Each entry defines one word, shows how it differs from the words it is confused with, and gives a real quote as an example. Calling a quote "misattributed" or "apocryphal" makes a claim about the evidence, and these definitions say what that claim should mean, on Quotewise or anywhere else.
 
 Version 1.0.0, released 2026-12-31. Read it at <https://quotewise.io/vocabulary/>.
 
@@ -10,15 +10,28 @@ Use these terms freely. If you reuse our wording, credit us; if you adapt it, sh
 
 Credit line: "The Quote Vocabulary" by Quotewise, https://quotewise.io/vocabulary/, CC BY-SA 4.0
 
+<a id="contents"></a>
+## Contents
+
+- [Which word do I need?](#which-word)
+- [Attribution types](#attribution-types): [Direct](#direct), [Attributed](#attributed), [Popularized](#popularized), [Paraphrased](#paraphrased), [Composite](#composite), [Disputed](#disputed), [Apocryphal](#apocryphal), [Digital apocrypha](#digital-apocrypha), [Misattribution](#misattribution), [Traditional](#traditional)
+- [Evidence and sources](#evidence): [Unchecked](#unchecked), [Primary source](#primary-source), [Secondary source](#secondary-source), [Earliest known appearance](#earliest-known-appearance), [Corroborating evidence](#corroborating-evidence), [Refuting evidence](#refuting-evidence), [Negative search](#negative-search), [Researched and not traced](#not-traced), [Propagation artifact](#propagation-artifact), [Warranted relay](#warranted-relay), [Sighting](#sighting), [Compendium](#compendium), [Quote aggregator](#quote-aggregator)
+- [Wording](#wording): [Verbatim](#verbatim), [Misquotation](#misquotation), [Variant](#variant), [Excerpt](#excerpt), [Elision](#elision), [Translation](#translation), [Literal translation](#literal-translation), [Revision](#revision), [Canonical wording](#canonical-wording), [Nested quote](#nested-quote)
+- [People and origins](#people): [Originator](#originator), [Character](#character), [Tradition](#tradition), [Lore](#lore), [Collective](#collective), [Anonymous](#anonymous), [Unknown](#unknown), [Pen name](#pen-name), [Ghostwriter](#ghostwriter), [Relayer](#relayer)
+- [How errors spread](#errors): [Churchillian Drift](#churchillian-drift), [Quotation magnet](#quotation-magnet), [Matthew Effect](#matthew-effect), [Stigler's Law](#stigler-s-law), [Paraphrase hardening](#paraphrase-hardening)
+- [Using a quote](#usage): [Epigraph](#epigraph), [Endograph](#endograph), [Borrowed authority](#borrowed-authority), [Evidence quote](#evidence-quote), [Counterpoint](#counterpoint), [Closer](#closer), [Pull quote](#pull-quote), [Credit line](#credit-line), [Citation](#citation)
+- [Sources](#sources)
+
+<a id="which-word"></a>
 ## Which word do I need?
 
 Start at question 1 with the quote you have.
 
 1. Has anyone checked the evidence for this quote? A name beside it on a page or a post does not count.
-   - No, or you cannot tell: [Unchecked](#unchecked)
+   - No, or you cannot tell: **[Unchecked](#unchecked)**
    - Yes: go to question 2
 2. Is it a proverb or folk saying credited to a people, a tradition or no one, rather than to a named person?
-   - Yes: [Traditional](#traditional)
+   - Yes: **[Traditional](#traditional)**
    - No: go to question 3
 3. Does positive evidence rule out the named speaker as the origin? A search that found nothing does not.
    - Yes: go to question 4
@@ -26,23 +39,24 @@ Start at question 1 with the quote you have.
 4. Is the true source identified: another speaker, or an earlier print that names no one?
    - Yes: go to question 5
    - No: go to question 6
-5. Did the named speaker really say or write the line, and make it famous?
-   - Yes: [Popularized](#popularized)
-   - No: [Misattribution](#misattribution)
+5. Is the named speaker on record saying the line, or using it as a title or motto? Printing it as a quotation from someone else does not count.
+   - Yes: **[Popularized](#popularized)**
+   - No: **[Misattribution](#misattribution)**
 6. Does it look like a social-media-era fabrication: no trace before about 2008, and found only on quote sites and social posts?
-   - Yes: [Digital apocrypha](#digital-apocrypha)
-   - No: [Apocryphal](#apocryphal)
+   - Yes: **[Digital apocrypha](#digital-apocrypha)**
+   - No: **[Apocryphal](#apocryphal)**
 7. Does evidence support two or more named speakers, with none ruled out?
-   - Yes: [Disputed](#disputed)
+   - Yes: **[Disputed](#disputed)**
    - No: go to question 8
 8. Is a primary source documented for these words, or for the original words behind them?
    - Yes: go to question 9
-   - No: [Attributed](#attributed)
+   - No: **[Attributed](#attributed)**
 9. How does the wording compare with that source?
-   - The same words: [Direct](#direct)
-   - The same meaning in other words: [Paraphrased](#paraphrased)
-   - Their words, joined from separate documented statements: [Composite](#composite)
+   - The same words: **[Direct](#direct)**
+   - The same meaning in other words: **[Paraphrased](#paraphrased)**
+   - Their words, joined from separate documented statements: **[Composite](#composite)**
 
+<a id="attribution-types"></a>
 ## Attribution types
 
 What the evidence says about the person credited. Each quote gets one.
@@ -58,16 +72,24 @@ A primary source is documented for these words in the named speaker's name: a bo
 
 - From [Attributed](#attributed): Can you name the work and where the line appears in it? If yes, direct. If all you have is other people crediting the speaker, attributed.
 - From [Paraphrased](#paraphrased): Compare the wording with the source. Direct keeps the words; paraphrased keeps only the meaning.
-- From [Verbatim](#verbatim): Verbatim is about the wording. Direct is about the source. A verbatim copy of a website is not direct.
+- From [Verbatim](#verbatim): Verbatim says that the wording matches a text. Direct says that a primary source is documented. A line copied exactly from a quote site is verbatim and not direct.
 
 **What to tell people:** Name the source, the year and the place in it. If you have not seen the source yourself, say who reported it.
 
-**Example:** "Time you enjoy wasting is not wasted time." (credited to Marthe Troly-Curtin). The words are printed on page 256 of her novel Phrynette Married (1912). The line is often credited to Bertrand Russell or John Lennon.
+**Example**
+
+> Time you enjoy wasting is not wasted time.
+>
+> Credited to Marthe Troly-Curtin
+
+The words are printed on page 256 of her novel Phrynette Married (1912). The line is often credited to Bertrand Russell or John Lennon.
 
 - [Quote Investigator: Time You Enjoy Wasting Is Not Wasted Time](https://quoteinvestigator.com/2010/06/11/time-you-enjoy/)
 - [The quote on Quotewise](https://quotewise.io/q/vu7dw2/)
 
 **Quotewise label:** `DIRECT`
+
+---
 
 <a id="attributed"></a>
 ### Attributed
@@ -85,7 +107,13 @@ One speaker is credited, but only on indirect or secondary evidence. No primary 
 
 **What to tell people:** Say "attributed to", and say that no primary source is documented. If you searched, say where.
 
-**Example:** "I often quote myself. It adds spice to my conversation." (credited to George Bernard Shaw). Reader's Digest printed it under Shaw's name in June 1943, during his lifetime, with no source. It has not been found in his own work, and nothing rules him out.
+**Example**
+
+> I often quote myself. It adds spice to my conversation.
+>
+> Credited to George Bernard Shaw
+
+Reader's Digest printed it under Shaw's name in June 1943, during his lifetime, with no source. It has not been found in his own work, and nothing rules him out.
 
 - [Quote Investigator: I Often Quote Myself](https://quoteinvestigator.com/2020/08/05/spice/)
 - [The quote on Quotewise](https://quotewise.io/q/vdgnjq/)
@@ -94,27 +122,37 @@ One speaker is credited, but only on indirect or secondary evidence. No primary 
 
 **Quotewise label:** `ATTRIBUTED`
 
+---
+
 <a id="popularized"></a>
 ### Popularized
 
-The named speaker really said or wrote the line and made it famous, but someone else said it first, and that earlier source is identified.[^3]
+The named speaker is on record saying the line, or using it as a title or motto, and helped make it known. Someone else said it first, and that earlier source is identified. Often the speaker credits the source, or has acknowledged that the line is not their own.[^3]
 
 **People also say:** "they made it famous"; "they were quoting someone else"; "they said it but didn't come up with it"
 
 **How to tell it apart**
 
-- From [Misattribution](#misattribution): Did the named speaker ever use the line? If yes, and their use made it famous, popularized. If they never used it, misattribution.
+- From [Misattribution](#misattribution): Look for a record of the named speaker saying the line: a speech, an interview, a title. If there is one, popularized. If they only quoted the originator in a book, and a reader then credited the line to them, misattribution.
 - From [Direct](#direct): Direct credits the origin. Popularized credits the person who spread it and names the origin separately.
 
-**What to tell people:** Give both names: who said it first, and who made it famous.
+**What to tell people:** Give both names: who said it first, and who made it known. Say whether the second person credited the first.
 
-**Example:** "We are the ones we have been waiting for." (credited to Alice Walker). Walker made the line the title of a book, and says in it that the poet June Jordan wrote it. The line ends Jordan's "Poem for South African Women."
+**Example**
+
+> We are the ones we have been waiting for.
+>
+> Credited to Alice Walker
+
+Walker made the line the title of a book, and says in it that the poet June Jordan wrote it. The line ends Jordan's "Poem for South African Women."
 
 - [Alice Walker, excerpt from We Are the Ones We Have Been Waiting For](https://www.feminist.com/resources/artspeech/genwom/wearetheones.html)
 - [June Jordan, Poem for South African Women](https://www.junejordan.net/poem-for-south-african-women.html)
 - [The quote on Quotewise](https://quotewise.io/q/a7uybf/)
 
 **Quotewise label:** `POPULARIZED`
+
+---
 
 <a id="paraphrased"></a>
 ### Paraphrased
@@ -132,12 +170,20 @@ The meaning is the named speaker's and the wording is not. The original statemen
 
 **What to tell people:** Take off the quotation marks or give the original wording, and link to the original.
 
-**Example:** "History will be kind to me for I intend to write it." (credited to Winston Churchill). What he told the House of Commons on January 23, 1948 was that it would be better "to leave the past to history, especially as I propose to write that history myself."
+**Example**
+
+> History will be kind to me for I intend to write it.
+>
+> Credited to Winston Churchill
+
+What he told the House of Commons on January 23, 1948 was that it would be better "to leave the past to history, especially as I propose to write that history myself."
 
 - [Hansard, January 23, 1948](https://api.parliament.uk/historic-hansard/commons/1948/jan/23/foreign-affairs)
 - [The quote on Quotewise](https://quotewise.io/q/wuia57/)
 
 **Quotewise label:** `PARAPHRASED`
+
+---
 
 <a id="composite"></a>
 ### Composite
@@ -154,12 +200,20 @@ The words are the named speaker's own, but they were joined from separate statem
 
 **What to tell people:** Say that the line was assembled, and give each part with its own source.
 
-**Example:** "Thank God, I have done my duty. Kiss me, Hardy." (credited to Horatio Nelson). His surgeon recorded both. "Kiss me, Hardy" came first. After Hardy kissed him, Nelson said: "Now I am satisfied. Thank God, I have done my duty." The familiar line joins the two in the wrong order.
+**Example**
+
+> Thank God, I have done my duty. Kiss me, Hardy.
+>
+> Credited to Horatio Nelson
+
+His surgeon recorded both. "Kiss me, Hardy" came first. After Hardy kissed him, Nelson said: "Now I am satisfied. Thank God, I have done my duty." The familiar line joins the two in the wrong order.
 
 - [William Beatty, Authentic Narrative of the Death of Lord Nelson (1807)](https://en.wikisource.org/wiki/Authentic_Narrative_of_the_Death_of_Lord_Nelson)
 - [The quote on Quotewise](https://quotewise.io/q/ga6q2t/)
 
 **Quotewise label:** `COMPOSITE`
+
+---
 
 <a id="disputed"></a>
 ### Disputed
@@ -176,12 +230,20 @@ Evidence supports two or more named speakers, and rules none of them out.[^6]
 
 **What to tell people:** Name each speaker and the evidence for each. Do not pick one.
 
-**Example:** "How can they tell?" (credited to Dorothy Parker and Wilson Mizner). The remark answers the news that Calvin Coolidge was dead. A 1936 book gives it to Parker and a 1938 Esquire article gives it to Mizner. Parker has the stronger case, but both may have said it.
+**Example**
+
+> How can they tell?
+>
+> Credited to Dorothy Parker and Wilson Mizner
+
+The remark answers the news that Calvin Coolidge was dead. A 1936 book gives it to Parker and a 1938 Esquire article gives it to Mizner. Parker has the stronger case, but both may have said it.
 
 - [Quote Investigator: He Is Dead. How Can They Tell?](https://quoteinvestigator.com/2014/07/04/silent/)
 - [The quote on Quotewise](https://quotewise.io/q/hw6zv9/)
 
 **Quotewise label:** `DISPUTED`
+
+---
 
 <a id="apocryphal"></a>
 ### Apocryphal
@@ -198,7 +260,13 @@ Positive evidence rules out the named speaker, no true source has been identifie
 
 **What to tell people:** Say that the evidence is against this person having said it, give that evidence, and say that the true source is unknown.
 
-**Example:** "The hottest places in hell are reserved for those who, in times of great moral crisis, maintain their neutrality." (credited to Dante Alighieri). The line is not in the Inferno, and it contradicts the poem, which does not put the neutral in the hottest place. It seems to have grown out of a misreading of Dante, and no one person is known to have written it.
+**Example**
+
+> The hottest places in hell are reserved for those who, in times of great moral crisis, maintain their neutrality.
+>
+> Credited to Dante Alighieri
+
+The line is not in the Inferno, and it contradicts the poem, which does not put the neutral in the hottest place. It seems to have grown out of a misreading of Dante, and no one person is known to have written it.
 
 - [Quote Investigator: The Hottest Places in Hell](https://quoteinvestigator.com/2015/01/14/hottest/)
 - [The quote on Quotewise](https://quotewise.io/q/d58czi/)
@@ -206,6 +274,8 @@ Positive evidence rules out the named speaker, no true source has been identifie
 **Used differently elsewhere:** Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be evidence against the speaker, and no known true source.
 
 **Quotewise label:** `APOCRYPHAL`
+
+---
 
 <a id="digital-apocrypha"></a>
 ### Digital apocrypha
@@ -222,33 +292,45 @@ A line made in the social-media era and attached to a famous name. Positive evid
 
 **What to tell people:** Say that the line appears to have started online, give the earliest appearance you found, and do not credit the famous name.
 
-**Example:** "The only thing you absolutely have to know is the location of the library." (credited to Albert Einstein). The oldest appearance Quotewise has found is a social media post from November 2010, 55 years after Einstein died. It is not in the standard collections of his quotations.
+**Example**
+
+> The only thing you absolutely have to know is the location of the library.
+>
+> Credited to Albert Einstein
+
+The oldest appearance Quotewise has found is a social media post from November 2010, 55 years after Einstein died. It is not in the standard collections of his quotations.
 
 - [The quote on Quotewise](https://quotewise.io/q/n8c3wu/)
 
 **Used differently elsewhere:** Scholars of games and online fiction have used the phrase for stories outside an official canon. That is a different meaning.
 
-**Quotewise label:** `DIGITAL_APOCRYPHA`
+**Our own term.** Quotewise label: `DIGITAL_APOCRYPHA`
 
-*Our own term for this.*
+---
 
 <a id="misattribution"></a>
 ### Misattribution
 
-Positive evidence rules out the named speaker, and the true source is identified: another speaker, or an earlier print that names no one.[^9]
+Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker is not on record saying the line, or only printed it as a quotation from someone else.[^9]
 
 **People also say:** "wrong person credited"; "misattributed"; "someone else said it"; "that wasn't Einstein"
 
 **How to tell it apart**
 
 - From [Apocryphal](#apocryphal): Misattribution is the stronger claim. You must be able to point to the true source.
-- From [Popularized](#popularized): Check whether the named speaker ever used the line. If they did and made it famous, popularized.
+- From [Popularized](#popularized): If the named speaker is on record saying the line, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution.
 - From [Disputed](#disputed): If the evidence still supports the named speaker as well as someone else, disputed.
 - From [Misquotation](#misquotation): A misattribution has the wrong person. A misquotation has the wrong words.
 
 **What to tell people:** Lead with the true source, then say who usually gets the credit.
 
-**Example:** "Only the dead have seen the end of war." (credited to Plato). The philosopher George Santayana wrote it in Soliloquies in England (1922). It is not in Plato's works. General Douglas MacArthur credited it to Plato in a 1962 speech.
+**Example**
+
+> Only the dead have seen the end of war.
+>
+> Credited to Plato
+
+The philosopher George Santayana wrote it in Soliloquies in England (1922). It is not in Plato's works. General Douglas MacArthur credited it to Plato in a 1962 speech.
 
 - [Plato and his dialogues: frequently asked questions](https://plato-dialogues.org/faq/faq008.htm)
 - [The quote on Quotewise](https://quotewise.io/q/y3k9xp/)
@@ -256,6 +338,8 @@ Positive evidence rules out the named speaker, and the true source is identified
 **Used differently elsewhere:** English Wikiquote also accepts "an unsuccessful search for evidence" as grounds for listing a quote as misattributed, and does not require the true source. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.
 
 **Quotewise label:** `MISATTRIBUTION`, `misattributed`
+
+---
 
 <a id="traditional"></a>
 ### Traditional
@@ -271,7 +355,13 @@ The line is a proverb or folk saying credited to a people, a tradition or no one
 
 **What to tell people:** Credit the tradition, such as "Danish proverb", only if a source for that tradition is on record. Otherwise say "proverb".
 
-**Example:** "Call on God, but row away from the rocks." (credited to Indian proverb). Proverb collections list it as an Indian saying, and no author is expected.
+**Example**
+
+> Call on God, but row away from the rocks.
+>
+> Credited to Indian proverb
+
+Proverb collections list it as an Indian saying, and no author is expected.
 
 - [The Matti Kuusi database of proverbs](https://mattikuusiproverbtypology.fi/m6books/m6books-rp-288)
 - [The quote on Quotewise](https://quotewise.io/q/vkv6se/)
@@ -280,6 +370,9 @@ The line is a proverb or folk saying credited to a people, a tradition or no one
 
 **Quotewise label:** `TRADITIONAL`
 
+[Back to contents](#contents)
+
+<a id="evidence"></a>
 ## Evidence and sources
 
 What you found, and what it is worth.
@@ -298,11 +391,19 @@ Whoever presents the quote has not looked at the evidence for it. Unchecked desc
 
 **What to tell people:** Say that you have not checked it. Do not turn a site's label into your own finding.
 
-**Example:** "What you seek is seeking you." (credited to Rumi). This Goodreads page gives a name and no poem, translator or date. If you repeat the credit from there and look no further, what you have is unchecked.
+**Example**
+
+> What you seek is seeking you.
+>
+> Credited to Rumi
+
+This Goodreads page gives a name and no poem, translator or date. If you repeat the credit from there and look no further, what you have is unchecked.
 
 - [Goodreads: What you seek is seeking you](https://www.goodreads.com/quotes/83089-what-you-seek-is-seeking-you)
 
-*Our own term for this.*
+**Our own term.** Quotewise has no stored label for it.
+
+---
 
 <a id="primary-source"></a>
 ### Primary source
@@ -318,7 +419,13 @@ The work, recording, manuscript or post in which the speaker's words appear firs
 
 **What to tell people:** Give the work, the year and the page or timestamp, so that someone else can check it.
 
-**Example:** "I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman." (credited to Virginia Woolf). The primary source is page 74 of her own book.
+**Example**
+
+> I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman.
+>
+> Credited to Virginia Woolf
+
+The primary source is page 74 of her own book.
 
 - [Virginia Woolf, A Room of One's Own (1929), page 74](https://en.wikisource.org/wiki/Page:A_Room_of_One%27s_Own_(Hogarth_1929).djvu/78)
 - [The quote on Quotewise](https://quotewise.io/q/s5teaz/)
@@ -326,6 +433,8 @@ The work, recording, manuscript or post in which the speaker's words appear firs
 **Used differently elsewhere:** The W3C's PROV standard asks for knowledge recorded at the time, "without benefit from hindsight". Archivists also accept an eyewitness's later recollection, and so does this entry when the speaker is the eyewitness.
 
 **Quotewise label:** `primary_source`
+
+---
 
 <a id="secondary-source"></a>
 ### Secondary source
@@ -341,11 +450,19 @@ A work that reports the speaker's words instead of carrying them first-hand, suc
 
 **What to tell people:** Name it as a report: "quoted in". Follow its citation to the primary source when it gives one.
 
-**Example:** "Success is never final, failure is never fatal." (credited to Winston Churchill). A 1971 biography of the football coach Joe Paterno has him saying that Churchill said this. The book is a secondary source for Churchill's words, and no good evidence stands behind it.
+**Example**
+
+> Success is never final, failure is never fatal.
+>
+> Credited to Winston Churchill
+
+A 1971 biography of the football coach Joe Paterno has him saying that Churchill said this. The book is a secondary source for Churchill's words, and no good evidence stands behind it.
 
 - [Quote Investigator: Success Is Never Final](https://quoteinvestigator.com/2013/09/03/success-final/)
 
 **Quotewise label:** `corroborating`
+
+---
 
 <a id="earliest-known-appearance"></a>
 ### Earliest known appearance
@@ -361,11 +478,19 @@ The oldest dated appearance of a line that anyone has found so far. It can alway
 
 **What to tell people:** Say "earliest known", never "first", and give the date and the place.
 
-**Example:** "Insanity is doing the same thing over and over again and expecting different results." (credited to Albert Einstein). The earliest close match found so far is from 1981: a report about an Al-Anon meeting in The Knoxville News-Sentinel, October 11. Einstein died in 1955.
+**Example**
+
+> Insanity is doing the same thing over and over again and expecting different results.
+>
+> Credited to Albert Einstein
+
+The earliest close match found so far is from 1981: a report about an Al-Anon meeting in The Knoxville News-Sentinel, October 11. Einstein died in 1955.
 
 - [Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again](https://quoteinvestigator.com/2017/03/23/same/)
 
 **Quotewise label:** `earliest_known`
+
+---
 
 <a id="corroborating-evidence"></a>
 ### Corroborating evidence
@@ -381,12 +506,20 @@ Independent evidence that supports the attribution without being the primary sou
 
 **What to tell people:** Say how many independent sources agree, not how many pages repeat the line.
 
-**Example:** "Okay, Houston, we've had a problem here." (credited to Jack Swigert). The recording of the Apollo 13 radio call is the primary source. Jim Lovell, who was aboard, later wrote that Swigert said it. His account is corroborating evidence.
+**Example**
+
+> Okay, Houston, we've had a problem here.
+>
+> Credited to Jack Swigert
+
+The recording of the Apollo 13 radio call is the primary source. Jim Lovell, who was aboard, later wrote that Swigert said it. His account is corroborating evidence.
 
 - [Wikipedia: Houston, we have a problem, quoting the transcript and Lovell](https://en.wikipedia.org/wiki/Houston,_we_have_a_problem)
 - [The quote on Quotewise](https://quotewise.io/q/r7iv6f/)
 
 **Quotewise label:** `corroborating`
+
+---
 
 <a id="refuting-evidence"></a>
 ### Refuting evidence
@@ -402,12 +535,20 @@ Evidence that counts against the named speaker: an anachronism, a denial by the 
 
 **What to tell people:** State the fact that counts against the speaker, with its date and source.
 
-**Example:** "Don't walk in front of me…I may not follow. Don't walk behind me, I may not lead. Walk beside me…just be my friend." (credited to Albert Camus). The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death.
+**Example**
+
+> Don't walk in front of me…I may not follow. Don't walk behind me, I may not lead. Walk beside me…just be my friend.
+>
+> Credited to Albert Camus
+
+The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death.
 
 - [Quote Investigator: Just Walk Beside Me and Be My Friend](https://quoteinvestigator.com/2015/08/23/friend/)
 - [The quote on Quotewise](https://quotewise.io/q/udqpg9/)
 
 **Quotewise label:** `refuting`
+
+---
 
 <a id="negative-search"></a>
 ### Negative search
@@ -423,11 +564,19 @@ A recorded search of a named collection that did not find the line. It says what
 
 **What to tell people:** Name what you searched. "Not found in the Collected Works" is useful; "no evidence" is not.
 
-**Example:** "The most effective way to destroy people is to deny and obliterate their own understanding of their history." (credited to George Orwell). In June 2024 Snopes reported two searches: the Orwell Society's publicity officer searched the digitized Orwell library, and Snopes searched 1984. Neither found the line.
+**Example**
+
+> The most effective way to destroy people is to deny and obliterate their own understanding of their history.
+>
+> Credited to George Orwell
+
+In June 2024 Snopes reported two searches: the Orwell Society's publicity officer searched the digitized Orwell library, and Snopes searched 1984. Neither found the line.
 
 - [Snopes: the Orwell quote about destroying people](https://www.snopes.com/fact-check/george-orwell-destroying-people/)
 
 **Quotewise label:** `negative_search`
+
+---
 
 <a id="not-traced"></a>
 ### Researched and not traced
@@ -444,12 +593,20 @@ Research was done and nothing was found that settles who said the line. It is a 
 
 **What to tell people:** Say "attributed to X; researched and not traced", and list where you looked.
 
-**Example:** "Man is a clever animal who behaves like an imbecile." (credited to Albert Schweitzer). Quotewise searched in December 2026 and found no work of Schweitzer's that contains it, and no evidence that anyone else said it. The quotation site WIST lists it only as attributed.
+**Example**
+
+> Man is a clever animal who behaves like an imbecile.
+>
+> Credited to Albert Schweitzer
+
+Quotewise searched in December 2026 and found no work of Schweitzer's that contains it, and no evidence that anyone else said it. The quotation site WIST lists it only as attributed.
 
 - [WIST: Albert Schweitzer](https://wist.info/author/schweitzer-albert/)
 - [The quote on Quotewise](https://quotewise.io/q/9mxpt9/)
 
-*Our own term for this.*
+**Our own term.** Quotewise label: `not_traced`
+
+---
 
 <a id="propagation-artifact"></a>
 ### Propagation artifact
@@ -465,14 +622,20 @@ A page, post, image or book that shows a wrong credit or wording spreading. It i
 
 **What to tell people:** Use it to explain the mistake. Never count it as support.
 
-**Example:** "I cannot believe that the purpose of life is to be happy." (credited to Gary Keller). The passage is Leo Rosten's. A Goodreads page shows it under Keller's name, which tells you how the wrong credit spreads and nothing about who wrote it.
+**Example**
+
+> I cannot believe that the purpose of life is to be happy.
+>
+> Credited to Gary Keller
+
+The passage is Leo Rosten's. A Goodreads page shows it under Keller's name, which tells you how the wrong credit spreads and nothing about who wrote it.
 
 - [Goodreads: the passage under Gary Keller's name](https://www.goodreads.com/quotes/6577656-i-cannot-believe-that-the-purpose-of-life-is-to)
 - [The quote on Quotewise](https://quotewise.io/q/7n5mst/)
 
-**Quotewise label:** `propagation_artifact`
+**Our own term.** Quotewise label: `propagation_artifact`
 
-*Our own term for this.*
+---
 
 <a id="warranted-relay"></a>
 ### Warranted relay
@@ -488,16 +651,22 @@ A citation taken from a named researcher or work that identifies the primary sou
 
 **What to tell people:** Cite both: the primary source, and "as cited in" the work where you found it.
 
-**Example:** "Well-behaved women seldom make history." (credited to Laurel Thatcher Ulrich). Quote Investigator identifies the source as Ulrich's 1976 article in American Quarterly, volume 28, page 20. If you cite the article on that authority without reading it, say so.
+**Example**
+
+> Well-behaved women seldom make history.
+>
+> Credited to Laurel Thatcher Ulrich
+
+Quote Investigator identifies the source as Ulrich's 1976 article in American Quarterly, volume 28, page 20. If you cite the article on that authority without reading it, say so.
 
 - [Quote Investigator: Well-Behaved Women Seldom Make History](https://quoteinvestigator.com/2012/11/03/well-behaved-women/)
 - [The quote on Quotewise](https://quotewise.io/q/uf8ec3/)
 
 **Used differently elsewhere:** The Chicago Manual of Style writes "quoted in" where APA Style writes "as cited in".
 
-**Quotewise label:** `relayed`
+**Our own term.** Quotewise label: `relayed`
 
-*Our own term for this.*
+---
 
 <a id="sighting"></a>
 ### Sighting
@@ -513,13 +682,19 @@ One recorded appearance of a quote in one place: a page of a book, a post, a mom
 
 **What to tell people:** Give the place and the date you saw it, and keep an archived copy if it is online.
 
-**Example:** "Don't walk in front of me — I may not follow; don't walk behind — I may not lead; walk beside me and just be my friend." (credited to Albert Camus). In December 1971 a Trenton newspaper described a sign with these words in a drug treatment center. That is a sighting: the words were there, under that name. Camus did not write them.
+**Example**
+
+> Don't walk in front of me — I may not follow; don't walk behind — I may not lead; walk beside me and just be my friend.
+>
+> Credited to Albert Camus
+
+In December 1971 a Trenton newspaper described a sign with these words in a drug treatment center. That is a sighting: the words were there, under that name. Camus did not write them.
 
 - [Quote Investigator: Just Walk Beside Me and Be My Friend](https://quoteinvestigator.com/2015/08/23/friend/)
 
-**Quotewise label:** `QuoteSighting`
+**Our own term.** Quotewise label: `QuoteSighting`
 
-*Our own term for this.*
+---
 
 <a id="compendium"></a>
 ### Compendium
@@ -535,10 +710,18 @@ A published collection of quotations chosen by an editor, such as a dictionary o
 
 **What to tell people:** Cite the compendium as the place where you found the line, then follow its citation.
 
-**Example:** "A dwarf standing on the shoulders of a giant may see farther than a giant himself." (credited to Robert Burton). Bartlett's Familiar Quotations prints the line and says where it comes from: The Anatomy of Melancholy, "Democritus to the Reader."
+**Example**
+
+> A dwarf standing on the shoulders of a giant may see farther than a giant himself.
+>
+> Credited to Robert Burton
+
+Bartlett's Familiar Quotations prints the line and says where it comes from: The Anatomy of Melancholy, "Democritus to the Reader."
 
 - [Bartlett's Familiar Quotations: Robert Burton](https://www.bartleby.com/lit-hub/familiar-quotations/robert-burton-1577-1640-john-bartlett)
 - [The quote on Quotewise](https://quotewise.io/q/cad4jf/)
+
+---
 
 <a id="quote-aggregator"></a>
 ### Quote aggregator
@@ -549,15 +732,24 @@ A site, app or account that collects quotations in bulk and usually gives a name
 
 **How to tell it apart**
 
-- From [Compendium](#compendium): Ask who chose the lines and what each one cites. If the answers are "nobody" and "nothing", it is an aggregator.
+- From [Compendium](#compendium): Look for a named editor and for a source with each line. An aggregator has neither.
 - From [Secondary source](#secondary-source): An aggregator's credit is a lead to check, not evidence.
 
 **What to tell people:** Do not cite it as evidence. If it is all you have, call the quote unchecked.
 
-**Example:** "Throw me to the wolves and I'll return leading the pack." (credited to Unknown). The Goodreads page has the line, the word "Unknown" and a count of likes. It has no source and names no editor.
+**Example**
+
+> Throw me to the wolves and I'll return leading the pack.
+>
+> Credited to Unknown
+
+The Goodreads page has the line, the word "Unknown" and a count of likes. It has no source and names no editor.
 
 - [Goodreads: Throw me to the wolves](https://www.goodreads.com/quotes/1290632-throw-me-to-the-wolves-i-ll-return-leading-the)
 
+[Back to contents](#contents)
+
+<a id="wording"></a>
 ## Wording
 
 How the words compare with the words in the source.
@@ -576,12 +768,20 @@ The wording matches the source being cited, word for word. Differences in spelli
 
 **What to tell people:** Say what it matches: "verbatim from the 1854 first edition".
 
-**Example:** "I have nothing to offer but blood, toil, tears and sweat." (credited to Winston Churchill). This matches the published text of his speech of May 13, 1940 word for word. The shorter "blood, sweat and tears" does not.
+**Example**
+
+> I have nothing to offer but blood, toil, tears and sweat.
+>
+> Credited to Winston Churchill
+
+This matches the published text of his speech of May 13, 1940 word for word. The shorter "blood, sweat and tears" does not.
 
 - [International Churchill Society: Blood, Toil, Tears and Sweat](https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/blood-toil-tears-and-sweat-2/)
 - [The quote on Quotewise](https://quotewise.io/q/c9ryx7/)
 
 **Quotewise label:** `VERBATIM`
+
+---
 
 <a id="misquotation"></a>
 ### Misquotation
@@ -592,16 +792,24 @@ A wording that is passed around as someone's exact words when the documented wor
 
 **How to tell it apart**
 
-- From [Misattribution](#misattribution): Right person, wrong words: misquotation. Wrong person: misattribution.
+- From [Misattribution](#misattribution): A misquotation has the right person and the wrong words. A misattribution has the wrong person.
 - From [Variant](#variant): A variant is any other wording, and it may be the speaker's own. A misquotation is presented as exact and is not.
 - From [Paraphrased](#paraphrased): Misquotation names the mistake. Paraphrased is the attribution type for the line that results, when it keeps the speaker's meaning.
 
 **What to tell people:** Give the documented wording first, then the popular one.
 
-**Example:** "Houston, we have a problem." (credited to Jim Lovell). The crew of Apollo 13 said "we've had a problem." The present tense comes from the 1995 film.
+**Example**
+
+> Houston, we have a problem.
+>
+> Credited to Jim Lovell
+
+The crew of Apollo 13 said "we've had a problem." The present tense comes from the 1995 film.
 
 - [NASA: Houston, We've Had a Problem](https://www.nasa.gov/history/houston-weve-had-a-problem/)
 - [Wikipedia: Houston, we have a problem](https://en.wikipedia.org/wiki/Houston,_we_have_a_problem)
+
+---
 
 <a id="variant"></a>
 ### Variant
@@ -618,13 +826,21 @@ Another wording of the same line.[^26]
 
 **What to tell people:** Say which wording you are using and where it comes from.
 
-**Example:** "That's one small step for man, one giant leap for mankind." (credited to Neil Armstrong). This is what listeners heard. Armstrong said he meant "one small step for a man." The two wordings are variants of one line.
+**Example**
+
+> That's one small step for man, one giant leap for mankind.
+>
+> Credited to Neil Armstrong
+
+This is what listeners heard. Armstrong said he meant "one small step for a man." The two wordings are variants of one line.
 
 - [Apollo 11 Lunar Surface Journal: One Small Step](https://apollojournals.org/alsj/a11/a11.step.html)
 
 **Used differently elsewhere:** Merriam-Webster describes a variant as varying from a standard form. Textual editors use it for any difference between texts, as this entry does.
 
 **Quotewise label:** `variant`
+
+---
 
 <a id="excerpt"></a>
 ### Excerpt
@@ -640,7 +856,13 @@ A part taken from one longer passage, with its words unchanged.[^27]
 
 **What to tell people:** Check that the part means the same alone as it does in the passage, and link to the whole passage if you can.
 
-**Example:** "When a man is tired of London, he is tired of life." (credited to Samuel Johnson). It is the middle of a longer sentence: "No, Sir, when a man is tired of London, he is tired of life; for there is in London all that life can afford."
+**Example**
+
+> When a man is tired of London, he is tired of life.
+>
+> Credited to Samuel Johnson
+
+It is the middle of a longer sentence: "No, Sir, when a man is tired of London, he is tired of life; for there is in London all that life can afford."
 
 - [James Boswell, The Life of Samuel Johnson (1791)](https://www.gutenberg.org/files/1564/1564-h/1564-h.htm)
 - [The full passage on Quotewise](https://quotewise.io/q/inq3zu/)
@@ -648,6 +870,8 @@ A part taken from one longer passage, with its words unchanged.[^27]
 **Used differently elsewhere:** Merriam-Webster does not require the words to be unchanged. Archivists do, and so does this entry.
 
 **Quotewise label:** `excerpt_of`
+
+---
 
 <a id="elision"></a>
 ### Elision
@@ -663,10 +887,18 @@ Words left out from inside a quoted passage, with the cut marked, usually by an 
 
 **What to tell people:** Mark every cut, and never cut a word that changes the meaning, such as "not".
 
-**Example:** "No man is an island, entire of itself . . . any man's death diminishes me, because I am involved in mankind." (credited to John Donne). Both parts come from one passage, in their original order. The dots mark the lines about the clod and the promontory that were left out.
+**Example**
+
+> No man is an island, entire of itself . . . any man's death diminishes me, because I am involved in mankind.
+>
+> Credited to John Donne
+
+Both parts come from one passage, in their original order. The dots mark the lines about the clod and the promontory that were left out.
 
 - [The New York Times review of For Whom the Bell Tolls, October 20, 1940](https://www.nytimes.com/1940/10/20/archives/the-new-novel-by-hemingway-for-whom-the-bell-tolls-is-the-best-book.html)
 - [The full passage on Quotewise](https://quotewise.io/q/43hb2b/)
+
+---
 
 <a id="translation"></a>
 ### Translation
@@ -682,12 +914,20 @@ The line in a language other than the one it was said or written in. The words b
 
 **What to tell people:** Name the translator, and give the original wording if you have it.
 
-**Example:** "Whereof one cannot speak, thereof one must be silent." (credited to Ludwig Wittgenstein, translated by C. K. Ogden). Wittgenstein wrote "Wovon man nicht sprechen kann, darüber muss man schweigen." Pears and McGuinness translated the same sentence as "What we cannot speak about we must pass over in silence."
+**Example**
+
+> Whereof one cannot speak, thereof one must be silent.
+>
+> Credited to Ludwig Wittgenstein, translated by C. K. Ogden
+
+Wittgenstein wrote "Wovon man nicht sprechen kann, darüber muss man schweigen." Pears and McGuinness translated the same sentence as "What we cannot speak about we must pass over in silence."
 
 - [Tractatus Logico-Philosophicus, German and both translations side by side](https://people.umass.edu/klement/tlp/tlp.html)
 - [The quote on Quotewise](https://quotewise.io/q/69f8g4/)
 
 **Quotewise label:** `translation`, `intra_translation`, `cross_translation`
+
+---
 
 <a id="literal-translation"></a>
 ### Literal translation
@@ -703,9 +943,17 @@ A translation that stays as close as it can to the original's words and order, e
 
 **What to tell people:** Label it as literal, and say who made it.
 
-**Example:** "Seven times falling down, eight times rising up." (credited to Japanese proverb). This follows the Japanese "nana korobi ya oki" piece by piece. The version people quote in English is "Fall down seven times, stand up eight."
+**Example**
+
+> Seven times falling down, eight times rising up.
+>
+> Credited to Japanese proverb
+
+This follows the Japanese "nana korobi ya oki" piece by piece. The version people quote in English is "Fall down seven times, stand up eight."
 
 - [Wiktionary: nana korobi ya oki](https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D)
+
+---
 
 <a id="revision"></a>
 ### Revision
@@ -721,12 +969,20 @@ A later wording made on purpose by the speaker or an editor of their work, such 
 
 **What to tell people:** Say which edition or date the wording comes from.
 
-**Example:** "A host, of golden daffodils" (credited to William Wordsworth). The poem said "dancing Daffodils" when it was first published in 1807. Wordsworth changed the word to "golden" for the 1815 edition. Both are his.
+**Example**
+
+> A host, of golden daffodils
+>
+> Credited to William Wordsworth
+
+The poem said "dancing Daffodils" when it was first published in 1807. Wordsworth changed the word to "golden" for the 1815 edition. Both are his.
 
 - [Wikipedia: I Wandered Lonely as a Cloud](https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud)
 - [The quote on Quotewise](https://quotewise.io/q/ut8qij/)
 
 **Quotewise label:** `revision_of`
+
+---
 
 <a id="canonical-wording"></a>
 ### Canonical wording
@@ -738,16 +994,24 @@ The wording chosen as the reference for a line, because it has the best evidence
 **How to tell it apart**
 
 - From [Verbatim](#verbatim): Canonical is a choice among wordings. Verbatim says a wording matches one source.
-- From [Variant](#variant): The best-known wording is often a variant. Fame does not make a wording canonical.
+- From [Variant](#variant): The best-known wording is often a variant. The canonical wording is the one with the best evidence.
 
 **What to tell people:** Say why this wording is the reference, for example "as printed in the first edition".
 
-**Example:** "That's one small step for a man, one giant leap for mankind." (credited to Neil Armstrong). Quotewise uses the wording Armstrong said he intended as the reference, and records "for man" as a variant. Another collection could choose the wording people heard, as long as it says so.
+**Example**
+
+> That's one small step for a man, one giant leap for mankind.
+>
+> Credited to Neil Armstrong
+
+Quotewise uses the wording Armstrong said he intended as the reference, and records "for man" as a variant. Another collection could choose the wording people heard, as long as it says so.
 
 - [Apollo 11 Lunar Surface Journal: One Small Step](https://apollojournals.org/alsj/a11/a11.step.html)
 - [The quote on Quotewise](https://quotewise.io/q/wbzazq/)
 
 **Quotewise label:** `canonical`
+
+---
 
 <a id="nested-quote"></a>
 ### Nested quote
@@ -763,12 +1027,21 @@ One person's quoted words with another person's words quoted inside them.[^33]
 
 **What to tell people:** Credit the inner words to the inner speaker, and name the person who reported them.
 
-**Example:** "It was the poet June Jordan who wrote 'We are the ones we have been waiting for.'" (credited to Alice Walker). The sentence is Walker's. The words inside the quotation marks are Jordan's.
+**Example**
+
+> It was the poet June Jordan who wrote 'We are the ones we have been waiting for.'
+>
+> Credited to Alice Walker
+
+The sentence is Walker's. The words inside the quotation marks are Jordan's.
 
 - [Alice Walker, excerpt from We Are the Ones We Have Been Waiting For](https://www.feminist.com/resources/artspeech/genwom/wearetheones.html)
 
 **Quotewise label:** `nested`
 
+[Back to contents](#contents)
+
+<a id="people"></a>
 ## People and origins
 
 Who the words come from, and who passed them on.
@@ -787,12 +1060,20 @@ The person, character, group, work or tradition that the words come from. It is 
 
 **What to tell people:** Name the originator first. Name anyone else by their part: translator, relayer, actor.
 
-**Example:** "We are the ones we have been waiting for." (credited to June Jordan). Jordan is the originator. Alice Walker, who is often credited, made the line famous and named Jordan as its author.
+**Example**
+
+> We are the ones we have been waiting for.
+>
+> Credited to June Jordan
+
+Jordan is the originator. Alice Walker, who is often credited, made the line famous and named Jordan as its author.
 
 - [June Jordan, Poem for South African Women](https://www.junejordan.net/poem-for-south-african-women.html)
 - [The quote on Quotewise](https://quotewise.io/q/fpi5s4/)
 
 **Quotewise label:** `originator`
+
+---
 
 <a id="character"></a>
 ### Character
@@ -808,12 +1089,20 @@ A fictional speaker. The words are the character's inside the story and the writ
 
 **What to tell people:** Name the character, the work and the writer.
 
-**Example:** "You never really understand a person until you consider things from his point of view." (credited to Atticus Finch, in To Kill a Mockingbird by Harper Lee). Atticus says it to his daughter Scout in chapter 3. A full credit names the character, the book and the writer.
+**Example**
+
+> You never really understand a person until you consider things from his point of view.
+>
+> Credited to Atticus Finch, in To Kill a Mockingbird by Harper Lee
+
+Atticus says it to his daughter Scout in chapter 3. A full credit names the character, the book and the writer.
 
 - [SparkNotes: Atticus Finch quotes](https://www.sparknotes.com/lit/mocking/quotes/character/atticus/)
 - [The quote on Quotewise](https://quotewise.io/q/u7gbck/)
 
 **Quotewise label:** `character`
+
+---
 
 <a id="tradition"></a>
 ### Tradition
@@ -830,12 +1119,20 @@ A culture or people credited as the source of its proverbs and folk sayings.[^36
 
 **What to tell people:** Name the tradition as narrowly as a source supports. "African proverb" is usually a sign that nobody checked.
 
-**Example:** "Fall down seven times, stand up eight." (credited to Japanese proverb). The credit goes to Japanese tradition. There is no single speaker to name.
+**Example**
+
+> Fall down seven times, stand up eight.
+>
+> Credited to Japanese proverb
+
+The credit goes to Japanese tradition. There is no single speaker to name.
 
 - [Wiktionary: fall seven times, stand up eight](https://en.wiktionary.org/wiki/fall_seven_times,_stand_up_eight)
 - [The quote on Quotewise](https://quotewise.io/q/k8iqxr/)
 
 **Quotewise label:** `tradition`
+
+---
 
 <a id="lore"></a>
 ### Lore
@@ -851,11 +1148,19 @@ The sayings of a family, a team, a workplace or an online community, passed arou
 
 **What to tell people:** Credit the group: "a saying in my family".
 
-**Example:** "Slow is smooth, smooth is fast." (credited to military units, often the Navy SEALs). The saying was passed around in military training, and no author is known. It has since spread well beyond the units that used it.
+**Example**
+
+> Slow is smooth, smooth is fast.
+>
+> Credited to military units, often the Navy SEALs
+
+The saying was passed around in military training, and no author is known. It has since spread well beyond the units that used it.
 
 - [Wiktionary: slow is smooth, smooth is fast](https://en.wiktionary.org/wiki/slow_is_smooth,_smooth_is_fast)
 
 **Quotewise label:** `lore`
+
+---
 
 <a id="collective"></a>
 ### Collective
@@ -871,16 +1176,24 @@ A named group whose members can be listed and which is credited as one voice, su
 
 **What to tell people:** Credit the group, and add the member who wrote or said the line when that is known.
 
-**Example:** "Individuals and interactions over processes and tools" (credited to the authors of the Agile Manifesto). Seventeen named people signed the manifesto and speak in it as "we."
+**Example**
+
+> Individuals and interactions over processes and tools
+>
+> Credited to the authors of the Agile Manifesto
+
+Seventeen named people signed the manifesto and speak in it as "we."
 
 - [Manifesto for Agile Software Development](https://agilemanifesto.org/)
 
 **Quotewise label:** `collective`
 
+---
+
 <a id="anonymous"></a>
 ### Anonymous
 
-The line has an author, and research has not been able to identify one. It is a finding.[^39]
+The line has an author, and research has not been able to identify one.[^39]
 
 **People also say:** "nobody knows who wrote it"; "author lost"; "anon"
 
@@ -891,13 +1204,21 @@ The line has an author, and research has not been able to identify one. It is a 
 
 **What to tell people:** Say "anonymous" only if someone has looked. Give the earliest known appearance.
 
-**Example:** "Insanity is doing the same thing over and over again and expecting different results." (credited to Anonymous). Many researchers have looked for an author. The evidence points to a twelve-step community, where members do not give their names, and no one has been identified.
+**Example**
+
+> Insanity is doing the same thing over and over again and expecting different results.
+>
+> Credited to Anonymous
+
+Many researchers have looked for an author. The evidence points to a twelve-step community, where members do not give their names, and no one has been identified.
 
 - [Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again](https://quoteinvestigator.com/2017/03/23/same/)
 
 **Used differently elsewhere:** Merriam-Webster treats "anonymous" as covering any unknown author. Style guides keep it for works signed that way. Here, it means that research was done and found no author.
 
 **Quotewise label:** `anonymous`
+
+---
 
 <a id="unknown"></a>
 ### Unknown
@@ -908,16 +1229,24 @@ The author has not been identified, and the research has not been done.[^40]
 
 **How to tell it apart**
 
-- From [Anonymous](#anonymous): Unknown is a gap to fill. Anonymous is an answer.
+- From [Anonymous](#anonymous): Unknown means that nobody has researched the author yet. Anonymous means that someone did and could not identify one.
 - From [Unchecked](#unchecked): Unknown is about a quote with no name. Unchecked can be about a quote with a name that nobody has tested.
 
 **What to tell people:** Say "author not yet identified", not "anonymous".
 
-**Example:** "Throw me to the wolves and I'll return leading the pack." (credited to Unknown). The page says "Unknown" and does not say that anyone looked. If you research the line and still find no author, it becomes anonymous.
+**Example**
+
+> Throw me to the wolves and I'll return leading the pack.
+>
+> Credited to Unknown
+
+The page says "Unknown" and does not say that anyone looked. If you research the line and still find no author, it becomes anonymous.
 
 - [Goodreads: Throw me to the wolves](https://www.goodreads.com/quotes/1290632-throw-me-to-the-wolves-i-ll-return-leading-the)
 
 **Quotewise label:** `unknown`
+
+---
 
 <a id="pen-name"></a>
 ### Pen name
@@ -933,13 +1262,21 @@ A name that a writer publishes under instead of their own.[^41]
 
 **What to tell people:** Use the name the work was published under, and add the legal name if it is public and helps the reader.
 
-**Example:** "What do we live for, if it is not to make life less difficult to each other?" (credited to George Eliot). George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Middlemarch.
+**Example**
+
+> What do we live for, if it is not to make life less difficult to each other?
+>
+> Credited to George Eliot
+
+George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Middlemarch.
 
 - [George Eliot, Middlemarch, chapter 72](https://en.wikisource.org/wiki/Middlemarch_(1874)/Chapter_72)
 - [Wikipedia: George Eliot](https://en.wikipedia.org/wiki/George_Eliot)
 - [The quote on Quotewise](https://quotewise.io/q/jqex3m/)
 
 **Quotewise label:** `pen_name_of`
+
+---
 
 <a id="ghostwriter"></a>
 ### Ghostwriter
@@ -955,10 +1292,18 @@ A person who writes words that another person delivers or publishes as their own
 
 **What to tell people:** Credit the person who delivered or signed it, and add the writer when that is documented.
 
-**Example:** "Mr. Gorbachev, tear down this wall!" (credited to Ronald Reagan). Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to write the speech and producing the draft. The quote is still Reagan's.
+**Example**
+
+> Mr. Gorbachev, tear down this wall!
+>
+> Credited to Ronald Reagan
+
+Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to write the speech and producing the draft. The quote is still Reagan's.
 
 - [Peter Robinson, "Tear Down This Wall," National Archives, Prologue, Summer 2007](https://www.archives.gov/publications/prologue/2007/summer/berlin.html)
 - [The quote on Quotewise](https://quotewise.io/q/kpyiw8/)
+
+---
 
 <a id="relayer"></a>
 ### Relayer
@@ -974,13 +1319,22 @@ A person who reports another person's words. The report is only as good as the r
 
 **What to tell people:** Name both: "X, as reported by Y", with the date of the report.
 
-**Example:** "When a man is tired of London, he is tired of life." (credited to Samuel Johnson). Johnson said it in conversation. We have it because James Boswell wrote it down, so Boswell is the relayer.
+**Example**
+
+> When a man is tired of London, he is tired of life.
+>
+> Credited to Samuel Johnson
+
+Johnson said it in conversation. We have it because James Boswell wrote it down, so Boswell is the relayer.
 
 - [James Boswell, The Life of Samuel Johnson (1791)](https://www.gutenberg.org/files/1564/1564-h/1564-h.htm)
 - [The quote on Quotewise](https://quotewise.io/q/gxd3h9/)
 
-*Our own term for this.*
+**Our own term.** Quotewise has no stored label for it.
 
+[Back to contents](#contents)
+
+<a id="errors"></a>
 ## How errors spread
 
 Named patterns that put the wrong name or wording on a line.
@@ -999,10 +1353,18 @@ The way a line moves from a lesser-known originator to a more famous person whos
 
 **What to tell people:** Treat a perfect match between a line and a famous personality as a reason to check it.
 
-**Example:** "Success is not final, failure is not fatal: it is the courage to continue that counts." (credited to Winston Churchill). The saying grew out of older ones over several decades. By the 1960s it was credited to Churchill, with no real evidence.
+**Example**
+
+> Success is not final, failure is not fatal: it is the courage to continue that counts.
+>
+> Credited to Winston Churchill
+
+The saying grew out of older ones over several decades. By the 1960s it was credited to Churchill, with no real evidence.
 
 - [Quote Investigator: Success Is Never Final](https://quoteinvestigator.com/2013/09/03/success-final/)
 - [The quote on Quotewise](https://quotewise.io/q/hyrrev/)
+
+---
 
 <a id="quotation-magnet"></a>
 ### Quotation magnet
@@ -1018,10 +1380,18 @@ A famous person to whom many lines are credited that they never said, such as Ma
 
 **What to tell people:** Ask for a primary source before you credit a line to a magnet.
 
-**Example:** "The definition of insanity is doing the same experiment and expecting different results." (credited to Albert Einstein). The saying is not Einstein's, and the link to him appeared many years after his death. His name attracts lines about science and intelligence.
+**Example**
+
+> The definition of insanity is doing the same experiment and expecting different results.
+>
+> Credited to Albert Einstein
+
+The saying is not Einstein's, and the link to him appeared many years after his death. His name attracts lines about science and intelligence.
 
 - [Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again](https://quoteinvestigator.com/2017/03/23/same/)
 - [The quote on Quotewise](https://quotewise.io/q/qkdx46/)
+
+---
 
 <a id="matthew-effect"></a>
 ### Matthew Effect
@@ -1037,12 +1407,20 @@ The tendency of people who are already well known to receive more credit than le
 
 **What to tell people:** Use it to explain a pattern of credit, not as evidence about one line.
 
-**Example:** "We read to know we are not alone." (credited to C. S. Lewis). William Nicholson wrote it for Shadowlands (1993), a film about Lewis. The credit went to the more famous of the two.
+**Example**
+
+> We read to know we are not alone.
+>
+> Credited to C. S. Lewis
+
+William Nicholson wrote it for Shadowlands (1993), a film about Lewis. The credit went to the more famous of the two.
 
 - [C. S. Lewis Foundation: Quotes Misattributed to C. S. Lewis](https://www.cslewis.org/aboutus/faq/quotes-misattributed/)
 - [The quote on Quotewise](https://quotewise.io/q/2fvuyj/)
 
 **Used differently elsewhere:** Merton described credit in science. Its use for quotations is an extension.
+
+---
 
 <a id="stigler-s-law"></a>
 ### Stigler's Law
@@ -1057,12 +1435,20 @@ The observation that no scientific discovery is named after its original discove
 
 **What to tell people:** Mention it as background. It proves nothing about a given quote.
 
-**Example:** "Generally there is Stigler's law of eponymy that says that a scientific notion is never attributed to the right person; in particular, the law is not due to Stigler." (credited to Dennis Lindley). Stigler himself credited the idea to the sociologist Robert K. Merton, so the law is an example of itself.
+**Example**
+
+> Generally there is Stigler's law of eponymy that says that a scientific notion is never attributed to the right person; in particular, the law is not due to Stigler.
+>
+> Credited to Dennis Lindley
+
+Stigler himself credited the idea to the sociologist Robert K. Merton, so the law is an example of itself.
 
 - [Wikiquote: Dennis Lindley, Understanding Uncertainty (2006), page xv](https://en.wikiquote.org/wiki/Dennis_Lindley)
 - [The quote on Quotewise](https://quotewise.io/q/h944mf/)
 
 **Used differently elsewhere:** The law is about scientific discoveries. Its use for quotations is an extension.
+
+---
 
 <a id="paraphrase-hardening"></a>
 ### Paraphrase hardening
@@ -1078,11 +1464,20 @@ What happens when a summary of someone's view gains quotation marks as it is rep
 
 **What to tell people:** Look for the first version without quotation marks, and credit the summary to the person who wrote it.
 
-**Example:** "I disapprove of what you say, but I will defend to the death your right to say it." (credited to Voltaire). Evelyn Beatrice Hall probably wrote it in 1906, in The Friends of Voltaire, to describe his attitude. It is not in Voltaire's works.
+**Example**
+
+> I disapprove of what you say, but I will defend to the death your right to say it.
+>
+> Credited to Voltaire
+
+Evelyn Beatrice Hall probably wrote it in 1906, in The Friends of Voltaire, to describe his attitude. It is not in Voltaire's works.
 
 - [Quote Investigator: I Disapprove of What You Say](https://quoteinvestigator.com/2015/06/01/defend-say/)
 - [The quote on Quotewise](https://quotewise.io/q/ecinr6/)
 
+[Back to contents](#contents)
+
+<a id="usage"></a>
 ## Using a quote
 
 The job a quote does in a piece of writing, and how to credit it.
@@ -1096,20 +1491,63 @@ A quotation set at the head of a book, chapter or article to open its question o
 
 **How to tell it apart**
 
+- From [Endograph](#endograph): An epigraph stands before the text begins. An endograph is a quotation inside the text.
 - From [Pull quote](#pull-quote): An epigraph comes from another work. A pull quote is taken from the piece itself.
 - From [Closer](#closer): An epigraph raises the question. A closer comes at the end.
 
 **What to tell people:** Suggest a line that the piece makes clearer, not one that states its conclusion.
 
-**Example:** "No man is an island, entire of itself" (credited to John Donne). Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (1940) and took his title from it.
+**Example**
+
+> No man is an island, entire of itself
+>
+> Credited to John Donne
+
+Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (1940) and took his title from it.
 
 - [The New York Times review of For Whom the Bell Tolls, October 20, 1940](https://www.nytimes.com/1940/10/20/archives/the-new-novel-by-hemingway-for-whom-the-bell-tolls-is-the-best-book.html)
 - [The quote on Quotewise](https://quotewise.io/q/43hb2b/)
 
+---
+
+<a id="endograph"></a>
+### Endograph
+
+A quotation set inside the body of a work, where one writer quotes another in the running text.[^53][^54][^55]
+
+**People also say:** "a quote in the middle of a chapter"; "a quote inside the text"; "one author quoting another"
+
+**How to tell it apart**
+
+- From [Epigraph](#epigraph): An epigraph stands at the head of the work or chapter, before the text begins. An endograph is inside the text.
+- From [Closer](#closer): A closer is the last line of the piece. An endograph has more of the writer's own text after it.
+- From [Pull quote](#pull-quote): An endograph quotes someone else. A pull quote repeats the piece's own words.
+- From [Misattribution](#misattribution): The words belong to the person quoted. Crediting an endograph to the author of the book it appears in is a misattribution.
+
+**What to tell people:** Credit the person quoted, and name the work where you found it: "T. S. Eliot, quoted in Martin Luther King Jr., Letter from a Birmingham Jail".
+
+**Example**
+
+> The last temptation is the greatest treason: To do the right deed for the wrong reason.
+>
+> Credited to T. S. Eliot
+
+Martin Luther King Jr. quotes the line inside his "Letter from a Birmingham Jail" (1963), introduces it with "As T. S. Eliot has said", and goes on writing. It comes from Eliot's play Murder in the Cathedral (1935).
+
+- [Letter from a Birmingham Jail, African Studies Center, University of Pennsylvania](https://www.africa.upenn.edu/Articles_Gen/Letter_Birmingham.html)
+- [The International T. S. Eliot Society: popular quotations attributed to Eliot](https://sites.lsa.umich.edu/tseliotsociety/resources-and-projects/popular-quotations-attributed-to-t-s-eliot)
+- [The quote on Quotewise](https://quotewise.io/q/9kryy3/)
+
+**Used differently elsewhere:** In mathematics, an endograph is the set of points on or below the graph of a function, also called a hypograph.
+
+**Our own term.** Quotewise has no stored label for it.
+
+---
+
 <a id="borrowed-authority"></a>
 ### Borrowed authority
 
-A quotation used because the reader trusts the speaker on this subject.[^53]
+A quotation used because the reader trusts the speaker on this subject.[^56]
 
 **People also say:** "a big name to back me up"; "an expert who agrees"
 
@@ -1117,16 +1555,24 @@ A quotation used because the reader trusts the speaker on this subject.[^53]
 
 - From [Evidence quote](#evidence-quote): Borrowed authority depends on who is speaking. An evidence quote depends on what they saw or did.
 
-**What to tell people:** Check that this is the speaker's own field, and that a source is on record. A famous name on an unsourced line is the riskiest quote in a piece.
+**What to tell people:** Check that this is the speaker's own field, and that a source is on record.
 
-**Example:** "Omit needless words." (credited to William Strunk Jr.). An editor who puts this in a style guide is relying on Strunk's standing as the author of The Elements of Style.
+**Example**
+
+> Omit needless words.
+>
+> Credited to William Strunk Jr.
+
+An editor who puts this in a style guide is relying on Strunk's standing as the author of The Elements of Style.
 
 - [William Strunk Jr., The Elements of Style, rule 13](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm)
+
+---
 
 <a id="evidence-quote"></a>
 ### Evidence quote
 
-A quotation from someone who was there, or who did the thing, used to show what happened.[^54]
+A quotation from someone who was there, or who did the thing, used to show what happened.[^57]
 
 **People also say:** "someone who was there"; "a first-hand account"
 
@@ -1137,35 +1583,51 @@ A quotation from someone who was there, or who did the thing, used to show what 
 
 **What to tell people:** Choose specific wording: a number, a decision or a moment. Give the source and the year.
 
-**Example:** "Okay, Houston, we've had a problem here." (credited to Jack Swigert). A history of Apollo 13 quotes it to show what the crew reported, and when. It would count even if you had never heard of Swigert.
+**Example**
+
+> Okay, Houston, we've had a problem here.
+>
+> Credited to Jack Swigert
+
+A history of Apollo 13 quotes it to show what the crew reported, and when. It would count even if you had never heard of Swigert.
 
 - [NASA: Houston, We've Had a Problem](https://www.nasa.gov/history/houston-weve-had-a-problem/)
 - [The quote on Quotewise](https://quotewise.io/q/r7iv6f/)
 
-*Our own term for this.*
+**Our own term.** Quotewise has no stored label for it.
+
+---
 
 <a id="counterpoint"></a>
 ### Counterpoint
 
-A quotation that puts the strongest fair version of the view a piece argues against.[^55]
+A quotation that puts the strongest fair version of the view a piece argues against.[^58]
 
 **People also say:** "a quote that disagrees"; "the other side"
 
 **How to tell it apart**
 
-- From [Borrowed authority](#borrowed-authority): Borrowed authority supports the writer. A counterpoint tests them.
+- From [Borrowed authority](#borrowed-authority): Borrowed authority supports the writer's argument. A counterpoint states the case against it.
 - From [Refuting evidence](#refuting-evidence): A counterpoint opposes an argument. Refuting evidence opposes an attribution.
 
 **What to tell people:** Quote a real person who held the view, on the view itself, and in context.
 
-**Example:** "Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)" (credited to Walt Whitman). A writer arguing that good thinkers are consistent could quote Whitman against that view, and then answer him.
+**Example**
+
+> Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)
+>
+> Credited to Walt Whitman
+
+A writer arguing that good thinkers are consistent could quote Whitman against that view, and then answer him.
 
 - [The quote on Quotewise](https://quotewise.io/q/h5iex8/)
+
+---
 
 <a id="closer"></a>
 ### Closer
 
-A quotation used as the last line of a piece to leave its idea with the reader.[^56]
+A quotation used as the last line of a piece to leave its idea with the reader.[^59]
 
 **People also say:** "a quote to end on"; "a last line"
 
@@ -1176,14 +1638,22 @@ A quotation used as the last line of a piece to leave its idea with the reader.[
 
 **What to tell people:** Read the ending without it. If the writer's own last line is better, say so.
 
-**Example:** "What do we live for, if it is not to make life less difficult to each other?" (credited to George Eliot). A speaker could end a thank-you talk to volunteers on this question.
+**Example**
+
+> What do we live for, if it is not to make life less difficult to each other?
+>
+> Credited to George Eliot
+
+A speaker could end a thank-you talk to volunteers on this question.
 
 - [George Eliot, Middlemarch, chapter 72](https://en.wikisource.org/wiki/Middlemarch_(1874)/Chapter_72)
+
+---
 
 <a id="pull-quote"></a>
 ### Pull quote
 
-A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^57]
+A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^60]
 
 **People also say:** "the big quote in the middle of an article"; "a highlighted line"
 
@@ -1194,14 +1664,22 @@ A short passage taken from a piece and set in large type inside the same piece t
 
 **What to tell people:** Keep the words exactly as they stand in the piece.
 
-**Example:** "Well-behaved women seldom make history." (credited to Laurel Thatcher Ulrich). A magazine that reprinted Ulrich's article could set this sentence in large type beside the paragraph it comes from.
+**Example**
+
+> Well-behaved women seldom make history.
+>
+> Credited to Laurel Thatcher Ulrich
+
+A magazine that reprinted Ulrich's article could set this sentence in large type beside the paragraph it comes from.
 
 - [Quote Investigator: Well-Behaved Women Seldom Make History](https://quoteinvestigator.com/2012/11/03/well-behaved-women/)
+
+---
 
 <a id="credit-line"></a>
 ### Credit line
 
-The short line shown with a quote that says who said it and, at its best, where and when.[^58]
+The short line shown with a quote that says who said it and, at its best, where and when.[^61]
 
 **People also say:** "the name under the quote"; "the dash and the name"; "how do I credit it"
 
@@ -1212,14 +1690,22 @@ The short line shown with a quote that says who said it and, at its best, where 
 
 **What to tell people:** Give the name, the work and the year. If the evidence is weak, write "attributed to".
 
-**Example:** "When a man is tired of London, he is tired of life." (credited to Samuel Johnson). A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of Samuel Johnson (1791).
+**Example**
+
+> When a man is tired of London, he is tired of life.
+>
+> Credited to Samuel Johnson
+
+A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of Samuel Johnson (1791).
 
 - [James Boswell, The Life of Samuel Johnson (1791)](https://www.gutenberg.org/files/1564/1564-h/1564-h.htm)
+
+---
 
 <a id="citation"></a>
 ### Citation
 
-A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^59]
+A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^62]
 
 **People also say:** "a footnote"; "how do I cite this"; "MLA, Chicago or APA"
 
@@ -1230,7 +1716,13 @@ A reference to a source written in a set style, such as MLA, Chicago or APA, so 
 
 **What to tell people:** Cite the source you used. If you did not see the original, write "as cited in".
 
-**Example:** "I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman." (credited to Virginia Woolf). In MLA style, the list of works cited has "Woolf, Virginia. A Room of One's Own. Hogarth Press, 1929." and the sentence that uses the quote ends with (74).
+**Example**
+
+> I would venture to guess that Anon, who wrote so many poems without signing them, was often a woman.
+>
+> Credited to Virginia Woolf
+
+In MLA style, the list of works cited has "Woolf, Virginia. A Room of One's Own. Hogarth Press, 1929." and the sentence that uses the quote ends with (74).
 
 - [Virginia Woolf, A Room of One's Own (1929), page 74](https://en.wikisource.org/wiki/Page:A_Room_of_One%27s_Own_(Hogarth_1929).djvu/78)
 
@@ -1238,6 +1730,9 @@ A reference to a source written in a set style, such as MLA, Chicago or APA, so 
 
 **Quotewise label:** `citation`
 
+[Back to contents](#contents)
+
+<a id="sources"></a>
 ## Sources
 
 [^1]: The types answer one question, what the evidence says about the speaker, and follow the attribution whitepaper by Quotewise. "Direct" is an ordinary word, and we know of no single origin for this use. <https://quotewise.io/about/methodology/>
@@ -1292,10 +1787,13 @@ A reference to a source written in a set style, such as MLA, Chicago or APA, so 
 [^50]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
 [^51]: Origin not known. A few recent web pages use the phrase. Quote Investigator describes a case, a paraphrase that gained quotation marks and Albert Einstein's name. <https://quoteinvestigator.com/2013/09/18/intuitive-mind/>
 [^52]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
-[^53]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
-[^54]: The name is ours, for a common practice.
-[^55]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
-[^56]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
-[^57]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
-[^58]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
-[^59]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
+[^53]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
+[^54]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
+[^55]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
+[^56]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
+[^57]: The name is ours, for a common practice.
+[^58]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
+[^59]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
+[^60]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
+[^61]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
+[^62]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
