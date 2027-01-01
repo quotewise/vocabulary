@@ -59,7 +59,16 @@ class BuildTest(unittest.TestCase):
     def test_retired_term_points_to_its_replacement(self):
         data = copy.deepcopy(DATA)
         data["terms"][0].update(retired=True, replaced_by="beta")
+        self.assertEqual(check(data), [])
         self.assertIn("Retired. Use [Beta](#beta)", render(data))
+
+    def test_retired_term_without_a_usable_replacement_is_named(self):
+        for target in (None, "gamma", "alpha"):
+            data = copy.deepcopy(DATA)
+            data["terms"][0].update(retired=True, replaced_by=target)
+            self.assertEqual(
+                check(data), [f"term alpha: retired, so replaced_by must name a term in use, not {target}"]
+            )
 
 
 if __name__ == "__main__":

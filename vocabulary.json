@@ -15,7 +15,7 @@
     {
       "id": "attribution-types",
       "name": "Attribution types",
-      "description": "What the evidence says about the person credited. Each quote gets one."
+      "description": "What the evidence says about the person credited. Each attribution gets one. The same words can be direct for one person and popularized for another."
     },
     {
       "id": "evidence",
@@ -60,35 +60,25 @@
     },
     {
       "id": "saying",
-      "question": "Is it a proverb or folk saying credited to a people, a tradition or no one, rather than to a named person?",
+      "question": "Who is the quote credited to?",
       "answers": [
         {
-          "answer": "Yes",
-          "term": "traditional"
-        },
-        {
-          "answer": "No",
-          "question": "ruled-out"
-        }
-      ]
-    },
-    {
-      "id": "ruled-out",
-      "question": "Does positive evidence rule out the named speaker as the origin? A search that found nothing does not.",
-      "answers": [
-        {
-          "answer": "Yes",
+          "answer": "A named person, character, work or group",
           "question": "true-source"
         },
         {
-          "answer": "No",
-          "question": "rivals"
+          "answer": "A people or a tradition, or no one because it is a proverb, folk saying or folk rhyme",
+          "term": "traditional"
+        },
+        {
+          "answer": "No one, because research has not found the author",
+          "term": "anonymous"
         }
       ]
     },
     {
       "id": "true-source",
-      "question": "Is the true source identified: another speaker, or an earlier print that names no one?",
+      "question": "Does an identified source show that the line, in the same or nearly the same words, began with someone else, or was in print before the named speaker could have said it? If someone only reworded the named speaker's own documented statement, answer no.",
       "answers": [
         {
           "answer": "Yes",
@@ -96,7 +86,7 @@
         },
         {
           "answer": "No",
-          "question": "online"
+          "question": "primary"
         }
       ]
     },
@@ -115,8 +105,58 @@
       ]
     },
     {
+      "id": "primary",
+      "question": "Is a primary source documented for these words, or for the named speaker's original words behind them?",
+      "answers": [
+        {
+          "answer": "Yes",
+          "question": "wording"
+        },
+        {
+          "answer": "No",
+          "question": "ruled-out"
+        }
+      ]
+    },
+    {
+      "id": "wording",
+      "question": "How does the line compare with that source?",
+      "answers": [
+        {
+          "answer": "The same words, or a faithful translation of them",
+          "term": "direct"
+        },
+        {
+          "answer": "One statement, with the same meaning in other words",
+          "term": "paraphrased"
+        },
+        {
+          "answer": "Separate documented statements of theirs, joined, even if a few words also changed",
+          "term": "composite"
+        },
+        {
+          "answer": "Changed words that change the meaning",
+          "term": "misquotation"
+        }
+      ]
+    },
+    {
+      "id": "ruled-out",
+      "question": "Does positive evidence rule out the named speaker, such as a word from after their time or their own denial? A search that found nothing does not, and neither does a first appearance long after their death.",
+      "answers": [
+        {
+          "answer": "Yes",
+          "question": "online"
+        },
+        {
+          "answer": "No",
+          "question": "rivals"
+        }
+      ]
+    },
+    {
       "id": "online",
-      "question": "Does it look like a social-media-era fabrication: no trace before about 2008, and found only on quote sites and social posts?",
+      "question": "Does it look like a social-media-era fabrication: no trace before about 2008, and spread through websites and social posts?",
       "answers": [
         {
           "answer": "Yes",
@@ -138,39 +178,7 @@
         },
         {
           "answer": "No",
-          "question": "primary"
-        }
-      ]
-    },
-    {
-      "id": "primary",
-      "question": "Is a primary source documented for these words, or for the original words behind them?",
-      "answers": [
-        {
-          "answer": "Yes",
-          "question": "wording"
-        },
-        {
-          "answer": "No",
           "term": "attributed"
-        }
-      ]
-    },
-    {
-      "id": "wording",
-      "question": "How does the wording compare with that source?",
-      "answers": [
-        {
-          "answer": "The same words",
-          "term": "direct"
-        },
-        {
-          "answer": "The same meaning in other words",
-          "term": "paraphrased"
-        },
-        {
-          "answer": "Their words, joined from separate documented statements",
-          "term": "composite"
         }
       ]
     }
@@ -190,7 +198,7 @@
       "tests": [
         {
           "versus": "attributed",
-          "how_to_tell": "Can you name the work and where the line appears in it? If yes, direct. If all you have is other people crediting the speaker, attributed."
+          "how_to_tell": "Can you name a primary source and where the line appears in it? If yes, direct. A page number in a biography or a quotation book is not enough. If all you have is other people crediting the speaker, attributed."
         },
         {
           "versus": "paraphrased",
@@ -253,14 +261,14 @@
         },
         {
           "versus": "apocryphal",
-          "how_to_tell": "Apocryphal needs evidence against the speaker. A search that found nothing is not evidence against."
+          "how_to_tell": "Apocryphal needs evidence that rules the speaker out. Finding no source does not do that, and neither does a first appearance long after their death."
         },
         {
           "versus": "unchecked",
-          "how_to_tell": "Attributed is a finding: someone looked at the evidence. Unchecked means no one has."
+          "how_to_tell": "Attributed is a finding: whoever shows the quote looked at the evidence. Unchecked means that they did not."
         }
       ],
-      "tell_user": "Say \"attributed to\", and say that no primary source is documented. If you searched, say where.",
+      "tell_user": "Say \"attributed to\", and say that no primary source is documented. If you searched, say where. If the evidence leans against the speaker, say that too.",
       "example": {
         "text": "I often quote myself. It adds spice to my conversation.",
         "credited_to": "George Bernard Shaw",
@@ -312,21 +320,17 @@
       ],
       "tell_user": "Give both names: who said it first, and who made it known. If the second person credited the first, say so.",
       "example": {
-        "text": "We are the ones we have been waiting for.",
-        "credited_to": "Alice Walker",
-        "why": "Walker made the line the title of a book, and says in it that the poet June Jordan wrote it. The line ends Jordan's \"Poem for South African Women.\"",
+        "text": "A ship in harbor is safe, but that is not what ships are built for.",
+        "credited_to": "Grace Hopper",
+        "why": "Hopper, a US Navy rear admiral, called a version of it a motto that had stuck with her, and used it more than once in the 1980s. John A. Shedd had printed it in Salt from My Attic in 1928. Quote Investigator concludes that she helped to popularize it and did not coin it.",
         "sources": [
           {
-            "title": "Alice Walker, excerpt from We Are the Ones We Have Been Waiting For",
-            "url": "https://www.feminist.com/resources/artspeech/genwom/wearetheones.html"
-          },
-          {
-            "title": "June Jordan, Poem for South African Women",
-            "url": "https://www.junejordan.net/poem-for-south-african-women.html"
+            "title": "Quote Investigator: A Ship in Harbor Is Safe",
+            "url": "https://quoteinvestigator.com/2013/12/09/safe-harbor/"
           },
           {
             "title": "The quote on Quotewise",
-            "url": "https://quotewise.io/q/a7uybf/"
+            "url": "https://quotewise.io/q/getdpy/"
           }
         ]
       },
@@ -421,7 +425,7 @@
         },
         {
           "versus": "paraphrased",
-          "how_to_tell": "Ask what is wrong with the line. If it is the join, it is composite, even if a few words were trimmed. If the words were replaced, it is paraphrased."
+          "how_to_tell": "If separate statements were joined, it is composite, even if a few words were also trimmed or changed. If one statement was reworded, it is paraphrased."
         },
         {
           "versus": "direct",
@@ -526,7 +530,7 @@
       "tests": [
         {
           "versus": "attributed",
-          "how_to_tell": "Ask what counts against the speaker: an anachronism, a denial, a first appearance long after their death. If the only answer is \"we could not find it\", or the line was first printed soon after they died, attributed."
+          "how_to_tell": "Ask what rules the speaker out: a word or an event from after their time, a denial, a source that shows where the line began. If the only answer is that nobody found it, or that it first appeared long after they died, attributed."
         },
         {
           "versus": "misattribution",
@@ -576,7 +580,7 @@
         "a made-up meme quote",
         "only on quote sites"
       ],
-      "definition": "A line made in the social-media era and attached to a famous name. Positive evidence rules out the named speaker, the true author is unknown, there is no trace of the line before about 2008, and it is found only on quote sites and social posts.",
+      "definition": "A line made in the social-media era and attached to a famous name. Positive evidence rules out the named speaker, the true author is unknown, there is no trace of the line before about 2008, and it spread through websites and social posts.",
       "tests": [
         {
           "versus": "apocryphal",
@@ -584,7 +588,7 @@
         },
         {
           "versus": "attributed",
-          "how_to_tell": "Finding a line only on quote sites is a warning, not proof. You also need evidence against the speaker, such as a first appearance long after their death."
+          "how_to_tell": "No trace before 2008 is a strong warning and not proof. You also need something that rules the speaker out, such as a word or an event from after their time. Without it, the type stays attributed."
         },
         {
           "versus": "misattribution",
@@ -593,13 +597,17 @@
       ],
       "tell_user": "Say that the line appears to have started online, give the earliest appearance you found, and do not credit the famous name.",
       "example": {
-        "text": "The only thing you absolutely have to know is the location of the library.",
-        "credited_to": "Albert Einstein",
-        "why": "The oldest appearance Quotewise has found is a social media post from November 2010, 55 years after Einstein died. It is not in the standard collections of his quotations.",
+        "text": "The problem with quotes on the Internet is that it is hard to verify their authenticity.",
+        "credited_to": "Abraham Lincoln",
+        "why": "Lincoln died in 1865, so he cannot have said anything about the internet. The earliest version that the researcher Barry Popik lists is a forum post from December 2008. It began as a joke, and no author is known.",
         "sources": [
           {
+            "title": "Barry Popik: Quotes on the Internet are becoming less and less reliable",
+            "url": "https://barrypopik.com/blog/quotes_on_the_internet_are_becoming_less_and_less_reliable_abraham_lincoln"
+          },
+          {
             "title": "The quote on Quotewise",
-            "url": "https://quotewise.io/q/n8c3wu/"
+            "url": "https://quotewise.io/q/945ken/"
           }
         ]
       },
@@ -667,11 +675,15 @@
         "misattributed"
       ],
       "quotewise_term": false,
-      "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds for listing a quote as misattributed, and does not require the true source. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
+      "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"misattribute\": \"to attribute wrongly\".",
           "url": "https://www.merriam-webster.com/dictionary/misattribute"
+        },
+        {
+          "text": "Wikiquote, \"Wikiquote:Misattribution\", for its grounds for listing a quote.",
+          "url": "https://en.wikiquote.org/wiki/Wikiquote:Misattribution"
         }
       ],
       "retired": false,
@@ -687,7 +699,7 @@
         "folk wisdom",
         "nobody in particular said it"
       ],
-      "definition": "The line is a proverb or folk saying credited to a people, a tradition or no one. No individual author is expected.",
+      "definition": "The line is a proverb, folk saying or folk rhyme credited to a people, a tradition or no one. No individual author is expected.",
       "tests": [
         {
           "versus": "anonymous",
@@ -738,15 +750,15 @@
         "found it online",
         "no idea if it's real"
       ],
-      "definition": "Whoever presents the quote has not looked at the evidence for it. Unchecked describes the research, not the quote, so it is not an attribution type.",
+      "definition": "Whoever presents the quote has not looked at the evidence for it, even if a researcher somewhere else has. Unchecked describes the presenter's own research, not the quote, so it is not an attribution type.",
       "tests": [
         {
           "versus": "attributed",
-          "how_to_tell": "Attributed says someone looked and found only indirect evidence. Unchecked says no one looked. Seeing a name beside the quote on a page or a post is not looking."
+          "how_to_tell": "Attributed says that the presenter looked and found only indirect evidence. Unchecked says that they did not look. Seeing a name beside the quote on a page or a post is not looking."
         },
         {
           "versus": "not-traced",
-          "how_to_tell": "Not traced means a search was made and found nothing. Unchecked means there was no search."
+          "how_to_tell": "Not traced means that a search was made and settled nothing. Unchecked means that the presenter made no search and read no one else's."
         }
       ],
       "tell_user": "Say that you have not checked it. Do not turn a site's label into your own finding.",
@@ -855,9 +867,7 @@
           }
         ]
       },
-      "quotewise_labels": [
-        "corroborating"
-      ],
+      "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
       "footnotes": [
@@ -974,22 +984,22 @@
         "it can't be them",
         "the dates don't work"
       ],
-      "definition": "Evidence that counts against the named speaker: an anachronism, a denial by the speaker, a first appearance long after their death, or an earlier print that credits someone else or no one.",
+      "definition": "Evidence that counts against the named speaker. Some of it rules the speaker out: a word or an event from after their time, their own denial, or a source that shows the line began with someone else. Some of it only weakens the credit, such as a first appearance long after their death.",
       "tests": [
         {
           "versus": "negative-search",
-          "how_to_tell": "Refuting evidence is something you found. A negative search is something you did not find."
+          "how_to_tell": "A negative search is something you did not find, and it rules nothing out. A late first appearance is close to one: it says that nothing earlier has been found."
         },
         {
           "versus": "disputed",
           "how_to_tell": "Evidence against one speaker is not evidence for another. Disputed needs support for two."
         }
       ],
-      "tell_user": "State the fact that counts against the speaker, with its date and source.",
+      "tell_user": "State the fact that counts against the speaker, with its date and source, and say whether it rules them out or only weakens the credit.",
       "example": {
         "text": "Don't walk in front of me…I may not follow. Don't walk behind me, I may not lead. Walk beside me…just be my friend.",
         "credited_to": "Albert Camus",
-        "why": "The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death.",
+        "why": "The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. This makes the credit very weak. It does not rule Camus out, because an earlier source could still turn up.",
         "sources": [
           {
             "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
@@ -1005,7 +1015,7 @@
         "refuting"
       ],
       "quotewise_term": false,
-      "other_usage": "",
+      "other_usage": "Dictionaries use \"refute\" for proving something wrong. Here it also covers evidence that weakens a credit without settling it.",
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"refute\": \"to prove wrong by argument or evidence\".",
@@ -1074,7 +1084,7 @@
       "tests": [
         {
           "versus": "unchecked",
-          "how_to_tell": "Unchecked means nobody has looked."
+          "how_to_tell": "Unchecked means that whoever shows the quote has not looked."
         },
         {
           "versus": "disputed",
@@ -1239,7 +1249,7 @@
       "example": {
         "text": "Don't walk in front of me — I may not follow; don't walk behind — I may not lead; walk beside me and just be my friend.",
         "credited_to": "Albert Camus",
-        "why": "In December 1971 a Trenton newspaper described a sign with these words in a drug treatment center. That is a sighting: the words were there, under that name. Camus did not write them.",
+        "why": "In December 1971 a Trenton newspaper described a sign with these words in a drug treatment center. That is a sighting: the words were there, under that name. It does not show that Camus wrote them.",
         "sources": [
           {
             "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
@@ -1428,7 +1438,7 @@
           "how_to_tell": "Misquotation names the mistake. Paraphrased is the attribution type for the line that results, when it keeps the speaker's meaning."
         }
       ],
-      "tell_user": "Give the documented wording first, then the popular one.",
+      "tell_user": "Give the documented wording first, then the popular one. If the change alters the meaning, say so, and do not credit the speaker with the new meaning.",
       "example": {
         "text": "Houston, we have a problem.",
         "credited_to": "Jim Lovell",
@@ -1622,6 +1632,10 @@
         {
           "versus": "variant",
           "how_to_tell": "Two translations of one line are not variants of each other. Each is a translation of the original."
+        },
+        {
+          "versus": "direct",
+          "how_to_tell": "A faithful translation is direct when the original words are documented. Name the translator as well as the speaker."
         }
       ],
       "tell_user": "Name the translator, and give the original wording if you have it.",
@@ -1672,7 +1686,7 @@
         },
         {
           "versus": "verbatim",
-          "how_to_tell": "A literal translation is not verbatim. Only the original language can be verbatim."
+          "how_to_tell": "Verbatim needs a named text to compare with. You can quote a printed translation verbatim from that edition. No translation is verbatim from the original."
         }
       ],
       "tell_user": "Label it as literal, and say who made it.",
@@ -1816,7 +1830,7 @@
         },
         {
           "versus": "misattribution",
-          "how_to_tell": "Crediting the inner words to the outer speaker turns a nested quote into a misattribution."
+          "how_to_tell": "Crediting the inner words to the outer speaker is usually a misattribution. If the outer speaker is also a main reason the line spread, it is popularized."
         }
       ],
       "tell_user": "Credit the inner words to the inner speaker, and name the person who reported them.",
@@ -1869,7 +1883,7 @@
       "example": {
         "text": "We are the ones we have been waiting for.",
         "credited_to": "June Jordan",
-        "why": "Jordan is the originator. Alice Walker, who is often credited, made the line famous and named Jordan as its author.",
+        "why": "Jordan is the originator: the line ends her \"Poem for South African Women.\" Alice Walker used it as the title of a book and named Jordan as its author.",
         "sources": [
           {
             "title": "June Jordan, Poem for South African Women",
@@ -2016,7 +2030,7 @@
         },
         {
           "versus": "anonymous",
-          "how_to_tell": "With lore, the group is known and the author is not. With anonymous, neither is known."
+          "how_to_tell": "With lore, the saying belongs to the group and the group gets the credit. With anonymous, research looked for one author and did not find one, even if it found the group where the line first went around."
         }
       ],
       "tell_user": "Credit the group: \"a saying in my family\".",
@@ -2406,7 +2420,7 @@
       "example": {
         "text": "The definition of insanity is doing the same experiment and expecting different results.",
         "credited_to": "Albert Einstein",
-        "why": "The saying is not Einstein's, and the link to him appeared many years after his death. His name attracts lines about science and intelligence.",
+        "why": "There is no good evidence that Einstein said it, and the link to him appeared many years after his death. His name attracts lines about science and intelligence.",
         "sources": [
           {
             "title": "Quote Investigator: Insanity Is Doing the Same Thing Over and Over Again",
@@ -2540,7 +2554,7 @@
       "tests": [
         {
           "versus": "paraphrased",
-          "how_to_tell": "Paraphrase hardening is the process. Paraphrased is the attribution type of the line that results."
+          "how_to_tell": "Paraphrase hardening is the process. The line that results is paraphrased if the person's own words behind it are documented. If they are not, it belongs to whoever wrote the summary, and the famous credit is a misattribution."
         },
         {
           "versus": "misquotation",
@@ -2549,17 +2563,17 @@
       ],
       "tell_user": "Look for the first version without quotation marks, and credit the summary to the person who wrote it.",
       "example": {
-        "text": "I disapprove of what you say, but I will defend to the death your right to say it.",
-        "credited_to": "Voltaire",
-        "why": "Evelyn Beatrice Hall probably wrote it in 1906, in The Friends of Voltaire, to describe his attitude. It is not in Voltaire's works.",
+        "text": "The intuitive mind is a sacred gift and the rational mind is a faithful servant. We have created a society that honors the servant and has forgotten the gift.",
+        "credited_to": "Albert Einstein",
+        "why": "In 1976 Bob Samples summed up what he took to be Einstein's view, without quotation marks, and added a comment of his own about society. By 1997 a version of both was going around in quotation marks under Einstein's name.",
         "sources": [
           {
-            "title": "Quote Investigator: I Disapprove of What You Say",
-            "url": "https://quoteinvestigator.com/2015/06/01/defend-say/"
+            "title": "Quote Investigator: The Intuitive Mind Is a Sacred Gift",
+            "url": "https://quoteinvestigator.com/2013/09/18/intuitive-mind/"
           },
           {
             "title": "The quote on Quotewise",
-            "url": "https://quotewise.io/q/ecinr6/"
+            "url": "https://quotewise.io/q/xy45gb/"
           }
         ]
       },
@@ -2568,8 +2582,8 @@
       "other_usage": "",
       "footnotes": [
         {
-          "text": "Origin not known. A few recent web pages use the phrase. Quote Investigator describes a case, a paraphrase that gained quotation marks and Albert Einstein's name.",
-          "url": "https://quoteinvestigator.com/2013/09/18/intuitive-mind/"
+          "text": "Origin not known. A few recent web pages use the phrase.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -2651,7 +2665,7 @@
         },
         {
           "versus": "misattribution",
-          "how_to_tell": "The words belong to the person quoted. Crediting an endograph to the author of the book it appears in is a misattribution."
+          "how_to_tell": "The words belong to the person quoted. Crediting an endograph to the author of the book it appears in is a misattribution, unless that author is a main reason the line spread."
         }
       ],
       "tell_user": "Credit the person quoted, and name the work where you found it: \"T. S. Eliot, quoted in Martin Luther King Jr., Letter from a Birmingham Jail\".",

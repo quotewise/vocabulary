@@ -15,6 +15,7 @@ def check(data):
     """Return a list of problems; empty means the file is sound."""
     problems = []
     ids = [t["id"] for t in data["terms"]]
+    current = {t["id"] for t in data["terms"] if not t["retired"]}
     questions = [q["id"] for q in data["chooser"]]
     groups = {g["id"] for g in data["groups"]}
     for name, values in (("term", ids), ("chooser question", questions)):
@@ -24,9 +25,10 @@ def check(data):
         if t["group"] not in groups:
             problems.append(f"{where}: unknown group {t['group']}")
         problems += [f"{where}: test names unknown term {x['versus']}" for x in t["tests"] if x["versus"] not in ids]
-        if t["replaced_by"] and t["replaced_by"] not in ids:
-            problems.append(f"{where}: replaced_by names unknown term {t['replaced_by']}")
-        if not t["retired"]:
+        if t["retired"]:
+            if t["replaced_by"] not in current:
+                problems.append(f"{where}: retired, so replaced_by must name a term in use, not {t['replaced_by']}")
+        else:
             problems += [f"{where}: no {k}" for k in ("definition", "tests", "tell_user", "example") if not t[k]]
             if not t["footnotes"] and not t["quotewise_term"]:
                 problems.append(f"{where}: needs a footnote or quotewise_term")
@@ -49,8 +51,7 @@ def anchor(id):
 def render_term(t, names, first_note):
     out = [anchor(t["id"]), f"### {t['term']}", ""]
     if t["retired"]:
-        target = t["replaced_by"]
-        out += [f"*Retired. Use [{names[target]}](#{target}) instead.*" if target else "*Retired.*", ""]
+        out += [f"*Retired. Use [{names[t['replaced_by']]}](#{t['replaced_by']}) instead.*", ""]
     marks = "".join(f"[^{first_note + i}]" for i in range(len(t["footnotes"])))
     out += [t["definition"] + marks, ""]
     if t["everyday_phrases"]:
