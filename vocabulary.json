@@ -362,11 +362,15 @@
         "ATTRIBUTED"
       ],
       "quotewise_term": false,
-      "other_usage": "Simple English Wikiquote needs only that \"many people believe\" the quote is from that person. Here, someone must have looked at the evidence.",
+      "other_usage": "Simple English Wikiquote needs only that \"many people believe\" the quote is from that person. Here, someone must have looked at the evidence. The Yale Book of Quotations (2006, p. xxii) keeps \"Attributed in\" for cases with \"substantial reason to doubt that the author actually wrote or said the item in question\". Here, the word does not signal that much doubt.",
       "footnotes": [
         {
           "text": "English Wikiquote uses the word in the same way: \"Quotes sourced to a reputable secondary publication but not to an original work appear in an 'Attributed' section.\"",
           "url": "https://en.wikiquote.org/wiki/Wikiquote:Sourced_and_Unsourced_sections"
+        },
+        {
+          "text": "The Oxford Dictionary of Quotations, 8th ed., ed. Elizabeth Knowles (2014), p. xxvi, uses the word for \"quotations which are in general currency but which are not at present traceable to a specific source\".",
+          "url": ""
         }
       ],
       "retired": false,
@@ -409,13 +413,18 @@
         ]
       },
       "quotewise_labels": [
-        "POPULARIZED"
+        "POPULARIZED",
+        "popularized_by"
       ],
       "quotewise_term": false,
       "other_usage": "",
       "footnotes": [
         {
           "text": "Origin of this use not known.",
+          "url": ""
+        },
+        {
+          "text": "Antony Jay described the case in the first edition of The Oxford Dictionary of Political Quotations (1996): \"some of the quotations attributed to politicians were probably not their own coinage. Nevertheless they will always be associated with the words\". Read in the 4th ed. (2012), p. xv.",
           "url": ""
         }
       ],
@@ -527,7 +536,8 @@
         ]
       },
       "quotewise_labels": [
-        "COMPOSITE"
+        "COMPOSITE",
+        "composite_of"
       ],
       "quotewise_term": false,
       "other_usage": "",
@@ -639,7 +649,7 @@
         "APOCRYPHAL"
       ],
       "quotewise_term": false,
-      "other_usage": "Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be grounds to reject the credit, and no known true source.",
+      "other_usage": "Dictionaries use the word for anything of doubtful authenticity, and The Oxford Dictionary of Quotations (8th ed., 2014, p. xxvi) writes \"perhaps apocryphal\" where authenticity \"is doubted\". Here, doubt is not enough: there must be grounds to reject the credit, and no known true source.",
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"apocryphal\", sense 1: \"of doubtful authenticity : spurious\".",
@@ -750,7 +760,8 @@
       },
       "quotewise_labels": [
         "MISATTRIBUTION",
-        "misattributed"
+        "misattributed",
+        "misattributed_from"
       ],
       "quotewise_term": false,
       "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search alone leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
@@ -813,6 +824,10 @@
         {
           "text": "Wolfgang Mieder (1985) calls a proverb \"a short, generally known sentence of the folk\" that is \"handed down from generation to generation\". Read as quoted by Damien Villers in Proverbium.",
           "url": "https://naklada.ffos.hr/casopisi/index.php/proverbium/article/download/556/699"
+        },
+        {
+          "text": "Fred R. Shapiro gives the reason no author is expected: \"In most cases proverbs have no known originator, and no amount of research is likely to uncover one.\" The Yale Book of Quotations (2006), p. xxi.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -998,6 +1013,14 @@
         {
           "text": "The Oxford English Dictionary asks contributors for \"earlier (antedating) evidence\" of words. Quotation research uses the same method.",
           "url": "https://www.oed.com/information/using-the-oed/contributing-to-the-oed/making-sure-your-contribution-to-the-oed-is-useful"
+        },
+        {
+          "text": "Fred R. Shapiro compiled The Yale Book of Quotations by the method of historical dictionaries, \"which try to trace words back to their earliest findable usage\". Introduction (2006), p. xvii.",
+          "url": ""
+        },
+        {
+          "text": "Ralph Keyes on why the finding stays open: \"'Earliest use' is a tentative term, of course. One can only report the best information available at the time one is writing.\" The Quote Verifier (2006), p. xx.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1102,6 +1125,10 @@
         {
           "text": "Merriam-Webster.com, \"refute\": \"to prove wrong by argument or evidence\".",
           "url": "https://www.merriam-webster.com/dictionary/refute"
+        },
+        {
+          "text": "Ralph Keyes gives an example of a word from after the speaker's time: \"A spurious Jefferson warning about the power of banks includes the word 'deflation,' a term coined long after his death.\" The Quote Verifier (2006), p. xvi.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1252,6 +1279,10 @@
         {
           "text": "Our own phrase, from the Quotewise attribution methodology.",
           "url": ""
+        },
+        {
+          "text": "Elizabeth Knowles describes one. William J. H. Boetcker's words were printed in 1916 on the other side of a leaflet of Lincoln's, \"but later reprints missed out Boetcker's name, and the words were accordingly taken to be Lincoln's own\". The Oxford Dictionary of Quotations, 8th ed. (2014), p. x.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1302,6 +1333,10 @@
         {
           "text": "The name is ours. The practice is old: APA Style tells writers to name the primary source and write \"as cited in\" the work they used, and some citation guides mark an unseen source \"non vidi\" (not seen).",
           "url": "https://apastyle.apa.org/style-grammar-guidelines/citations/secondary-sources"
+        },
+        {
+          "text": "Ralph Keyes on why the researcher must be named: \"Even when a primary source is cited in a secondary work, without examining that material one cannot be confident that the citation is accurate.\" The Quote Verifier (2006), p. xvi.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1397,6 +1432,10 @@
         {
           "text": "Merriam-Webster.com, \"compendium\", sense 2b: \"collection, compilation\".",
           "url": "https://www.merriam-webster.com/dictionary/compendium"
+        },
+        {
+          "text": "Fred R. Shapiro, himself an editor of several, warned that \"most quotation dictionaries are, in reality, works of fiction\", because \"paraphrases, misidentifications, and apocryphal sayings are passed along from one book to another\". The Oxford Dictionary of American Legal Quotations (1993), p. ix.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1441,6 +1480,10 @@
         {
           "text": "Merriam-Webster.com, \"aggregator\": \"someone or something that gathers together materials from a variety of sources\". Origin of the full phrase not known.",
           "url": "https://www.merriam-webster.com/dictionary/aggregator"
+        },
+        {
+          "text": "Ralph Keyes on quotation websites: \"Most simply cut and paste material from each other.\" When they give a source, it is rarely one that \"compilers have actually examined\". The Quote Verifier (2006), p. xviii.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1483,7 +1526,8 @@
         ]
       },
       "quotewise_labels": [
-        "VERBATIM"
+        "VERBATIM",
+        "VERBATIM_NORMALIZED"
       ],
       "quotewise_term": false,
       "other_usage": "",
@@ -1543,6 +1587,10 @@
         {
           "text": "Merriam-Webster.com, \"misquotation\": \"the act or an instance of quoting something or someone incorrectly\".",
           "url": "https://www.merriam-webster.com/dictionary/misquotation"
+        },
+        {
+          "text": "Ralph Keyes calls one cause \"bumper-stickering\": \"Quotations that start out too long, too clumsy, and too inharmonious end up shorter, more graceful, and more melodious in the retelling.\" The Quote Verifier (2006), p. xii.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -1786,7 +1834,7 @@
         "canonical"
       ],
       "quotewise_term": false,
-      "other_usage": "",
+      "other_usage": "Some editors also weigh style. Gyles Brandreth, in the Oxford Dictionary of Humorous Quotations (5th ed., 2013, p. xi), picks \"the version we most trust and the one that best expresses the idea involved\". Here, only the evidence decides.",
       "footnotes": [
         {
           "text": "Origin of the phrase not known. Editors of printed texts have a related idea, the \"copy-text\", a term W. W. Greg credits to R. B. McKerrow's edition of Nashe. A copy-text is the base an editor starts from and may depart from.",
@@ -2265,6 +2313,10 @@
         {
           "text": "Our own phrase. The advice to mark your own translation agrees with the MLA Style Center, which asks for \"my trans.\" in the citation.",
           "url": "https://style.mla.org/when-to-use-my-trans/"
+        },
+        {
+          "text": "Alice Calaprice found that some collected Einstein essays were \"not always faithfully reproduced from the original publications\" but \"were retranslated for these books\", so one passage circulates in several English wordings. The Ultimate Quotable Einstein (2011), p. xix.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -2476,6 +2528,10 @@
         {
           "text": "Merriam-Webster.com, \"inspire\": \"if we say that something has inspired an emotion, thought, or idea, we are saying that it somehow had a part in its coming to be.\"",
           "url": "https://www.merriam-webster.com/dictionary/inspire"
+        },
+        {
+          "text": "Fred R. Shapiro uses the word for the same link: \"Often a quotation was inspired by or refers to an earlier one\". The Yale Book of Quotations (2006), p. xxiii.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -2576,6 +2632,10 @@
         {
           "text": "An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: \"it was spoken by a character in his novel\" and \"may not reflect Maugham's personal viewpoint\".",
           "url": "https://quoteinvestigator.com/2021/01/26/only-praise/"
+        },
+        {
+          "text": "Robert Andrews gives an example: \"It is not enough to quote Jane Austen saying: 'Where an opinion is general, it is usually correct.' She did not say it\". Mary Crawford does, in Mansfield Park. The Columbia Dictionary of Quotations (1993), p. ix.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -2915,6 +2975,10 @@
         {
           "text": "Merriam-Webster.com, \"ghostwrite\": \"to write (a speech, a book, etc.) for another who is the presumed or credited author\".",
           "url": "https://www.merriam-webster.com/dictionary/ghostwrite"
+        },
+        {
+          "text": "The Yale Book of Quotations (2006), p. xxii, names the speaker, not the writer: speeches \"are credited to the politician rather than to speechwriters, whose identity is often impossible to verify\".",
+          "url": ""
         }
       ],
       "retired": false,
@@ -2962,6 +3026,10 @@
       "footnotes": [
         {
           "text": "An ordinary word. Its use for this part in a quote's history is ours.",
+          "url": ""
+        },
+        {
+          "text": "Alice Calaprice gives the same warning about Einstein. Published interviews \"must be taken with a grain of salt since they are filtered by the interviewer\", and \"the same holds true for recollections, conversations, and memoirs\". The Ultimate Quotable Einstein (2011), p. xx.",
           "url": ""
         }
       ],
@@ -3014,6 +3082,10 @@
         {
           "text": "Rees described it again in 2009: \"the actual originator of a quotation is often elbowed to one side and replaced by someone more famous\".",
           "url": "https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html"
+        },
+        {
+          "text": "Fred R. Shapiro found that credit often moves from women to men: \"Many of the great quotesmiths have been women who are now forgotten or whose wit and wisdom are erroneously credited to more-famous men.\" The New Yale Book of Quotations (2021), p. xvii.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -3063,7 +3135,7 @@
           "url": "https://grammarphobia.com/blog/2013/01/quote-magnets.html"
         },
         {
-          "text": "Ralph Keyes uses \"flypaper figure\" for the same thing in The Quote Verifier (2006).",
+          "text": "Ralph Keyes uses \"flypaper figure\" for the same thing. He writes that Oscar Wilde was \"well aware of his status as a flypaper figure to whom all manner of quotes stuck\". The Quote Verifier (2006), p. xiv.",
           "url": "https://ralphkeyes.com/books/quote-verifier"
         }
       ],
@@ -3107,7 +3179,7 @@
       },
       "quotewise_labels": [],
       "quotewise_term": false,
-      "other_usage": "Merton described credit in science. Its use for quotations is an extension.",
+      "other_usage": "Merton named the effect for credit in science. Using the name for quotations is an extension.",
       "footnotes": [
         {
           "text": "Named by Robert K. Merton in \"The Matthew Effect in Science\", Science 159 (1968), after a verse in the Gospel of Matthew.",
@@ -3116,6 +3188,14 @@
         {
           "text": "Merton later wrote that he had drawn so much on Harriet Zuckerman's study that \"clearly, the paper should have appeared under joint authorship\". Isis 79 (1988).",
           "url": "https://garfield.library.upenn.edu/merton/matthewii.pdf"
+        },
+        {
+          "text": "Louis Menand applies the idea to quotations: \"the rich get richer, and not always because they earned it. The bigger the name, the more likely the misattribution.\" Foreword to The New Yale Book of Quotations (2021), p. ix.",
+          "url": ""
+        },
+        {
+          "text": "Merton traced a quotation too. He wrote that the line about the shoulders of giants \"became Newton's own, not because he deliberately made it so but because admirers of Newton made it so\". Read as quoted by Ralph Keyes in The Quote Verifier (2006), p. xiii.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -3257,6 +3337,10 @@
         {
           "text": "Merriam-Webster.com, \"epigraph\", sense 2: \"a quotation set at the beginning of a literary work or one of its divisions to suggest its theme\".",
           "url": "https://www.merriam-webster.com/dictionary/epigraph"
+        },
+        {
+          "text": "An epigraph can move the credit. Bernard Darwin recalled that Thomas Osbert Mordaunt had \"to endure the attribution of his lines to Sir Walter Scott, who in pure innocency put them at the head of a chapter\". Introduction (1941) to The Oxford Dictionary of Quotations, in the 8th ed. (2014), p. xxi.",
+          "url": ""
         }
       ],
       "retired": false,
@@ -3364,6 +3448,10 @@
         {
           "text": "Origin of the phrase not known. The argument behind it is old: John Locke wrote that it \"may be called argumentum ad verecundiam\". An Essay Concerning Human Understanding, IV.xvii.19.",
           "url": "https://freddoso.com//courses/439/locke0417.htm"
+        },
+        {
+          "text": "Paul F. Boller Jr. and John George describe the habit: people \"quote a highly esteemed authority—Jefferson, Lincoln, Emerson—in order to bolster their own position\". They Never Said It (1989), p. vii.",
+          "url": ""
         }
       ],
       "retired": false,
