@@ -34,13 +34,13 @@ Start at question 1 with the quote you have.
    - A named person, character, work or group: go to question 3
    - A people or a tradition, or no one because it is a proverb, folk saying or folk rhyme: **[Traditional](#traditional)**
    - No one, because research has not found the author: **[Anonymous](#anonymous)**
-3. Does an identified source show that the line, in the same or nearly the same words, began with someone else, or was in print before the named speaker could have said it? If someone only reworded the named speaker's own documented statement, answer no.
+3. Does an identified source show that the line, in the same or nearly the same words, began with someone else, or was in print before the named speaker could have said it? Answer no if the evidence still supports the named speaker too, or if someone only reworded the named speaker's own documented statement.
    - Yes: go to question 4
    - No: go to question 5
 4. Is the named speaker on record saying the line, or using it as a title or motto, and do many people know it from them? Printing or copying a line that did not spread through them does not count.
    - Yes: **[Popularized](#popularized)**
    - No: **[Misattribution](#misattribution)**
-5. Is a primary source documented for these words, or for the named speaker's original words behind them?
+5. Is a primary source in the named speaker's name documented for these words, or for their original words behind them?
    - Yes: go to question 6
    - No: go to question 7
 6. How does the line compare with that source?
@@ -167,7 +167,7 @@ The meaning is the named speaker's and the wording is not. The original statemen
 - From [Composite](#composite): Composite keeps the speaker's words and changes how they are joined. Paraphrased changes the words.
 - From [Variant](#variant): A variant is another wording of the same line. Paraphrased is the verdict that this wording is not what the credited speaker said.
 - From [Excerpt](#excerpt): An excerpt is shorter but keeps the words. A paraphrase replaces them.
-- From [Misattribution](#misattribution): If the speaker's own work documents the thought, a rewording is paraphrased, whoever reworded it. If the thought is someone else's, misattribution.
+- From [Misattribution](#misattribution): If the speaker's own work documents the thought, a rewording is paraphrased, whoever reworded it. If neither the thought nor the wording is the speaker's, misattribution.
 
 **What to tell people:** Take off the quotation marks or give the original wording, and link to the original.
 
