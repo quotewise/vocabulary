@@ -102,7 +102,7 @@
     },
     {
       "id": "made-famous",
-      "question": "Is the named speaker on record saying the line, or using it as a title or motto? Printing it as a quotation from someone else does not count.",
+      "question": "Is the named speaker on record saying the line, or using it as a title or motto, and do many people know it from them? Printing or copying a line that did not spread through them does not count.",
       "answers": [
         {
           "answer": "Yes",
@@ -299,18 +299,18 @@
         "they were quoting someone else",
         "they said it but didn't come up with it"
       ],
-      "definition": "The named speaker is on record saying the line, or using it as a title or motto, and helped make it known. Someone else said it first, and that earlier source is identified. Often the speaker credits the source, or has acknowledged that the line is not their own.",
+      "definition": "The named speaker is on record saying the line, or using it as a title or motto, and spread it so widely that people credit them with it. Someone else said it first, and that earlier source is identified. It does not matter whether the speaker credited the source, or knew there was one.",
       "tests": [
         {
           "versus": "misattribution",
-          "how_to_tell": "Look for a record of the named speaker saying the line: a speech, an interview, a title. If there is one, popularized. If they only quoted the originator in a book, and a reader then credited the line to them, misattribution."
+          "how_to_tell": "Ask how many people know the line from this speaker. If the speaker is on record saying it and became a main reason it spread, popularized. If they only printed, quoted or copied it, and it did not spread through them, misattribution."
         },
         {
           "versus": "direct",
-          "how_to_tell": "Direct credits the origin. Popularized credits the person who spread it and names the origin separately."
+          "how_to_tell": "Direct credits the origin. Popularized credits the person who spread it and names the origin separately. A line can pass for direct until someone finds the earlier source."
         }
       ],
-      "tell_user": "Give both names: who said it first, and who made it known. Say whether the second person credited the first.",
+      "tell_user": "Give both names: who said it first, and who made it known. If the second person credited the first, say so.",
       "example": {
         "text": "We are the ones we have been waiting for.",
         "credited_to": "Alice Walker",
@@ -627,7 +627,7 @@
         "someone else said it",
         "that wasn't Einstein"
       ],
-      "definition": "Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker is not on record saying the line, or only printed it as a quotation from someone else.",
+      "definition": "Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker never said the line, or repeated it without becoming a main reason it spread.",
       "tests": [
         {
           "versus": "apocryphal",
@@ -635,7 +635,7 @@
         },
         {
           "versus": "popularized",
-          "how_to_tell": "If the named speaker is on record saying the line, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution."
+          "how_to_tell": "If the named speaker is on record saying the line and many people know it from them, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution."
         },
         {
           "versus": "disputed",
@@ -646,7 +646,7 @@
           "how_to_tell": "A misattribution has the wrong person. A misquotation has the wrong words."
         }
       ],
-      "tell_user": "Lead with the true source, then say who usually gets the credit.",
+      "tell_user": "Lead with the true source, then say who usually gets the credit. If hardly anyone credits the second person, leave their name out.",
       "example": {
         "text": "Only the dead have seen the end of war.",
         "credited_to": "Plato",
@@ -2100,7 +2100,7 @@
         "author lost",
         "anon"
       ],
-      "definition": "The line has an author, and research has not been able to identify one.",
+      "definition": "The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.",
       "tests": [
         {
           "versus": "unknown",

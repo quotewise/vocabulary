@@ -39,7 +39,7 @@ Start at question 1 with the quote you have.
 4. Is the true source identified: another speaker, or an earlier print that names no one?
    - Yes: go to question 5
    - No: go to question 6
-5. Is the named speaker on record saying the line, or using it as a title or motto? Printing it as a quotation from someone else does not count.
+5. Is the named speaker on record saying the line, or using it as a title or motto, and do many people know it from them? Printing or copying a line that did not spread through them does not count.
    - Yes: **[Popularized](#popularized)**
    - No: **[Misattribution](#misattribution)**
 6. Does it look like a social-media-era fabrication: no trace before about 2008, and found only on quote sites and social posts?
@@ -127,16 +127,16 @@ Reader's Digest printed it under Shaw's name in June 1943, during his lifetime, 
 <a id="popularized"></a>
 ### Popularized
 
-The named speaker is on record saying the line, or using it as a title or motto, and helped make it known. Someone else said it first, and that earlier source is identified. Often the speaker credits the source, or has acknowledged that the line is not their own.[^3]
+The named speaker is on record saying the line, or using it as a title or motto, and spread it so widely that people credit them with it. Someone else said it first, and that earlier source is identified. It does not matter whether the speaker credited the source, or knew there was one.[^3]
 
 **People also say:** "they made it famous"; "they were quoting someone else"; "they said it but didn't come up with it"
 
 **How to tell it apart**
 
-- From [Misattribution](#misattribution): Look for a record of the named speaker saying the line: a speech, an interview, a title. If there is one, popularized. If they only quoted the originator in a book, and a reader then credited the line to them, misattribution.
-- From [Direct](#direct): Direct credits the origin. Popularized credits the person who spread it and names the origin separately.
+- From [Misattribution](#misattribution): Ask how many people know the line from this speaker. If the speaker is on record saying it and became a main reason it spread, popularized. If they only printed, quoted or copied it, and it did not spread through them, misattribution.
+- From [Direct](#direct): Direct credits the origin. Popularized credits the person who spread it and names the origin separately. A line can pass for direct until someone finds the earlier source.
 
-**What to tell people:** Give both names: who said it first, and who made it known. Say whether the second person credited the first.
+**What to tell people:** Give both names: who said it first, and who made it known. If the second person credited the first, say so.
 
 **Example**
 
@@ -311,18 +311,18 @@ The oldest appearance Quotewise has found is a social media post from November 2
 <a id="misattribution"></a>
 ### Misattribution
 
-Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker is not on record saying the line, or only printed it as a quotation from someone else.[^9]
+Positive evidence rules out the named speaker as the origin, and the true source is identified: another speaker, or an earlier print that names no one. The named speaker never said the line, or repeated it without becoming a main reason it spread.[^9]
 
 **People also say:** "wrong person credited"; "misattributed"; "someone else said it"; "that wasn't Einstein"
 
 **How to tell it apart**
 
 - From [Apocryphal](#apocryphal): Misattribution is the stronger claim. You must be able to point to the true source.
-- From [Popularized](#popularized): If the named speaker is on record saying the line, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution.
+- From [Popularized](#popularized): If the named speaker is on record saying the line and many people know it from them, popularized. If a reader took a line that an author had quoted from someone else and posted it under the author's name, misattribution.
 - From [Disputed](#disputed): If the evidence still supports the named speaker as well as someone else, disputed.
 - From [Misquotation](#misquotation): A misattribution has the wrong person. A misquotation has the wrong words.
 
-**What to tell people:** Lead with the true source, then say who usually gets the credit.
+**What to tell people:** Lead with the true source, then say who usually gets the credit. If hardly anyone credits the second person, leave their name out.
 
 **Example**
 
@@ -1193,7 +1193,7 @@ Seventeen named people signed the manifesto and speak in it as "we."
 <a id="anonymous"></a>
 ### Anonymous
 
-The line has an author, and research has not been able to identify one.[^39]
+The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.[^39]
 
 **People also say:** "nobody knows who wrote it"; "author lost"; "anon"
 
