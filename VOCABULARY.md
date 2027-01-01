@@ -541,7 +541,7 @@ Evidence that counts against the named speaker. Some of it rules the speaker out
 >
 > Credited to Albert Camus
 
-The earliest print found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. This makes the credit very weak. It does not rule Camus out, because an earlier source could still turn up.
+The earliest print that Quote Investigator found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. This makes the credit very weak. It does not rule Camus out, because an earlier source could still turn up.
 
 - [Quote Investigator: Just Walk Beside Me and Be My Friend](https://quoteinvestigator.com/2015/08/23/friend/)
 - [The quote on Quotewise](https://quotewise.io/q/udqpg9/)
