@@ -249,6 +249,10 @@
         {
           "answer": "A new line made by reworking the other on purpose",
           "term": "adaptation"
+        },
+        {
+          "answer": "A new line that takes only its idea from the other",
+          "term": "inspired-by"
         }
       ]
     }
@@ -2391,6 +2395,10 @@
         {
           "versus": "independent-coinage",
           "how_to_tell": "Ask whether the later person knew the earlier line. Call it an adaptation only if the evidence or the wording shows that they did."
+        },
+        {
+          "versus": "inspired-by",
+          "how_to_tell": "Ask whether someone who knows the earlier line would recognize it in the new one. If they would, adaptation. If only the idea carries over, inspired by."
         }
       ],
       "tell_user": "Credit the new line to the person who made it, and name the line it reworks.",
@@ -2414,6 +2422,60 @@
         {
           "text": "Merriam-Webster.com, \"adaptation\": \"something that is adapted\", and specifically \"a composition rewritten into a new form\".",
           "url": "https://www.merriam-webster.com/dictionary/adaptation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "inspired-by",
+      "term": "Inspired by",
+      "group": "related-sayings",
+      "everyday_phrases": [
+        "took the idea from",
+        "modeled on",
+        "they got the idea from"
+      ],
+      "definition": "A line that takes its idea from an earlier one and expresses it in new words. The later speaker is its author.",
+      "tests": [
+        {
+          "versus": "adaptation",
+          "how_to_tell": "An adaptation keeps enough of the earlier line for a reader to recognize it. Here only the idea carries over."
+        },
+        {
+          "versus": "semantic-equivalent",
+          "how_to_tell": "A semantic equivalent says only that two lines make the same point. \"Inspired by\" also says that the later speaker knew the earlier one, and needs evidence of it. A resemblance is not enough."
+        },
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Ask whose statement it is. If the later speaker reports what the earlier one said, it is a paraphrase. If they make a statement of their own, it is inspired by the earlier one."
+        }
+      ],
+      "tell_user": "Credit the new line to its author, name the earlier line, and say how you know that one led to the other.",
+      "example": {
+        "text": "Ich bin ein Berliner.",
+        "credited_to": "John F. Kennedy",
+        "why": "Kennedy named his model when he said it, in West Berlin on June 26, 1963: \"Two thousand years ago the proudest boast was 'civis Romanus sum.' Today, in the world of freedom, the proudest boast is 'Ich bin ein Berliner.'\" The Latin means \"I am a Roman citizen.\" He took the idea of the boast and made a new line of it.",
+        "sources": [
+          {
+            "title": "The American Presidency Project: Remarks in the Rudolph Wilde Platz, Berlin",
+            "url": "https://www.presidency.ucsb.edu/documents/remarks-the-rudolph-wilde-platz-berlin"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/q8mhyj/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "inspired_by"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"inspire\": \"if we say that something has inspired an emotion, thought, or idea, we are saying that it somehow had a part in its coming to be.\"",
+          "url": "https://www.merriam-webster.com/dictionary/inspire"
         }
       ],
       "retired": false,
