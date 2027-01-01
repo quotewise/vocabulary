@@ -123,7 +123,7 @@
       "question": "How does the line compare with that source?",
       "answers": [
         {
-          "answer": "The same words, or a faithful translation of them",
+          "answer": "The same words, whole or in part, or a faithful translation of them",
           "term": "direct"
         },
         {
@@ -142,7 +142,7 @@
     },
     {
       "id": "ruled-out",
-      "question": "Does positive evidence rule out the named speaker, such as a word from after their time or their own denial? A search that found nothing does not, and neither does a first appearance long after their death.",
+      "question": "Are there grounds to reject the credit? One fact can be enough, such as a word from after the speaker's time or their own denial. Without one, answer yes only if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it.",
       "answers": [
         {
           "answer": "Yes",
@@ -249,7 +249,7 @@
         "no source found",
         "can't find where they said it"
       ],
-      "definition": "One speaker is credited, but only on indirect or secondary evidence. No primary source is documented, and nothing rules the speaker out.",
+      "definition": "One speaker is credited, but only on indirect or secondary evidence. No primary source is documented, and there are not enough grounds to reject the credit.",
       "tests": [
         {
           "versus": "direct",
@@ -261,7 +261,7 @@
         },
         {
           "versus": "apocryphal",
-          "how_to_tell": "Apocryphal needs evidence that rules the speaker out. Finding no source does not do that, and neither does a first appearance long after their death."
+          "how_to_tell": "A failed search is not enough to reject a credit, and neither is a late first appearance. It is apocryphal if something rules the speaker out, or if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it."
         },
         {
           "versus": "unchecked",
@@ -483,7 +483,7 @@
         },
         {
           "versus": "apocryphal",
-          "how_to_tell": "Being credited to several names is not enough. If the evidence rules the speaker out and supports no one else, it is apocryphal."
+          "how_to_tell": "Being credited to several names is not enough. If there are grounds to reject the speaker and the evidence supports no one else, it is apocryphal."
         }
       ],
       "tell_user": "Name each speaker and the evidence for each. Do not pick one.",
@@ -526,11 +526,11 @@
         "too good to be true",
         "probably made up long ago"
       ],
-      "definition": "Positive evidence rules out the named speaker, no true source has been identified, and the line does not show the pattern of a social-media-era fabrication.",
+      "definition": "The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a social-media-era fabrication.",
       "tests": [
         {
           "versus": "attributed",
-          "how_to_tell": "Ask what rules the speaker out: a word or an event from after their time, a denial, a source that shows where the line began. If the only answer is that nobody found it, or that it first appeared long after they died, attributed."
+          "how_to_tell": "Ask for the grounds. One fact can be enough, such as a word or an event from after the speaker's time, or a denial. Without one, look for these signs together: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it. If only one or two of them hold, attributed."
         },
         {
           "versus": "misattribution",
@@ -561,7 +561,7 @@
         "APOCRYPHAL"
       ],
       "quotewise_term": false,
-      "other_usage": "Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be evidence against the speaker, and no known true source.",
+      "other_usage": "Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be grounds to reject the credit, and no known true source.",
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"apocryphal\", sense 1: \"of doubtful authenticity : spurious\".",
@@ -580,7 +580,7 @@
         "a made-up meme quote",
         "only on quote sites"
       ],
-      "definition": "A line made in the social-media era and attached to a famous name. Positive evidence rules out the named speaker, the true author is unknown, there is no trace of the line before about 2008, and it spread through websites and social posts.",
+      "definition": "A line made in the social-media era and attached to a famous name. It has no trace before about 2008, it spread through websites and social posts, and its true author is unknown. The evidence either rules the speaker out or, taken together, gives no reason to believe the credit.",
       "tests": [
         {
           "versus": "apocryphal",
@@ -588,7 +588,7 @@
         },
         {
           "versus": "attributed",
-          "how_to_tell": "No trace before 2008 is a strong warning and not proof. You also need something that rules the speaker out, such as a word or an event from after their time. Without it, the type stays attributed."
+          "how_to_tell": "Finding a line only online does not settle it. It is digital apocrypha if something rules the speaker out, or if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it. If the speaker is living or died recently, look for a denial or another fact that rules them out. Without one, attributed."
         },
         {
           "versus": "misattribution",
@@ -675,7 +675,7 @@
         "misattributed"
       ],
       "quotewise_term": false,
-      "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
+      "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search alone leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"misattribute\": \"to attribute wrongly\".",
@@ -984,22 +984,26 @@
         "it can't be them",
         "the dates don't work"
       ],
-      "definition": "Evidence that counts against the named speaker. Some of it rules the speaker out: a word or an event from after their time, their own denial, or a source that shows the line began with someone else. Some of it only weakens the credit, such as a first appearance long after their death.",
+      "definition": "Evidence that counts against the named speaker. Some of it rules the speaker out: a word or an event from after their time, their own denial, or a source that shows the line began with someone else. Some of it only weakens the credit, such as a first appearance long after their death in a source that does not say where the words came from. A late first appearance, a missing source and a failed search each weaken a credit without settling it. Together they are grounds to reject it: the line surfaces long after the speaker's death, no copy accounts for where it came from, and a search of their documented words does not find it. The finding can be reopened if an earlier source comes to light.",
       "tests": [
         {
           "versus": "negative-search",
-          "how_to_tell": "A negative search is something you did not find, and it rules nothing out. A late first appearance is close to one: it says that nothing earlier has been found."
+          "how_to_tell": "A negative search is something you did not find. On its own it rules nothing out. It counts when the line also surfaced long after the speaker's death and no copy gives a source."
         },
         {
           "versus": "disputed",
           "how_to_tell": "Evidence against one speaker is not evidence for another. Disputed needs support for two."
+        },
+        {
+          "versus": "secondary-source",
+          "how_to_tell": "Weigh a posthumous source by its provenance. An edition prepared by the estate, or a biography drawn from private papers, can trace the words back to the speaker, and it supports the credit however late it appears. A source that gives no account of how it came by the words adds no support. Its late date weakens the credit but does not rule the speaker out."
         }
       ],
-      "tell_user": "State the fact that counts against the speaker, with its date and source, and say whether it rules them out or only weakens the credit.",
+      "tell_user": "State what counts against the speaker, with dates and sources. Say whether one fact rules them out or several signs together justify rejecting the credit.",
       "example": {
         "text": "Don't walk in front of me…I may not follow. Don't walk behind me, I may not lead. Walk beside me…just be my friend.",
         "credited_to": "Albert Camus",
-        "why": "The earliest print that Quote Investigator found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. This makes the credit very weak. It does not rule Camus out, because an earlier source could still turn up.",
+        "why": "The earliest print that Quote Investigator found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. No copy says where he wrote it, and researchers have not found it in his works. Together these are grounds to reject the credit.",
         "sources": [
           {
             "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
@@ -1092,7 +1096,7 @@
         },
         {
           "versus": "apocryphal",
-          "how_to_tell": "Not finding a line is not evidence that it is false. The attribution type stays attributed."
+          "how_to_tell": "Not finding a line is not enough to call it false. If nothing else counts against the speaker, the attribution type stays attributed."
         }
       ],
       "tell_user": "Say \"attributed to X; researched and not traced\", and list where you looked.",
@@ -1192,7 +1196,7 @@
         },
         {
           "versus": "quote-aggregator",
-          "how_to_tell": "A relay is warranted only when it names a primary source that someone could check."
+          "how_to_tell": "A relay is warranted only when it identifies a primary source. That source may be unpublished or privately held, and it need not be digitized."
         }
       ],
       "tell_user": "Cite both: the primary source, and \"as cited in\" the work where you found it.",

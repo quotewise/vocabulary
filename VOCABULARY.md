@@ -44,11 +44,11 @@ Start at question 1 with the quote you have.
    - Yes: go to question 6
    - No: go to question 7
 6. How does the line compare with that source?
-   - The same words, or a faithful translation of them: **[Direct](#direct)**
+   - The same words, whole or in part, or a faithful translation of them: **[Direct](#direct)**
    - One statement, with the same meaning in other words: **[Paraphrased](#paraphrased)**
    - Separate documented statements of theirs, joined, even if a few words also changed: **[Composite](#composite)**
    - Changed words that change the meaning: **[Misquotation](#misquotation)**
-7. Does positive evidence rule out the named speaker, such as a word from after their time or their own denial? A search that found nothing does not, and neither does a first appearance long after their death.
+7. Are there grounds to reject the credit? One fact can be enough, such as a word from after the speaker's time or their own denial. Without one, answer yes only if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it.
    - Yes: go to question 8
    - No: go to question 9
 8. Does it look like a social-media-era fabrication: no trace before about 2008, and spread through websites and social posts?
@@ -96,7 +96,7 @@ The words are printed on page 256 of her novel Phrynette Married (1912). The lin
 <a id="attributed"></a>
 ### Attributed
 
-One speaker is credited, but only on indirect or secondary evidence. No primary source is documented, and nothing rules the speaker out.[^2]
+One speaker is credited, but only on indirect or secondary evidence. No primary source is documented, and there are not enough grounds to reject the credit.[^2]
 
 **People also say:** "everyone says they said it"; "credited to"; "no source found"; "can't find where they said it"
 
@@ -104,7 +104,7 @@ One speaker is credited, but only on indirect or secondary evidence. No primary 
 
 - From [Direct](#direct): Direct needs a documented primary source. Many sites repeating the credit do not add up to one.
 - From [Disputed](#disputed): Disputed needs evidence for a second named speaker. Doubt about the only speaker is not enough.
-- From [Apocryphal](#apocryphal): Apocryphal needs evidence that rules the speaker out. Finding no source does not do that, and neither does a first appearance long after their death.
+- From [Apocryphal](#apocryphal): A failed search is not enough to reject a credit, and neither is a late first appearance. It is apocryphal if something rules the speaker out, or if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it.
 - From [Unchecked](#unchecked): Attributed is a finding: whoever shows the quote looked at the evidence. Unchecked means that they did not.
 
 **What to tell people:** Say "attributed to", and say that no primary source is documented. If you searched, say where. If the evidence leans against the speaker, say that too.
@@ -227,7 +227,7 @@ Evidence supports two or more named speakers, and rules none of them out.[^6]
 
 - From [Attributed](#attributed): Count the speakers the evidence supports. One, attributed. Two or more, disputed.
 - From [Misattribution](#misattribution): If the evidence rules out every speaker but one, the question is settled and the losing credits are misattributions.
-- From [Apocryphal](#apocryphal): Being credited to several names is not enough. If the evidence rules the speaker out and supports no one else, it is apocryphal.
+- From [Apocryphal](#apocryphal): Being credited to several names is not enough. If there are grounds to reject the speaker and the evidence supports no one else, it is apocryphal.
 
 **What to tell people:** Name each speaker and the evidence for each. Do not pick one.
 
@@ -249,13 +249,13 @@ The remark answers the news that Calvin Coolidge was dead. A 1936 book gives it 
 <a id="apocryphal"></a>
 ### Apocryphal
 
-Positive evidence rules out the named speaker, no true source has been identified, and the line does not show the pattern of a social-media-era fabrication.[^7]
+The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a social-media-era fabrication.[^7]
 
 **People also say:** "they never said it"; "a legend"; "too good to be true"; "probably made up long ago"
 
 **How to tell it apart**
 
-- From [Attributed](#attributed): Ask what rules the speaker out: a word or an event from after their time, a denial, a source that shows where the line began. If the only answer is that nobody found it, or that it first appeared long after they died, attributed.
+- From [Attributed](#attributed): Ask for the grounds. One fact can be enough, such as a word or an event from after the speaker's time, or a denial. Without one, look for these signs together: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it. If only one or two of them hold, attributed.
 - From [Misattribution](#misattribution): If you can point to the true source, misattribution. If you cannot, apocryphal.
 - From [Digital apocrypha](#digital-apocrypha): Look at the trail. A line in print or in talk before social media is apocryphal. One with no trace before about 2008 is digital apocrypha.
 
@@ -272,7 +272,7 @@ The line is not in the Inferno, and it contradicts the poem, which does not put 
 - [Quote Investigator: The Hottest Places in Hell](https://quoteinvestigator.com/2015/01/14/hottest/)
 - [The quote on Quotewise](https://quotewise.io/q/d58czi/)
 
-**Used differently elsewhere:** Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be evidence against the speaker, and no known true source.
+**Used differently elsewhere:** Dictionaries use the word for anything of doubtful authenticity. Here, doubt is not enough: there must be grounds to reject the credit, and no known true source.
 
 **Quotewise label:** `APOCRYPHAL`
 
@@ -281,14 +281,14 @@ The line is not in the Inferno, and it contradicts the poem, which does not put 
 <a id="digital-apocrypha"></a>
 ### Digital apocrypha
 
-A line made in the social-media era and attached to a famous name. Positive evidence rules out the named speaker, the true author is unknown, there is no trace of the line before about 2008, and it spread through websites and social posts.[^8]
+A line made in the social-media era and attached to a famous name. It has no trace before about 2008, it spread through websites and social posts, and its true author is unknown. The evidence either rules the speaker out or, taken together, gives no reason to believe the credit.[^8]
 
 **People also say:** "an internet fake"; "a made-up meme quote"; "only on quote sites"
 
 **How to tell it apart**
 
 - From [Apocryphal](#apocryphal): Both have an unknown true source. Digital apocrypha also has a datable beginning online.
-- From [Attributed](#attributed): No trace before 2008 is a strong warning and not proof. You also need something that rules the speaker out, such as a word or an event from after their time. Without it, the type stays attributed.
+- From [Attributed](#attributed): Finding a line only online does not settle it. It is digital apocrypha if something rules the speaker out, or if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it. If the speaker is living or died recently, look for a denial or another fact that rules them out. Without one, attributed.
 - From [Misattribution](#misattribution): If the real author is found, the line becomes a misattribution.
 
 **What to tell people:** Say that the line appears to have started online, give the earliest appearance you found, and do not credit the famous name.
@@ -337,7 +337,7 @@ The philosopher George Santayana wrote it in Soliloquies in England (1922). It i
 - [Plato and his dialogues: frequently asked questions](https://plato-dialogues.org/faq/faq008.htm)
 - [The quote on Quotewise](https://quotewise.io/q/y3k9xp/)
 
-**Used differently elsewhere:** English Wikiquote also accepts "an unsuccessful search for evidence" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.
+**Used differently elsewhere:** English Wikiquote also accepts "an unsuccessful search for evidence" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search alone leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.
 
 **Quotewise label:** `MISATTRIBUTION`, `misattributed`
 
@@ -524,16 +524,17 @@ The recording of the Apollo 13 radio call is the primary source. Jim Lovell, who
 <a id="refuting-evidence"></a>
 ### Refuting evidence
 
-Evidence that counts against the named speaker. Some of it rules the speaker out: a word or an event from after their time, their own denial, or a source that shows the line began with someone else. Some of it only weakens the credit, such as a first appearance long after their death.[^17]
+Evidence that counts against the named speaker. Some of it rules the speaker out: a word or an event from after their time, their own denial, or a source that shows the line began with someone else. Some of it only weakens the credit, such as a first appearance long after their death in a source that does not say where the words came from. A late first appearance, a missing source and a failed search each weaken a credit without settling it. Together they are grounds to reject it: the line surfaces long after the speaker's death, no copy accounts for where it came from, and a search of their documented words does not find it. The finding can be reopened if an earlier source comes to light.[^17]
 
 **People also say:** "proof they didn't say it"; "it can't be them"; "the dates don't work"
 
 **How to tell it apart**
 
-- From [Negative search](#negative-search): A negative search is something you did not find, and it rules nothing out. A late first appearance is close to one: it says that nothing earlier has been found.
+- From [Negative search](#negative-search): A negative search is something you did not find. On its own it rules nothing out. It counts when the line also surfaced long after the speaker's death and no copy gives a source.
 - From [Disputed](#disputed): Evidence against one speaker is not evidence for another. Disputed needs support for two.
+- From [Secondary source](#secondary-source): Weigh a posthumous source by its provenance. An edition prepared by the estate, or a biography drawn from private papers, can trace the words back to the speaker, and it supports the credit however late it appears. A source that gives no account of how it came by the words adds no support. Its late date weakens the credit but does not rule the speaker out.
 
-**What to tell people:** State the fact that counts against the speaker, with its date and source, and say whether it rules them out or only weakens the credit.
+**What to tell people:** State what counts against the speaker, with dates and sources. Say whether one fact rules them out or several signs together justify rejecting the credit.
 
 **Example**
 
@@ -541,7 +542,7 @@ Evidence that counts against the named speaker. Some of it rules the speaker out
 >
 > Credited to Albert Camus
 
-The earliest print that Quote Investigator found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. This makes the credit very weak. It does not rule Camus out, because an earlier source could still turn up.
+The earliest print that Quote Investigator found, in the Quincy Sun in December 1971, names no author. The first credit to Camus came less than a week later, 11 years after his death. No copy says where he wrote it, and researchers have not found it in his works. Together these are grounds to reject the credit.
 
 - [Quote Investigator: Just Walk Beside Me and Be My Friend](https://quoteinvestigator.com/2015/08/23/friend/)
 - [The quote on Quotewise](https://quotewise.io/q/udqpg9/)
@@ -591,7 +592,7 @@ Research was done and nothing was found that settles who said the line. It is a 
 
 - From [Unchecked](#unchecked): Unchecked means that whoever shows the quote has not looked.
 - From [Disputed](#disputed): Disputed needs evidence for two speakers. Not traced has settled evidence for none.
-- From [Apocryphal](#apocryphal): Not finding a line is not evidence that it is false. The attribution type stays attributed.
+- From [Apocryphal](#apocryphal): Not finding a line is not enough to call it false. If nothing else counts against the speaker, the attribution type stays attributed.
 
 **What to tell people:** Say "attributed to X; researched and not traced", and list where you looked.
 
@@ -649,7 +650,7 @@ A citation taken from a named researcher or work that identifies the primary sou
 **How to tell it apart**
 
 - From [Primary source](#primary-source): The primary source is the document. A warranted relay is a trustworthy report that the document says so.
-- From [Quote aggregator](#quote-aggregator): A relay is warranted only when it names a primary source that someone could check.
+- From [Quote aggregator](#quote-aggregator): A relay is warranted only when it identifies a primary source. That source may be unpublished or privately held, and it need not be digitized.
 
 **What to tell people:** Cite both: the primary source, and "as cited in" the work where you found it.
 
