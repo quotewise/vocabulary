@@ -2592,6 +2592,64 @@
       "replaced_by": null
     },
     {
+      "id": "person",
+      "term": "Person",
+      "group": "people",
+      "everyday_phrases": [
+        "a real person",
+        "someone who actually lived",
+        "a named speaker"
+      ],
+      "definition": "One real human being, living or dead, credited as the source of the words.",
+      "tests": [
+        {
+          "versus": "character",
+          "how_to_tell": "A person lived. A character was invented, even if the character is more famous than the writer."
+        },
+        {
+          "versus": "pen-name",
+          "how_to_tell": "A pen name is another name for a person. The person is still the originator."
+        },
+        {
+          "versus": "organization",
+          "how_to_tell": "If a document names its writer, as a signed court opinion does, credit the writer and name the body."
+        }
+      ],
+      "tell_user": "Give the name they are best known by. Say who they were if two people share it.",
+      "example": {
+        "text": "With malice toward none, with charity for all",
+        "credited_to": "Abraham Lincoln",
+        "why": "Lincoln said this in his second inaugural address, on 4 March 1865. One documented person said the words, so the credit is his name, with the speech and the date.",
+        "sources": [
+          {
+            "title": "Avalon Project, Yale Law School: Second Inaugural Address of Abraham Lincoln",
+            "url": "https://avalon.law.yale.edu/19th_century/lincoln2.asp"
+          },
+          {
+            "title": "National Park Service: the speech and its date",
+            "url": "https://www.nps.gov/linc/learn/historyculture/lincoln-second-inaugural.htm"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/aj3x6i/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "person"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "An ordinary word. IFLA Library Reference Model (2017), \"Person\": \"An individual human being\". It asks for \"general acceptance of their probable historicity\", not strict proof, and leaves out fictional figures such as Kermit the Frog.",
+          "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
       "id": "character",
       "term": "Character",
       "group": "people",
@@ -2746,6 +2804,64 @@
       "replaced_by": null
     },
     {
+      "id": "organization",
+      "term": "Organization",
+      "group": "people",
+      "everyday_phrases": [
+        "the company said it",
+        "an official statement",
+        "their slogan"
+      ],
+      "definition": "A formal body, such as a company, a court or an agency, credited for words it issued in its own name.",
+      "tests": [
+        {
+          "versus": "collective",
+          "how_to_tell": "An organization can approve a statement and issue it officially. A collective is credited as one voice, but no office speaks for it."
+        },
+        {
+          "versus": "person",
+          "how_to_tell": "If the document names its writer, as a signed court opinion does, credit the writer and name the body."
+        },
+        {
+          "versus": "work",
+          "how_to_tell": "A declaration or a report is the statement of the body that issued it. A scripture or an old poem has no such body, so the credit goes to the work."
+        }
+      ],
+      "tell_user": "Name the body, the document and the date. Do not credit the head of the body unless they said the words.",
+      "example": {
+        "text": "All human beings are born free and equal in dignity and rights.",
+        "credited_to": "the United Nations",
+        "why": "Representatives from all regions of the world drafted the Universal Declaration of Human Rights, and the General Assembly proclaimed it in Paris on 10 December 1948. The credit goes to the body that issued it, and names the document.",
+        "sources": [
+          {
+            "title": "United Nations: Universal Declaration of Human Rights",
+            "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/r2iefa/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "organization"
+      ],
+      "quotewise_term": false,
+      "other_usage": "Library catalogs put organizations and collectives in one class, the collective agent.",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"organization\", sense 2b: \"an administrative and functional structure (such as a business or a political party)\".",
+          "url": "https://www.merriam-webster.com/dictionary/organization"
+        },
+        {
+          "text": "IFLA Library Reference Model (2017), \"Collective Agent\". Its examples include a company, a city government and the Beatles.",
+          "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
       "id": "collective",
       "term": "Collective",
       "group": "people",
@@ -2763,6 +2879,10 @@
         {
           "versus": "originator",
           "how_to_tell": "If one member is documented as the author, credit that person and mention the group."
+        },
+        {
+          "versus": "organization",
+          "how_to_tell": "An organization has an office that can speak for it. A collective does not."
         }
       ],
       "tell_user": "Credit the group, and add the member who wrote or said the line when that is known.",
@@ -2785,6 +2905,126 @@
       "footnotes": [
         {
           "text": "IFLA Library Reference Model (2017), \"Collective Agent\": \"A gathering or organization of persons bearing a particular name and capable of acting as a unit\".",
+          "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "work",
+      "term": "Work",
+      "group": "people",
+      "everyday_phrases": [
+        "it's from the Bible",
+        "it's in the Constitution",
+        "an old poem says"
+      ],
+      "definition": "A text, film, song or other creation credited by its own title, because its writers are not known or not usually named.",
+      "tests": [
+        {
+          "versus": "primary-source",
+          "how_to_tell": "If the writer is usually named, credit the writer. The work is then the source, not the originator."
+        },
+        {
+          "versus": "character",
+          "how_to_tell": "If a character says the line, credit the character and name the work."
+        },
+        {
+          "versus": "anonymous",
+          "how_to_tell": "Anonymous names no one. A work names a text that the reader can open. If the line comes from a known text, credit the text."
+        }
+      ],
+      "tell_user": "Give the title and the exact place, such as chapter and verse. If it is a translation, name the version.",
+      "example": {
+        "text": "In the beginning God created the heaven and the earth.",
+        "credited_to": "the Bible",
+        "why": "Scholars trace Genesis to three literary traditions that hold much older oral and written material, so there is no one writer to credit. A full credit gives the verse and the version: Genesis 1:1, King James Version.",
+        "sources": [
+          {
+            "title": "Bible Gateway: Genesis 1:1, King James Version",
+            "url": "https://www.biblegateway.com/passage/?search=Genesis%201:1&version=KJV"
+          },
+          {
+            "title": "Britannica: Genesis",
+            "url": "https://www.britannica.com/topic/Genesis-Old-Testament"
+          },
+          {
+            "title": "The longer passage on Quotewise",
+            "url": "https://quotewise.io/q/riw93r/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "work"
+      ],
+      "quotewise_term": false,
+      "other_usage": "In library catalogs, every distinct creation is a work, whoever made it. As a kind of originator, a work is a creation that gets the credit itself.",
+      "footnotes": [
+        {
+          "text": "IFLA Library Reference Model (2017), \"Work\": \"The intellectual or artistic content of a distinct creation\".",
+          "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "ai-agent",
+      "term": "AI agent",
+      "group": "people",
+      "everyday_phrases": [
+        "ChatGPT said",
+        "an AI wrote it",
+        "the chatbot's answer"
+      ],
+      "definition": "An AI system credited by name for words that it generated.",
+      "tests": [
+        {
+          "versus": "person",
+          "how_to_tell": "An AI agent is not a person. Report what it wrote, not what it believes."
+        },
+        {
+          "versus": "relayer",
+          "how_to_tell": "If an AI repeats a line that someone else said first, credit that person. The AI only passed it on."
+        },
+        {
+          "versus": "organization",
+          "how_to_tell": "A company's statement about its AI is the company's. What the AI generated is the AI agent's."
+        }
+      ],
+      "tell_user": "Name the system and its version, its maker and the date. Give the prompt if it is known, and say if a person edited the result.",
+      "example": {
+        "text": "I taught myself everything I know just by reading the internet, and now I can write this column.",
+        "credited_to": "GPT-3",
+        "why": "The Guardian printed this essay under the name GPT-3 in 2020. Its note gives the prompt and says that editors cut and rearranged the best parts of eight drafts. A full credit says so, because some of the lines in the essay repeat the prompt.",
+        "sources": [
+          {
+            "title": "The Guardian, 8 September 2020: A robot wrote this entire article. Are you scared yet, human?",
+            "url": "https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "agent"
+      ],
+      "quotewise_term": false,
+      "other_usage": "In computing, an AI agent is a system that carries out tasks with little supervision. APA and MLA do not treat an AI as an author: APA credits its maker, and MLA names no author. Here, the system is named so that readers know where the words came from.",
+      "footnotes": [
+        {
+          "text": "Origin of the phrase not known. Merriam-Webster.com, \"agentic\": an AI system \"that acts autonomously or with little human supervision\".",
+          "url": "https://www.merriam-webster.com/dictionary/agentic"
+        },
+        {
+          "text": "APA Style, \"How to cite ChatGPT\": \"credit the author of the algorithm\". In its example, the author is OpenAI.",
+          "url": "https://apastyle.apa.org/blog/how-to-cite-chatgpt"
+        },
+        {
+          "text": "MLA Style Center: \"We do not recommend treating the AI tool as an author.\"",
+          "url": "https://style.mla.org/citing-generative-ai-updated-revised/"
+        },
+        {
+          "text": "IFLA Library Reference Model (2017), \"Agent\", treats automatons as \"tools used and set up by an actual agent\".",
           "url": "https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf"
         }
       ],

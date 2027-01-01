@@ -8,4 +8,4 @@ Each change to a definition is listed here with the reason for it.
 
 ## 1.0.0 (2026-12-31)
 
-First release: 70 terms in eight groups. Nine questions lead to the right attribution type, and two more ask whose wording a line is and how it relates to other sayings.
+First release: 74 terms in eight groups. Nine questions lead to the right attribution type, and two more ask whose wording a line is and how it relates to other sayings.

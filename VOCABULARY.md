@@ -19,7 +19,7 @@ Credit line: "The Quote Vocabulary" by Quotewise, https://quotewise.io/vocabular
 - [Wording](#wording): [Verbatim](#verbatim), [Misquotation](#misquotation), [Variant](#variant), [Excerpt](#excerpt), [Elision](#elision), [Revision](#revision), [Canonical wording](#canonical-wording), [Nested quote](#nested-quote)
 - [Translation](#translations): [Translation](#translation), [Translator](#translator), [Literal translation](#literal-translation), [Free translation](#free-translation), [Self-translation](#self-translation), [Back-translation](#back-translation), [Machine translation](#machine-translation), [Uncredited translation](#uncredited-translation), [Translation provenance](#translation-provenance)
 - [Related sayings](#related-sayings): [Semantic equivalent](#semantic-equivalent), [Independent coinage](#independent-coinage), [Adaptation](#adaptation), [Inspired by](#inspired-by)
-- [People and origins](#people): [Originator](#originator), [Character](#character), [Tradition](#tradition), [Lore](#lore), [Collective](#collective), [Anonymous](#anonymous), [Unknown](#unknown), [Pen name](#pen-name), [Ghostwriter](#ghostwriter), [Relayer](#relayer)
+- [People and origins](#people): [Originator](#originator), [Person](#person), [Character](#character), [Tradition](#tradition), [Lore](#lore), [Organization](#organization), [Collective](#collective), [Work](#work), [AI agent](#ai-agent), [Anonymous](#anonymous), [Unknown](#unknown), [Pen name](#pen-name), [Ghostwriter](#ghostwriter), [Relayer](#relayer)
 - [How errors start and spread](#errors): [Churchillian Drift](#churchillian-drift), [Quotation magnet](#quotation-magnet), [Matthew Effect](#matthew-effect), [Stigler's Law](#stigler-s-law), [Paraphrase hardening](#paraphrase-hardening), [Contextomy](#contextomy), [Fabricated quote](#fabricated-quote)
 - [Using a quote](#usage): [Epigraph](#epigraph), [Endograph](#endograph), [Borrowed authority](#borrowed-authority), [Evidence quote](#evidence-quote), [Counterpoint](#counterpoint), [Closer](#closer), [Pull quote](#pull-quote), [Credit line](#credit-line), [Citation](#citation)
 - [Sources](#sources)
@@ -1419,10 +1419,41 @@ Jordan is the originator: the line ends her "Poem for South African Women." Alic
 
 ---
 
+<a id="person"></a>
+### Person
+
+One real human being, living or dead, credited as the source of the words.[^61]
+
+**People also say:** "a real person"; "someone who actually lived"; "a named speaker"
+
+**How to tell it apart**
+
+- From [Character](#character): A person lived. A character was invented, even if the character is more famous than the writer.
+- From [Pen name](#pen-name): A pen name is another name for a person. The person is still the originator.
+- From [Organization](#organization): If a document names its writer, as a signed court opinion does, credit the writer and name the body.
+
+**What to tell people:** Give the name they are best known by. Say who they were if two people share it.
+
+**Example**
+
+> With malice toward none, with charity for all
+>
+> Credited to Abraham Lincoln
+
+Lincoln said this in his second inaugural address, on 4 March 1865. One documented person said the words, so the credit is his name, with the speech and the date.
+
+- [Avalon Project, Yale Law School: Second Inaugural Address of Abraham Lincoln](https://avalon.law.yale.edu/19th_century/lincoln2.asp)
+- [National Park Service: the speech and its date](https://www.nps.gov/linc/learn/historyculture/lincoln-second-inaugural.htm)
+- [The quote on Quotewise](https://quotewise.io/q/aj3x6i/)
+
+**Quotewise label:** `person`
+
+---
+
 <a id="character"></a>
 ### Character
 
-A fictional speaker. The words are the character's inside the story and the writer's outside it.[^61][^62]
+A fictional speaker. The words are the character's inside the story and the writer's outside it.[^62][^63]
 
 **People also say:** "a line from a movie"; "a character said it, not the writer"; "from a novel"
 
@@ -1451,7 +1482,7 @@ Atticus says it to his daughter Scout in chapter 3. A full credit names the char
 <a id="tradition"></a>
 ### Tradition
 
-A culture or people credited as the source of its proverbs and folk sayings.[^63]
+A culture or people credited as the source of its proverbs and folk sayings.[^64]
 
 **People also say:** "an African proverb"; "where a proverb comes from"; "a people's saying"
 
@@ -1481,7 +1512,7 @@ The credit goes to Japanese tradition. There is no single speaker to name.
 <a id="lore"></a>
 ### Lore
 
-The sayings of a family, a team, a workplace or an online community, passed around inside the group with no settled author.[^64]
+The sayings of a family, a team, a workplace or an online community, passed around inside the group with no settled author.[^65]
 
 **People also say:** "something my dad always says"; "an office saying"; "people on Twitter say"
 
@@ -1506,10 +1537,42 @@ The saying was passed around in military training, and no author is known. It ha
 
 ---
 
+<a id="organization"></a>
+### Organization
+
+A formal body, such as a company, a court or an agency, credited for words it issued in its own name.[^66][^67]
+
+**People also say:** "the company said it"; "an official statement"; "their slogan"
+
+**How to tell it apart**
+
+- From [Collective](#collective): An organization can approve a statement and issue it officially. A collective is credited as one voice, but no office speaks for it.
+- From [Person](#person): If the document names its writer, as a signed court opinion does, credit the writer and name the body.
+- From [Work](#work): A declaration or a report is the statement of the body that issued it. A scripture or an old poem has no such body, so the credit goes to the work.
+
+**What to tell people:** Name the body, the document and the date. Do not credit the head of the body unless they said the words.
+
+**Example**
+
+> All human beings are born free and equal in dignity and rights.
+>
+> Credited to the United Nations
+
+Representatives from all regions of the world drafted the Universal Declaration of Human Rights, and the General Assembly proclaimed it in Paris on 10 December 1948. The credit goes to the body that issued it, and names the document.
+
+- [United Nations: Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights)
+- [The quote on Quotewise](https://quotewise.io/q/r2iefa/)
+
+**Used differently elsewhere:** Library catalogs put organizations and collectives in one class, the collective agent.
+
+**Quotewise label:** `organization`
+
+---
+
 <a id="collective"></a>
 ### Collective
 
-A named group whose members can be listed and which is credited as one voice, such as a band or the signers of a declaration.[^65]
+A named group whose members can be listed and which is credited as one voice, such as a band or the signers of a declaration.[^68]
 
 **People also say:** "the band said it"; "the Founding Fathers"; "written by a group"
 
@@ -1517,6 +1580,7 @@ A named group whose members can be listed and which is credited as one voice, su
 
 - From [Tradition](#tradition): You can list the members of a collective.
 - From [Originator](#originator): If one member is documented as the author, credit that person and mention the group.
+- From [Organization](#organization): An organization has an office that can speak for it. A collective does not.
 
 **What to tell people:** Credit the group, and add the member who wrote or said the line when that is known.
 
@@ -1534,10 +1598,74 @@ Seventeen named people signed the manifesto and speak in it as "we."
 
 ---
 
+<a id="work"></a>
+### Work
+
+A text, film, song or other creation credited by its own title, because its writers are not known or not usually named.[^69]
+
+**People also say:** "it's from the Bible"; "it's in the Constitution"; "an old poem says"
+
+**How to tell it apart**
+
+- From [Primary source](#primary-source): If the writer is usually named, credit the writer. The work is then the source, not the originator.
+- From [Character](#character): If a character says the line, credit the character and name the work.
+- From [Anonymous](#anonymous): Anonymous names no one. A work names a text that the reader can open. If the line comes from a known text, credit the text.
+
+**What to tell people:** Give the title and the exact place, such as chapter and verse. If it is a translation, name the version.
+
+**Example**
+
+> In the beginning God created the heaven and the earth.
+>
+> Credited to the Bible
+
+Scholars trace Genesis to three literary traditions that hold much older oral and written material, so there is no one writer to credit. A full credit gives the verse and the version: Genesis 1:1, King James Version.
+
+- [Bible Gateway: Genesis 1:1, King James Version](https://www.biblegateway.com/passage/?search=Genesis%201:1&version=KJV)
+- [Britannica: Genesis](https://www.britannica.com/topic/Genesis-Old-Testament)
+- [The longer passage on Quotewise](https://quotewise.io/q/riw93r/)
+
+**Used differently elsewhere:** In library catalogs, every distinct creation is a work, whoever made it. As a kind of originator, a work is a creation that gets the credit itself.
+
+**Quotewise label:** `work`
+
+---
+
+<a id="ai-agent"></a>
+### AI agent
+
+An AI system credited by name for words that it generated.[^70][^71][^72][^73]
+
+**People also say:** "ChatGPT said"; "an AI wrote it"; "the chatbot's answer"
+
+**How to tell it apart**
+
+- From [Person](#person): An AI agent is not a person. Report what it wrote, not what it believes.
+- From [Relayer](#relayer): If an AI repeats a line that someone else said first, credit that person. The AI only passed it on.
+- From [Organization](#organization): A company's statement about its AI is the company's. What the AI generated is the AI agent's.
+
+**What to tell people:** Name the system and its version, its maker and the date. Give the prompt if it is known, and say if a person edited the result.
+
+**Example**
+
+> I taught myself everything I know just by reading the internet, and now I can write this column.
+>
+> Credited to GPT-3
+
+The Guardian printed this essay under the name GPT-3 in 2020. Its note gives the prompt and says that editors cut and rearranged the best parts of eight drafts. A full credit says so, because some of the lines in the essay repeat the prompt.
+
+- [The Guardian, 8 September 2020: A robot wrote this entire article. Are you scared yet, human?](https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3)
+
+**Used differently elsewhere:** In computing, an AI agent is a system that carries out tasks with little supervision. APA and MLA do not treat an AI as an author: APA credits its maker, and MLA names no author. Here, the system is named so that readers know where the words came from.
+
+**Quotewise label:** `agent`
+
+---
+
 <a id="anonymous"></a>
 ### Anonymous
 
-The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.[^66]
+The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.[^74]
 
 **People also say:** "nobody knows who wrote it"; "author lost"; "anon"
 
@@ -1567,7 +1695,7 @@ Many researchers have looked for an author. The evidence points to a twelve-step
 <a id="unknown"></a>
 ### Unknown
 
-The author has not been identified, and the research has not been done.[^67]
+The author has not been identified, and the research has not been done.[^75]
 
 **People also say:** "no name on it"; "not sure who said it"; "author not listed"
 
@@ -1595,7 +1723,7 @@ The page says "Unknown" and does not say that anyone looked. If you research the
 <a id="pen-name"></a>
 ### Pen name
 
-A name that a writer publishes under instead of their own.[^68]
+A name that a writer publishes under instead of their own.[^76]
 
 **People also say:** "not their real name"; "a pseudonym"; "wrote as"
 
@@ -1625,7 +1753,7 @@ George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Mi
 <a id="ghostwriter"></a>
 ### Ghostwriter
 
-A person who writes words that another person delivers or publishes as their own, by agreement.[^69][^70]
+A person who writes words that another person delivers or publishes as their own, by agreement.[^77][^78]
 
 **People also say:** "a speechwriter wrote it"; "someone else wrote it for them"
 
@@ -1652,7 +1780,7 @@ Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to
 <a id="relayer"></a>
 ### Relayer
 
-A person who reports another person's words. The report is only as good as the relayer's access and memory.[^71][^72]
+A person who reports another person's words. The report is only as good as the relayer's access and memory.[^79][^80]
 
 **People also say:** "I heard it from"; "as told by"; "a friend once told me"
 
@@ -1686,7 +1814,7 @@ Named patterns that put the wrong name, wording or meaning on a line.
 <a id="churchillian-drift"></a>
 ### Churchillian Drift
 
-The way a line moves from a lesser-known originator to a more famous person whose reputation fits it.[^73][^74][^75]
+The way a line moves from a lesser-known originator to a more famous person whose reputation fits it.[^81][^82][^83]
 
 **People also say:** "it always ends up credited to someone famous"; "witty lines go to Churchill"
 
@@ -1713,7 +1841,7 @@ The saying grew out of older ones over several decades. By the 1960s it was cred
 <a id="quotation-magnet"></a>
 ### Quotation magnet
 
-A famous person to whom many lines are credited that they never said, such as Mark Twain or Albert Einstein.[^76][^77]
+A famous person to whom many lines are credited that they never said, such as Mark Twain or Albert Einstein.[^84][^85]
 
 **People also say:** "Einstein, Twain, Churchill again"; "every quote is credited to them"
 
@@ -1740,7 +1868,7 @@ There is no good evidence that Einstein said it, and the link to him appeared ma
 <a id="matthew-effect"></a>
 ### Matthew Effect
 
-The tendency of people who are already well known to receive more credit than lesser-known people for similar or shared work.[^78][^79][^80][^81]
+The tendency of people who are already well known to receive more credit than lesser-known people for similar or shared work.[^86][^87][^88][^89]
 
 **People also say:** "the famous get the credit"; "credit goes to the bigger name"
 
@@ -1769,7 +1897,7 @@ William Nicholson wrote it for Shadowlands (1993), a film about Lewis. The credi
 <a id="stigler-s-law"></a>
 ### Stigler's Law
 
-The observation that no scientific discovery is named after its original discoverer. In quotation research it is a reminder that a line's usual name and its origin are different facts.[^82]
+The observation that no scientific discovery is named after its original discoverer. In quotation research it is a reminder that a line's usual name and its origin are different facts.[^90]
 
 **People also say:** "nothing is named after who invented it"; "named after the wrong person"
 
@@ -1797,7 +1925,7 @@ Stigler himself credited the idea to the sociologist Robert K. Merton, so the la
 <a id="paraphrase-hardening"></a>
 ### Paraphrase hardening
 
-What happens when a summary of someone's view gains quotation marks as it is repeated, and then passes for their own words.[^83]
+What happens when a summary of someone's view gains quotation marks as it is repeated, and then passes for their own words.[^91]
 
 **People also say:** "a summary that turned into a quote"; "someone added quotation marks"
 
@@ -1824,7 +1952,7 @@ In 1976 Bob Samples summed up what he took to be Einstein's view, without quotat
 <a id="contextomy"></a>
 ### Contextomy
 
-Cutting a person's real words away from the passage that explains them, so that they give a false idea of what the person meant.[^84][^85][^86]
+Cutting a person's real words away from the passage that explains them, so that they give a false idea of what the person meant.[^92][^93][^94]
 
 **People also say:** "quoted out of context"; "quote mining"; "they left out the next sentence"
 
@@ -1855,7 +1983,7 @@ Adams wrote this to Thomas Jefferson in 1817 as something he had often been temp
 <a id="fabricated-quote"></a>
 ### Fabricated quote
 
-Words that someone made up and knowingly passed off as another person's.[^87][^88]
+Words that someone made up and knowingly passed off as another person's.[^95][^96]
 
 **People also say:** "a made-up quote"; "a fake quote"; "putting words in someone's mouth"
 
@@ -1890,7 +2018,7 @@ The job a quote does in a piece of writing, and how to credit it.
 <a id="epigraph"></a>
 ### Epigraph
 
-A quotation set at the head of a book, chapter or article to open its question or theme.[^89][^90]
+A quotation set at the head of a book, chapter or article to open its question or theme.[^97][^98]
 
 **People also say:** "the quote at the start of a book"; "a quote above the first chapter"
 
@@ -1918,7 +2046,7 @@ Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (19
 <a id="endograph"></a>
 ### Endograph
 
-A quotation set inside the body of a work, where one writer quotes another in the running text.[^91][^92][^93]
+A quotation set inside the body of a work, where one writer quotes another in the running text.[^99][^100][^101]
 
 **People also say:** "a quote in the middle of a chapter"; "a quote inside the text"; "one author quoting another"
 
@@ -1952,7 +2080,7 @@ Martin Luther King Jr. quotes the line inside his "Letter from a Birmingham Jail
 <a id="borrowed-authority"></a>
 ### Borrowed authority
 
-A quote used because the reader trusts the speaker on this subject.[^94][^95]
+A quote used because the reader trusts the speaker on this subject.[^102][^103]
 
 **People also say:** "a big name to back me up"; "an expert who agrees"
 
@@ -1977,7 +2105,7 @@ An editor who puts this in a style guide is relying on Strunk's standing as the 
 <a id="evidence-quote"></a>
 ### Evidence quote
 
-A quote from someone who was there, or who did the thing, used to show what happened.[^96]
+A quote from someone who was there, or who did the thing, used to show what happened.[^104]
 
 **People also say:** "someone who was there"; "a first-hand account"
 
@@ -2006,7 +2134,7 @@ A history of Apollo 13 quotes it to show what the crew reported, and when. It wo
 <a id="counterpoint"></a>
 ### Counterpoint
 
-A quote that puts the strongest fair version of the view a piece argues against.[^97]
+A quote that puts the strongest fair version of the view a piece argues against.[^105]
 
 **People also say:** "a quote that disagrees"; "the other side"
 
@@ -2032,7 +2160,7 @@ A writer arguing that good thinkers are consistent could quote Whitman against t
 <a id="closer"></a>
 ### Closer
 
-A quote used as the last line of a piece to leave its idea with the reader.[^98]
+A quote used as the last line of a piece to leave its idea with the reader.[^106]
 
 **People also say:** "a quote to end on"; "a last line"
 
@@ -2058,7 +2186,7 @@ A speaker could end a thank-you talk to volunteers on this question.
 <a id="pull-quote"></a>
 ### Pull quote
 
-A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^99]
+A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^107]
 
 **People also say:** "the big quote in the middle of an article"; "a highlighted line"
 
@@ -2084,7 +2212,7 @@ A magazine that reprinted Ulrich's article could set this sentence in large type
 <a id="credit-line"></a>
 ### Credit line
 
-The short line shown with a quote that says who said it and, at its best, where and when.[^100]
+The short line shown with a quote that says who said it and, at its best, where and when.[^108]
 
 **People also say:** "the name under the quote"; "the dash and the name"; "how do I credit it"
 
@@ -2110,7 +2238,7 @@ A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of 
 <a id="citation"></a>
 ### Citation
 
-A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^101]
+A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^109]
 
 **People also say:** "a footnote"; "how do I cite this"; "MLA, Chicago or APA"
 
@@ -2200,44 +2328,52 @@ In MLA style, the list of works cited has "Woolf, Virginia. A Room of One's Own.
 [^58]: Merriam-Webster.com, "inspire": "if we say that something has inspired an emotion, thought, or idea, we are saying that it somehow had a part in its coming to be." <https://www.merriam-webster.com/dictionary/inspire>
 [^59]: Fred R. Shapiro uses the word for the same link: "Often a quotation was inspired by or refers to an earlier one". The Yale Book of Quotations (2006), p. xxiii.
 [^60]: Merriam-Webster.com, "originator": "someone or something that originates or gives rise to something". <https://www.merriam-webster.com/dictionary/originator>
-[^61]: An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: "it was spoken by a character in his novel" and "may not reflect Maugham's personal viewpoint". <https://quoteinvestigator.com/2021/01/26/only-praise/>
-[^62]: Robert Andrews gives an example: "It is not enough to quote Jane Austen saying: 'Where an opinion is general, it is usually correct.' She did not say it". Mary Crawford does, in Mansfield Park. The Columbia Dictionary of Quotations (1993), p. ix.
-[^63]: The study of such sayings took its English name in 1846, when William Thoms coined "folk-lore" in a letter to The Athenaeum. <https://blogs.loc.gov/folklife/2014/08/the-two-first-folk-lore-columns/>
-[^64]: Merriam-Webster.com, "lore": "traditional knowledge or belief". <https://www.merriam-webster.com/dictionary/lore>
-[^65]: IFLA Library Reference Model (2017), "Collective Agent": "A gathering or organization of persons bearing a particular name and capable of acting as a unit". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
-[^66]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. <https://libguides.tru.ca/chicago/books-noauthor>
-[^67]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. The research test used here is ours. <https://libguides.tru.ca/chicago/books-noauthor>
-[^68]: Merriam-Webster.com, "pen name": "an author's pseudonym". <https://www.merriam-webster.com/dictionary/pen%20name>
-[^69]: Merriam-Webster.com, "ghostwrite": "to write (a speech, a book, etc.) for another who is the presumed or credited author". <https://www.merriam-webster.com/dictionary/ghostwrite>
-[^70]: The Yale Book of Quotations (2006), p. xxii, names the speaker, not the writer: speeches "are credited to the politician rather than to speechwriters, whose identity is often impossible to verify".
-[^71]: An ordinary word. Its use for this part in a quote's history is ours.
-[^72]: Alice Calaprice gives the same warning about Einstein. Published interviews "must be taken with a grain of salt since they are filtered by the interviewer", and "the same holds true for recollections, conversations, and memoirs". The Ultimate Quotable Einstein (2011), p. xx.
-[^73]: Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019. <https://quoteinvestigator.com/2019/11/14/churchillian-drift/>
-[^74]: Rees described it again in 2009: "the actual originator of a quotation is often elbowed to one side and replaced by someone more famous". <https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html>
-[^75]: Fred R. Shapiro found that credit often moves from women to men: "Many of the great quotesmiths have been women who are now forgotten or whose wit and wisdom are erroneously credited to more-famous men." The New Yale Book of Quotations (2021), p. xvii.
-[^76]: Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use. <https://grammarphobia.com/blog/2013/01/quote-magnets.html>
-[^77]: Ralph Keyes uses "flypaper figure" for the same thing. He writes that Oscar Wilde was "well aware of his status as a flypaper figure to whom all manner of quotes stuck". The Quote Verifier (2006), p. xiv. <https://ralphkeyes.com/books/quote-verifier>
-[^78]: Named by Robert K. Merton in "The Matthew Effect in Science", Science 159 (1968), after a verse in the Gospel of Matthew. <https://garfield.library.upenn.edu/merton/matthew1.pdf>
-[^79]: Merton later wrote that he had drawn so much on Harriet Zuckerman's study that "clearly, the paper should have appeared under joint authorship". Isis 79 (1988). <https://garfield.library.upenn.edu/merton/matthewii.pdf>
-[^80]: Louis Menand applies the idea to quotations: "the rich get richer, and not always because they earned it. The bigger the name, the more likely the misattribution." Foreword to The New Yale Book of Quotations (2021), p. ix.
-[^81]: Merton traced a quotation too. He wrote that the line about the shoulders of giants "became Newton's own, not because he deliberately made it so but because admirers of Newton made it so". Read as quoted by Ralph Keyes in The Quote Verifier (2006), p. xiii.
-[^82]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
-[^83]: Origin not known. A few recent web pages use the phrase.
-[^84]: Coined by Milton Mayer. Matthew S. McGlone cites a 1966 work by Mayer, but Wiktionary lists an earlier use, in Mayer's What Can a Man Do? (1964), p. 33. We have not seen either book. <https://en.wiktionary.org/wiki/contextomy>
-[^85]: McGlone defines it as excerpting "in a way that distorts the source's intended meaning". He reports that the false impression can last after the context is restored. "Contextomy: The Art of Quoting Out of Context", Media, Culture & Society 27 (2005). <https://www.researchgate.net/publication/249723004_Contextomy_The_art_of_quoting_out_of_context>
-[^86]: Paul F. Boller Jr. and John George give Adams on religion as their example. Adams made the statement, they write, "but only to repudiate it". They Never Said It (1989), pp. viii and 3.
-[^87]: Origin of the phrase not known. Merriam-Webster.com, "fabricate", sense 1b: "to make up for the purpose of deception". <https://www.merriam-webster.com/dictionary/fabricate>
-[^88]: Paul F. Boller Jr. and John George draw the same line, between "misquotations and misattributions (usually unintentional)" and "deliberate forgeries". They Never Said It (1989), p. x.
-[^89]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
-[^90]: An epigraph can move the credit. Bernard Darwin recalled that Thomas Osbert Mordaunt had "to endure the attribution of his lines to Sir Walter Scott, who in pure innocency put them at the head of a chapter". Introduction (1941) to The Oxford Dictionary of Quotations, in the 8th ed. (2014), p. xxi.
-[^91]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
-[^92]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
-[^93]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
-[^94]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
-[^95]: Paul F. Boller Jr. and John George describe the habit: people "quote a highly esteemed authority—Jefferson, Lincoln, Emerson—in order to bolster their own position". They Never Said It (1989), p. vii.
-[^96]: The name is ours, for a common practice.
-[^97]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
-[^98]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
-[^99]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
-[^100]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
-[^101]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
+[^61]: An ordinary word. IFLA Library Reference Model (2017), "Person": "An individual human being". It asks for "general acceptance of their probable historicity", not strict proof, and leaves out fictional figures such as Kermit the Frog. <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^62]: An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: "it was spoken by a character in his novel" and "may not reflect Maugham's personal viewpoint". <https://quoteinvestigator.com/2021/01/26/only-praise/>
+[^63]: Robert Andrews gives an example: "It is not enough to quote Jane Austen saying: 'Where an opinion is general, it is usually correct.' She did not say it". Mary Crawford does, in Mansfield Park. The Columbia Dictionary of Quotations (1993), p. ix.
+[^64]: The study of such sayings took its English name in 1846, when William Thoms coined "folk-lore" in a letter to The Athenaeum. <https://blogs.loc.gov/folklife/2014/08/the-two-first-folk-lore-columns/>
+[^65]: Merriam-Webster.com, "lore": "traditional knowledge or belief". <https://www.merriam-webster.com/dictionary/lore>
+[^66]: Merriam-Webster.com, "organization", sense 2b: "an administrative and functional structure (such as a business or a political party)". <https://www.merriam-webster.com/dictionary/organization>
+[^67]: IFLA Library Reference Model (2017), "Collective Agent". Its examples include a company, a city government and the Beatles. <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^68]: IFLA Library Reference Model (2017), "Collective Agent": "A gathering or organization of persons bearing a particular name and capable of acting as a unit". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^69]: IFLA Library Reference Model (2017), "Work": "The intellectual or artistic content of a distinct creation". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^70]: Origin of the phrase not known. Merriam-Webster.com, "agentic": an AI system "that acts autonomously or with little human supervision". <https://www.merriam-webster.com/dictionary/agentic>
+[^71]: APA Style, "How to cite ChatGPT": "credit the author of the algorithm". In its example, the author is OpenAI. <https://apastyle.apa.org/blog/how-to-cite-chatgpt>
+[^72]: MLA Style Center: "We do not recommend treating the AI tool as an author." <https://style.mla.org/citing-generative-ai-updated-revised/>
+[^73]: IFLA Library Reference Model (2017), "Agent", treats automatons as "tools used and set up by an actual agent". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^74]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. <https://libguides.tru.ca/chicago/books-noauthor>
+[^75]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. The research test used here is ours. <https://libguides.tru.ca/chicago/books-noauthor>
+[^76]: Merriam-Webster.com, "pen name": "an author's pseudonym". <https://www.merriam-webster.com/dictionary/pen%20name>
+[^77]: Merriam-Webster.com, "ghostwrite": "to write (a speech, a book, etc.) for another who is the presumed or credited author". <https://www.merriam-webster.com/dictionary/ghostwrite>
+[^78]: The Yale Book of Quotations (2006), p. xxii, names the speaker, not the writer: speeches "are credited to the politician rather than to speechwriters, whose identity is often impossible to verify".
+[^79]: An ordinary word. Its use for this part in a quote's history is ours.
+[^80]: Alice Calaprice gives the same warning about Einstein. Published interviews "must be taken with a grain of salt since they are filtered by the interviewer", and "the same holds true for recollections, conversations, and memoirs". The Ultimate Quotable Einstein (2011), p. xx.
+[^81]: Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019. <https://quoteinvestigator.com/2019/11/14/churchillian-drift/>
+[^82]: Rees described it again in 2009: "the actual originator of a quotation is often elbowed to one side and replaced by someone more famous". <https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html>
+[^83]: Fred R. Shapiro found that credit often moves from women to men: "Many of the great quotesmiths have been women who are now forgotten or whose wit and wisdom are erroneously credited to more-famous men." The New Yale Book of Quotations (2021), p. xvii.
+[^84]: Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use. <https://grammarphobia.com/blog/2013/01/quote-magnets.html>
+[^85]: Ralph Keyes uses "flypaper figure" for the same thing. He writes that Oscar Wilde was "well aware of his status as a flypaper figure to whom all manner of quotes stuck". The Quote Verifier (2006), p. xiv. <https://ralphkeyes.com/books/quote-verifier>
+[^86]: Named by Robert K. Merton in "The Matthew Effect in Science", Science 159 (1968), after a verse in the Gospel of Matthew. <https://garfield.library.upenn.edu/merton/matthew1.pdf>
+[^87]: Merton later wrote that he had drawn so much on Harriet Zuckerman's study that "clearly, the paper should have appeared under joint authorship". Isis 79 (1988). <https://garfield.library.upenn.edu/merton/matthewii.pdf>
+[^88]: Louis Menand applies the idea to quotations: "the rich get richer, and not always because they earned it. The bigger the name, the more likely the misattribution." Foreword to The New Yale Book of Quotations (2021), p. ix.
+[^89]: Merton traced a quotation too. He wrote that the line about the shoulders of giants "became Newton's own, not because he deliberately made it so but because admirers of Newton made it so". Read as quoted by Ralph Keyes in The Quote Verifier (2006), p. xiii.
+[^90]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
+[^91]: Origin not known. A few recent web pages use the phrase.
+[^92]: Coined by Milton Mayer. Matthew S. McGlone cites a 1966 work by Mayer, but Wiktionary lists an earlier use, in Mayer's What Can a Man Do? (1964), p. 33. We have not seen either book. <https://en.wiktionary.org/wiki/contextomy>
+[^93]: McGlone defines it as excerpting "in a way that distorts the source's intended meaning". He reports that the false impression can last after the context is restored. "Contextomy: The Art of Quoting Out of Context", Media, Culture & Society 27 (2005). <https://www.researchgate.net/publication/249723004_Contextomy_The_art_of_quoting_out_of_context>
+[^94]: Paul F. Boller Jr. and John George give Adams on religion as their example. Adams made the statement, they write, "but only to repudiate it". They Never Said It (1989), pp. viii and 3.
+[^95]: Origin of the phrase not known. Merriam-Webster.com, "fabricate", sense 1b: "to make up for the purpose of deception". <https://www.merriam-webster.com/dictionary/fabricate>
+[^96]: Paul F. Boller Jr. and John George draw the same line, between "misquotations and misattributions (usually unintentional)" and "deliberate forgeries". They Never Said It (1989), p. x.
+[^97]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
+[^98]: An epigraph can move the credit. Bernard Darwin recalled that Thomas Osbert Mordaunt had "to endure the attribution of his lines to Sir Walter Scott, who in pure innocency put them at the head of a chapter". Introduction (1941) to The Oxford Dictionary of Quotations, in the 8th ed. (2014), p. xxi.
+[^99]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
+[^100]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
+[^101]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
+[^102]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
+[^103]: Paul F. Boller Jr. and John George describe the habit: people "quote a highly esteemed authority—Jefferson, Lincoln, Emerson—in order to bolster their own position". They Never Said It (1989), p. vii.
+[^104]: The name is ours, for a common practice.
+[^105]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
+[^106]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
+[^107]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
+[^108]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
+[^109]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
