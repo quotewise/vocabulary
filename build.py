@@ -107,7 +107,7 @@ def render(data):
         anchor("which-word"),
         "## Which word do I need?",
         "",
-        "Start at question 1 with the quote you have.",
+        "Start at question 1 with the quote you have. The last two questions stand apart: ask them of any quote. They do not change its type.",
         "",
     ]
     for n, q in enumerate(data["chooser"], 1):

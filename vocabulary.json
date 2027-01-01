@@ -28,6 +28,16 @@
       "description": "How the words compare with the words in the source."
     },
     {
+      "id": "translations",
+      "name": "Translation",
+      "description": "Who put a line into another language, how closely, and what is known about it. Evidence for the original does not settle where its translation came from."
+    },
+    {
+      "id": "related-sayings",
+      "name": "Related sayings",
+      "description": "How a line stands to another one like it. A likeness does not show a shared origin."
+    },
+    {
       "id": "people",
       "name": "People and origins",
       "description": "Who the words come from, and who passed them on."
@@ -127,7 +137,7 @@
           "term": "direct"
         },
         {
-          "answer": "One statement, with the same meaning in other words",
+          "answer": "One statement, with the same meaning in other words, or a free translation of it",
           "term": "paraphrased"
         },
         {
@@ -179,6 +189,66 @@
         {
           "answer": "No",
           "term": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "whose-wording",
+      "question": "If the line may not be in the language it was first said in, whose wording is this?",
+      "answers": [
+        {
+          "answer": "A named translator's",
+          "term": "translator"
+        },
+        {
+          "answer": "The originator's own, in a second language",
+          "term": "self-translation"
+        },
+        {
+          "answer": "Software's",
+          "term": "machine-translation"
+        },
+        {
+          "answer": "Unknown: its source names no translator",
+          "term": "uncredited-translation"
+        },
+        {
+          "answer": "It went into another language and was translated back",
+          "term": "back-translation"
+        },
+        {
+          "answer": "You cannot tell, or no one has found an original",
+          "term": "translation-provenance"
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "question": "If there is another line like it, how are the two related?",
+      "answers": [
+        {
+          "answer": "The same line, in another language",
+          "term": "translation"
+        },
+        {
+          "answer": "The same line, in other words",
+          "term": "variant"
+        },
+        {
+          "answer": "One is a part of the other",
+          "term": "excerpt"
+        },
+        {
+          "answer": "Different sayings that make the same point",
+          "term": "semantic-equivalent"
+        },
+        {
+          "answer": "Nearly the same line, which two people arrived at separately",
+          "term": "independent-coinage"
+        },
+        {
+          "answer": "A new line made by reworking the other on purpose",
+          "term": "adaptation"
         }
       ]
     }
@@ -375,6 +445,10 @@
         {
           "versus": "misattribution",
           "how_to_tell": "If the speaker's own work documents the thought, a rewording is paraphrased, whoever reworded it. If neither the thought nor the wording is the speaker's, misattribution."
+        },
+        {
+          "versus": "free-translation",
+          "how_to_tell": "A free translation is a paraphrase in another language. The wording has an author, the translator, so credit them."
         }
       ],
       "tell_user": "Take off the quotation marks or give the original wording, and link to the original.",
@@ -1619,105 +1693,6 @@
       "replaced_by": null
     },
     {
-      "id": "translation",
-      "term": "Translation",
-      "group": "wording",
-      "everyday_phrases": [
-        "it was said in another language",
-        "the English version",
-        "what does the original say"
-      ],
-      "definition": "The line in a language other than the one it was said or written in. The words belong to the translator, and the thought to the speaker.",
-      "tests": [
-        {
-          "versus": "literal-translation",
-          "how_to_tell": "Most published translations aim to read well. A literal translation follows the original word by word."
-        },
-        {
-          "versus": "variant",
-          "how_to_tell": "Two translations of one line are not variants of each other. Each is a translation of the original."
-        },
-        {
-          "versus": "direct",
-          "how_to_tell": "A faithful translation is direct when the original words are documented. Name the translator as well as the speaker."
-        }
-      ],
-      "tell_user": "Name the translator, and give the original wording if you have it.",
-      "example": {
-        "text": "Whereof one cannot speak, thereof one must be silent.",
-        "credited_to": "Ludwig Wittgenstein, translated by C. K. Ogden",
-        "why": "Wittgenstein wrote \"Wovon man nicht sprechen kann, darüber muss man schweigen.\" Pears and McGuinness translated the same sentence as \"What we cannot speak about we must pass over in silence.\"",
-        "sources": [
-          {
-            "title": "Tractatus Logico-Philosophicus, German and both translations side by side",
-            "url": "https://people.umass.edu/klement/tlp/tlp.html"
-          },
-          {
-            "title": "The quote on Quotewise",
-            "url": "https://quotewise.io/q/69f8g4/"
-          }
-        ]
-      },
-      "quotewise_labels": [
-        "translation",
-        "intra_translation",
-        "cross_translation"
-      ],
-      "quotewise_term": false,
-      "other_usage": "",
-      "footnotes": [
-        {
-          "text": "Merriam-Webster.com, \"translation\": \"a rendering from one language into another\".",
-          "url": "https://www.merriam-webster.com/dictionary/translation"
-        }
-      ],
-      "retired": false,
-      "replaced_by": null
-    },
-    {
-      "id": "literal-translation",
-      "term": "Literal translation",
-      "group": "wording",
-      "everyday_phrases": [
-        "word-for-word translation",
-        "what it actually says"
-      ],
-      "definition": "A translation that stays as close as it can to the original's words and order, even where it reads awkwardly.",
-      "tests": [
-        {
-          "versus": "translation",
-          "how_to_tell": "Use a literal translation to show what the original says. Use a published translation to quote it."
-        },
-        {
-          "versus": "verbatim",
-          "how_to_tell": "Verbatim needs a named text to compare with. You can quote a printed translation verbatim from that edition. No translation is verbatim from the original."
-        }
-      ],
-      "tell_user": "Label it as literal, and say who made it.",
-      "example": {
-        "text": "Seven times falling down, eight times rising up.",
-        "credited_to": "Japanese proverb",
-        "why": "This follows the Japanese \"nana korobi ya oki\" piece by piece. The version people quote in English is \"Fall down seven times, stand up eight.\"",
-        "sources": [
-          {
-            "title": "Wiktionary: nana korobi ya oki",
-            "url": "https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D"
-          }
-        ]
-      },
-      "quotewise_labels": [],
-      "quotewise_term": false,
-      "other_usage": "",
-      "footnotes": [
-        {
-          "text": "SIL Glossary of Linguistic Terms, citing Larson 1984: \"a translation that follows closely the form of the source language\".",
-          "url": "https://glossary.sil.org/term/literal-translation"
-        }
-      ],
-      "retired": false,
-      "replaced_by": null
-    },
-    {
       "id": "revision",
       "term": "Revision",
       "group": "wording",
@@ -1858,6 +1833,587 @@
         {
           "text": "Origin of the phrase not known. The MLA Style Center covers how to punctuate \"a quotation within a quotation\".",
           "url": "https://style.mla.org/quoted-material-in-quoted-material/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "translation",
+      "term": "Translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "it was said in another language",
+        "the English version",
+        "what does the original say"
+      ],
+      "definition": "The line in a language other than the one it was said or written in. The words belong to the translator, and the thought to the speaker.",
+      "tests": [
+        {
+          "versus": "literal-translation",
+          "how_to_tell": "Most published translations aim to read well. A literal translation follows the original word by word."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "Two translations of one line are not variants of each other. Each is a translation of the original."
+        },
+        {
+          "versus": "direct",
+          "how_to_tell": "A faithful translation is direct when the original words are documented. A free translation is paraphrased. Name the translator as well as the speaker."
+        }
+      ],
+      "tell_user": "Name the translator, or say that none is named, and give the original wording if you have it.",
+      "example": {
+        "text": "Whereof one cannot speak, thereof one must be silent.",
+        "credited_to": "Ludwig Wittgenstein, translated by C. K. Ogden",
+        "why": "Wittgenstein wrote \"Wovon man nicht sprechen kann, darüber muss man schweigen.\" Pears and McGuinness translated the same sentence as \"What we cannot speak about we must pass over in silence.\"",
+        "sources": [
+          {
+            "title": "Tractatus Logico-Philosophicus, German and both translations side by side",
+            "url": "https://people.umass.edu/klement/tlp/tlp.html"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/69f8g4/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "translation",
+        "intra_translation"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"translation\": \"a rendering from one language into another\".",
+          "url": "https://www.merriam-webster.com/dictionary/translation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "translator",
+      "term": "Translator",
+      "group": "translations",
+      "everyday_phrases": [
+        "who put it into English",
+        "whose English is this"
+      ],
+      "definition": "The person who put the words into another language. The wording is theirs, and the thought is the originator's.",
+      "tests": [
+        {
+          "versus": "originator",
+          "how_to_tell": "The originator made the line in its first language. The translator chose the words you are reading."
+        },
+        {
+          "versus": "relayer",
+          "how_to_tell": "A relayer passes a line on. A translator writes it again in another language."
+        }
+      ],
+      "tell_user": "Name both: \"Erich Maria Remarque, translated by Denver Lindley\".",
+      "example": {
+        "text": "One dead man is death—and two million are only a statistic.",
+        "credited_to": "Erich Maria Remarque, translated by Denver Lindley",
+        "why": "Remarque wrote it in German, in Der schwarze Obelisk (1956). The English words are Lindley's, from The Black Obelisk (1957). A similar saying is often credited to Joseph Stalin, and Quote Investigator found the evidence for him unclear.",
+        "sources": [
+          {
+            "title": "Quote Investigator: A Single Death Is a Tragedy; A Million Deaths Is a Statistic",
+            "url": "https://quoteinvestigator.com/2010/05/21/death-statistic/"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/75967m/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"translator\": \"one that translates or renders from one language or system to another\".",
+          "url": "https://www.merriam-webster.com/dictionary/translator"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "literal-translation",
+      "term": "Literal translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "word-for-word translation",
+        "what it actually says"
+      ],
+      "definition": "A translation that stays as close as it can to the original's words and order, even where it reads awkwardly.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "Use a literal translation to show what the original says. Use a published translation to quote it."
+        },
+        {
+          "versus": "verbatim",
+          "how_to_tell": "Verbatim needs a named text to compare with. You can quote a printed translation verbatim from that edition. No translation is verbatim from the original."
+        }
+      ],
+      "tell_user": "Label it as literal, and say who made it.",
+      "example": {
+        "text": "Seven times falling down, eight times rising up.",
+        "credited_to": "Japanese proverb",
+        "why": "This follows the Japanese \"nana korobi ya oki\" piece by piece. The version people quote in English is \"Fall down seven times, stand up eight.\"",
+        "sources": [
+          {
+            "title": "Wiktionary: nana korobi ya oki",
+            "url": "https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "SIL Glossary of Linguistic Terms, citing Larson 1984: \"a translation that follows closely the form of the source language\".",
+          "url": "https://glossary.sil.org/term/literal-translation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "free-translation",
+      "term": "Free translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "a version",
+        "a rendering",
+        "a loose translation"
+      ],
+      "definition": "A translation that departs from the original's wording or imagery to carry its sense.",
+      "tests": [
+        {
+          "versus": "literal-translation",
+          "how_to_tell": "A literal translation stays with the original's words, even at the cost of style. A free one changes the words to keep the sense or the effect."
+        },
+        {
+          "versus": "paraphrased",
+          "how_to_tell": "Paraphrased is the attribution type that a free translation gets: the original is documented, and this wording does not follow it. A thought that the translator added belongs to the translator."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "A translator who changes the wording openly, under their own name, has made a free translation. Passing the result around as the originator's exact words makes it a misquotation."
+        }
+      ],
+      "tell_user": "Credit the version to the person who made it: \"Rumi, in Coleman Barks's version\". If the difference matters, give a literal translation beside it.",
+      "example": {
+        "text": "Out beyond ideas of wrongdoing and rightdoing, there is a field. I'll meet you there.",
+        "credited_to": "Rumi",
+        "why": "This is Coleman Barks's version. Ibrahim Gamard and Rawan Farhadi translate the Persian as \"Beyond Islam and unbelief there is a 'desert plain.'\" The open ground is Rumi's. \"Wrongdoing and rightdoing\" is Barks's, who told an interviewer, \"I took the Islam out of it.\"",
+        "sources": [
+          {
+            "title": "Dar-al-Masnavi: Corrections of Popular Versions",
+            "url": "https://dar-al-masnavi.org/corrections_popular.html"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "John Dryden, preface to Ovid's Epistles (1680), calls this \"Paraphrase, or Translation with Latitude\", in which the author's \"words are not so strictly follow'd as his sense\".",
+          "url": "https://bartleby.com/204/207.html"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "self-translation",
+      "term": "Self-translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "translated by the author",
+        "the author's own English"
+      ],
+      "definition": "A translation made by the originator. Both wordings are the originator's own.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "In most translations the words belong to someone else. Here they belong to the person who made the original."
+        },
+        {
+          "versus": "revision",
+          "how_to_tell": "A revision changes a line within one language. A self-translation carries it into another, and may change it on the way."
+        }
+      ],
+      "tell_user": "Say \"translated by the author\". Do not treat the second wording as less authentic than the first.",
+      "example": {
+        "text": "Where the mind is without fear and the head is held high",
+        "credited_to": "Rabindranath Tagore",
+        "why": "It opens poem 35 of the English Gitanjali. The title page of the 1913 Macmillan edition calls the book \"a collection of prose translations made by the author from the original Bengali\", so the English is credited to Tagore as well as the Bengali.",
+        "sources": [
+          {
+            "title": "Wikisource: Gitanjali, title page",
+            "url": "https://en.wikisource.org/wiki/Gitanjali"
+          },
+          {
+            "title": "Wikisource: Gitanjali, poem 35",
+            "url": "https://en.wikisource.org/wiki/Gitanjali/35"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Rainier Grutman, \"Self-translation\", Routledge Encyclopedia of Translation Studies, 2nd ed. (2009), p. 257, as quoted in the journal TTR: \"the act of translating one's own writings into another language and the result of such an undertaking\".",
+          "url": "https://erudit.org/en/journals/ttr/2019-v32-n2-ttr05252/1068905ar"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "back-translation",
+      "term": "Back-translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "translated back into English",
+        "it came back through another language"
+      ],
+      "definition": "A translation returned to its original language from another one. It is not the original wording.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "Find the language the line was first said in. An English text made from a French copy of an English line is a back-translation."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "Back-translation is one way that the wrong words come about. Presented as the speaker's exact words, the result is also a misquotation."
+        }
+      ],
+      "tell_user": "Replace it with the original wording. If you cannot find the original, say that the line has come back through another language.",
+      "example": {
+        "text": "I no saw not that that frog had nothing of better than each frog.",
+        "credited_to": "Mark Twain",
+        "why": "Twain made this from a French translation of his own story, to complain about the translation. He had written, \"I don't see no p'ints about that frog that's any better'n any other frog.\"",
+        "sources": [
+          {
+            "title": "Wikisource: The \"Jumping Frog,\" in English, then in French, then clawed back into a civilized language once more",
+            "url": "https://en.wikisource.org/wiki/Sketches_by_Mark_Twain/The_Jumping_Frog"
+          },
+          {
+            "title": "The original line on Quotewise",
+            "url": "https://quotewise.io/q/ze988d/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Wiktionary, \"back-translation\": \"The process of translating a previously translated document back into the original language.\"",
+          "url": "https://en.wiktionary.org/wiki/back-translation"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "machine-translation",
+      "term": "Machine translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "Google Translate",
+        "an AI translated it"
+      ],
+      "definition": "A translation produced by software, including a language model.",
+      "tests": [
+        {
+          "versus": "uncredited-translation",
+          "how_to_tell": "Call it a machine translation only when you know that software made it. A missing name does not show that."
+        },
+        {
+          "versus": "translator",
+          "how_to_tell": "If a person checked or corrected the output, both had a part in it. Name the tool and the person."
+        }
+      ],
+      "tell_user": "Name the tool, and say whether a person reviewed the result: \"Translated using ChatGPT, reviewed by Jane Smith\". If you are an AI assistant and you made the translation, say that it is yours and cite the passage in the original. Never present it as a published translation, or as evidence that the line was already in circulation.",
+      "example": {
+        "text": "We transmit thoughts by means of speech.",
+        "credited_to": "An IBM 701 computer, translating from Russian",
+        "why": "At a demonstration in New York on January 7, 1954, an operator punched in \"Mi pyeryedayem mislyi posryedstvom ryechyi\" and the machine answered with this sentence. The operator did not know Russian.",
+        "sources": [
+          {
+            "title": "IBM Archives: 701 Translator, press release of January 8, 1954",
+            "url": "https://ibm.com/ibm/history/exhibits/701/701_translator.html"
+          },
+          {
+            "title": "John Hutchins: The Georgetown-IBM demonstration, 7th January 1954",
+            "url": "https://aclanthology.org/www.mt-archive.info/90/MTNI-1994-Hutchins.pdf"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"machine translation\": \"automatic translation from one language to another\".",
+          "url": "https://www.merriam-webster.com/dictionary/machine%20translation"
+        },
+        {
+          "text": "The advice to name the tool agrees with the MLA Style Center, which asks writers to \"acknowledge all functional uses of the tool (like editing your prose or translating words)\".",
+          "url": "https://style.mla.org/citing-generative-ai/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "uncredited-translation",
+      "term": "Uncredited translation",
+      "group": "translations",
+      "everyday_phrases": [
+        "no translator given",
+        "it doesn't say who translated it"
+      ],
+      "definition": "A translation whose source names no translator. It may be the work of a person or a machine.",
+      "tests": [
+        {
+          "versus": "machine-translation",
+          "how_to_tell": "Uncredited says what the source leaves out. Machine translation says how the text was made."
+        },
+        {
+          "versus": "translation-provenance",
+          "how_to_tell": "An uncredited translation can still have a known edition and date. If nothing at all is known about it, call it a translation of unknown provenance."
+        }
+      ],
+      "tell_user": "Say where it was published and that no translator is named: \"Translator uncredited in the 1850 printing\". If research has named the translator since, give the name.",
+      "example": {
+        "text": "A frightful hobgoblin stalks throughout Europe.",
+        "credited_to": "Karl Marx and Friedrich Engels",
+        "why": "This opened the first English version of the Communist Manifesto, printed in the Red Republican in November 1850. The paper did not credit a translator. Marx and Engels did in their preface of 1872: Helen Macfarlane.",
+        "sources": [
+          {
+            "title": "Marxists Internet Archive: a discussion of Helen Macfarlane and the Red Republican",
+            "url": "https://www.marxists.org/reference/archive/hegel/txt/cyril-07.htm"
+          },
+          {
+            "title": "Marxists Internet Archive: prefaces to the Communist Manifesto",
+            "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "translation-provenance",
+      "term": "Translation provenance",
+      "group": "translations",
+      "everyday_phrases": [
+        "where did this English version come from",
+        "which translation is this"
+      ],
+      "definition": "What is known about a translation: who made it, from which text, and where it was published. Evidence for the original line does not supply any of this.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "The translation is the text. Its provenance is the record of who made it, and from what."
+        },
+        {
+          "versus": "primary-source",
+          "how_to_tell": "A primary source can show that the speaker said the line in the original language. It does not show who wrote the version you have."
+        }
+      ],
+      "tell_user": "Give the translator, the text translated and the edition: \"Translated by Jane Smith, 1987\". If none of it is known, say \"translation of unknown provenance\". If you have only an English line for an author who wrote in another language, do not call it a translation until someone finds the original. If you translated it, say \"my translation\".",
+      "example": {
+        "text": "Don't walk behind me, I may not lead. Don't walk in front of me, I may not follow. Just walk beside me and be my friend.",
+        "credited_to": "Albert Camus",
+        "why": "Camus wrote in French, so the line looks like a translation. Quote Investigator found the earliest printings in English, from 1971, eleven years after he died, and conjectures that the French version was made from the English one.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Just Walk Beside Me and Be My Friend",
+            "url": "https://quoteinvestigator.com/2015/08/23/friend/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": true,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Our own phrase. The advice to mark your own translation agrees with the MLA Style Center, which asks for \"my trans.\" in the citation.",
+          "url": "https://style.mla.org/when-to-use-my-trans/"
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "semantic-equivalent",
+      "term": "Semantic equivalent",
+      "group": "related-sayings",
+      "everyday_phrases": [
+        "we have a saying like that",
+        "the English version of that proverb",
+        "equivalent proverb"
+      ],
+      "definition": "A different saying that makes the same point in its own words and images. Proverbs of two languages are often paired this way.",
+      "tests": [
+        {
+          "versus": "translation",
+          "how_to_tell": "A translation carries over the words or the image. If only the point is the same, it is a semantic equivalent."
+        },
+        {
+          "versus": "variant",
+          "how_to_tell": "A variant is the same line in other words. A semantic equivalent is another line."
+        },
+        {
+          "versus": "independent-coinage",
+          "how_to_tell": "In an independent coinage the two lines are nearly the same. Here only the meaning is."
+        }
+      ],
+      "tell_user": "Say \"the English equivalent is\", and give a literal translation as well. Do not say that one saying came from the other.",
+      "example": {
+        "text": "Morgenstund hat Gold im Mund.",
+        "credited_to": "German proverb",
+        "why": "Word for word, \"The morning hour has gold in its mouth.\" PONS, a dictionary publisher, gives \"The early bird catches the worm\" as its English counterpart. Both praise an early start. That does not show that either came from the other.",
+        "sources": [
+          {
+            "title": "PONS (in German): Morgenstund hat Gold im Mund",
+            "url": "https://de.pons.com/p/wissensecke/phrasen-und-wendungen/morgenstund-hat-gold-im-mund"
+          },
+          {
+            "title": "The English proverb on Quotewise",
+            "url": "https://quotewise.io/q/wexdub/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "semantic_equivalent"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "independent-coinage",
+      "term": "Independent coinage",
+      "group": "related-sayings",
+      "everyday_phrases": [
+        "they both came up with it",
+        "great minds think alike"
+      ],
+      "definition": "Substantially the same line, arrived at separately by two people.",
+      "tests": [
+        {
+          "versus": "adaptation",
+          "how_to_tell": "The maker of an adaptation knew the earlier line. In an independent coinage the second person did not."
+        },
+        {
+          "versus": "popularized",
+          "how_to_tell": "Popularized is an attribution type for a speaker who made a line famous, whether or not they knew of the earlier one. Independent coinage says how the two lines came about."
+        },
+        {
+          "versus": "semantic-equivalent",
+          "how_to_tell": "Compare the words. If they are nearly the same, it can be an independent coinage. If only the point is the same, it is a semantic equivalent."
+        }
+      ],
+      "tell_user": "Name the earlier person as the first known, and say why you think the second did not copy. The evidence seldom allows more than \"probably\".",
+      "example": {
+        "text": "It rolls off my back like a duck.",
+        "credited_to": "Samuel Goldwyn",
+        "why": "George Oppenheimer said that he made this up in the 1930s, when he worked for Goldwyn, and pinned it on him. Ellenor Stoothoff had already printed \"let criticism roll off my back like a duck\" in 1914. Quote Investigator suspects that the two wrote it independently.",
+        "sources": [
+          {
+            "title": "Quote Investigator: It Rolls Off My Back Like a Duck",
+            "url": "https://quoteinvestigator.com/2015/10/16/duck/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "contemporaneous_with"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of this use not known.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "adaptation",
+      "term": "Adaptation",
+      "group": "related-sayings",
+      "everyday_phrases": [
+        "a play on",
+        "a twist on",
+        "based on an old saying"
+      ],
+      "definition": "A new line that deliberately reworks an earlier one.",
+      "tests": [
+        {
+          "versus": "variant",
+          "how_to_tell": "A variant is still the same line. An adaptation makes a new one out of it."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "A misquotation gives changed words as the speaker's own. An adaptation changes them to make a new point."
+        },
+        {
+          "versus": "independent-coinage",
+          "how_to_tell": "Ask whether the later person knew the earlier line. Call it an adaptation only if the evidence or the wording shows that they did."
+        }
+      ],
+      "tell_user": "Credit the new line to the person who made it, and name the line it reworks.",
+      "example": {
+        "text": "Don't just do something; stand there.",
+        "credited_to": "Martin Gabel",
+        "why": "It turns around \"Don't just stand there, do something.\" A newspaper column of 1945 has Gabel, a producer, shouting it at an actress in rehearsal. Quote Investigator names him as the leading candidate for its author, and allows that others may have made the same joke on their own.",
+        "sources": [
+          {
+            "title": "Quote Investigator: Don't Just Do Something; Stand There",
+            "url": "https://quoteinvestigator.com/2014/03/22/stand-there/"
+          }
+        ]
+      },
+      "quotewise_labels": [
+        "inspired_by"
+      ],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Merriam-Webster.com, \"adaptation\": \"something that is adapted\", and specifically \"a composition rewritten into a new form\".",
+          "url": "https://www.merriam-webster.com/dictionary/adaptation"
         }
       ],
       "retired": false,

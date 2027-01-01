@@ -16,7 +16,9 @@ Credit line: "The Quote Vocabulary" by Quotewise, https://quotewise.io/vocabular
 - [Which word do I need?](#which-word)
 - [Attribution types](#attribution-types): [Direct](#direct), [Attributed](#attributed), [Popularized](#popularized), [Paraphrased](#paraphrased), [Composite](#composite), [Disputed](#disputed), [Apocryphal](#apocryphal), [Digital apocrypha](#digital-apocrypha), [Misattribution](#misattribution), [Traditional](#traditional)
 - [Evidence and sources](#evidence): [Unchecked](#unchecked), [Primary source](#primary-source), [Secondary source](#secondary-source), [Earliest known appearance](#earliest-known-appearance), [Corroborating evidence](#corroborating-evidence), [Refuting evidence](#refuting-evidence), [Negative search](#negative-search), [Researched and not traced](#not-traced), [Propagation artifact](#propagation-artifact), [Warranted relay](#warranted-relay), [Sighting](#sighting), [Compendium](#compendium), [Quote aggregator](#quote-aggregator)
-- [Wording](#wording): [Verbatim](#verbatim), [Misquotation](#misquotation), [Variant](#variant), [Excerpt](#excerpt), [Elision](#elision), [Translation](#translation), [Literal translation](#literal-translation), [Revision](#revision), [Canonical wording](#canonical-wording), [Nested quote](#nested-quote)
+- [Wording](#wording): [Verbatim](#verbatim), [Misquotation](#misquotation), [Variant](#variant), [Excerpt](#excerpt), [Elision](#elision), [Revision](#revision), [Canonical wording](#canonical-wording), [Nested quote](#nested-quote)
+- [Translation](#translations): [Translation](#translation), [Translator](#translator), [Literal translation](#literal-translation), [Free translation](#free-translation), [Self-translation](#self-translation), [Back-translation](#back-translation), [Machine translation](#machine-translation), [Uncredited translation](#uncredited-translation), [Translation provenance](#translation-provenance)
+- [Related sayings](#related-sayings): [Semantic equivalent](#semantic-equivalent), [Independent coinage](#independent-coinage), [Adaptation](#adaptation)
 - [People and origins](#people): [Originator](#originator), [Character](#character), [Tradition](#tradition), [Lore](#lore), [Collective](#collective), [Anonymous](#anonymous), [Unknown](#unknown), [Pen name](#pen-name), [Ghostwriter](#ghostwriter), [Relayer](#relayer)
 - [How errors spread](#errors): [Churchillian Drift](#churchillian-drift), [Quotation magnet](#quotation-magnet), [Matthew Effect](#matthew-effect), [Stigler's Law](#stigler-s-law), [Paraphrase hardening](#paraphrase-hardening)
 - [Using a quote](#usage): [Epigraph](#epigraph), [Endograph](#endograph), [Borrowed authority](#borrowed-authority), [Evidence quote](#evidence-quote), [Counterpoint](#counterpoint), [Closer](#closer), [Pull quote](#pull-quote), [Credit line](#credit-line), [Citation](#citation)
@@ -25,7 +27,7 @@ Credit line: "The Quote Vocabulary" by Quotewise, https://quotewise.io/vocabular
 <a id="which-word"></a>
 ## Which word do I need?
 
-Start at question 1 with the quote you have.
+Start at question 1 with the quote you have. The last two questions stand apart: ask them of any quote. They do not change its type.
 
 1. Has anyone checked the evidence for this quote? A name beside it on a page or a post does not count.
    - No, or you cannot tell: **[Unchecked](#unchecked)**
@@ -45,7 +47,7 @@ Start at question 1 with the quote you have.
    - No: go to question 7
 6. How does the line compare with that source?
    - The same words, whole or in part, or a faithful translation of them: **[Direct](#direct)**
-   - One statement, with the same meaning in other words: **[Paraphrased](#paraphrased)**
+   - One statement, with the same meaning in other words, or a free translation of it: **[Paraphrased](#paraphrased)**
    - Separate documented statements of theirs, joined, even if a few words also changed: **[Composite](#composite)**
    - Changed words that change the meaning: **[Misquotation](#misquotation)**
 7. Are there grounds to reject the credit? One fact can be enough, such as a word from after the speaker's time or their own denial. Without one, answer yes only if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it.
@@ -57,6 +59,20 @@ Start at question 1 with the quote you have.
 9. Does evidence support two or more named speakers, with none ruled out?
    - Yes: **[Disputed](#disputed)**
    - No: **[Attributed](#attributed)**
+10. If the line may not be in the language it was first said in, whose wording is this?
+   - A named translator's: **[Translator](#translator)**
+   - The originator's own, in a second language: **[Self-translation](#self-translation)**
+   - Software's: **[Machine translation](#machine-translation)**
+   - Unknown: its source names no translator: **[Uncredited translation](#uncredited-translation)**
+   - It went into another language and was translated back: **[Back-translation](#back-translation)**
+   - You cannot tell, or no one has found an original: **[Translation provenance](#translation-provenance)**
+11. If there is another line like it, how are the two related?
+   - The same line, in another language: **[Translation](#translation)**
+   - The same line, in other words: **[Variant](#variant)**
+   - One is a part of the other: **[Excerpt](#excerpt)**
+   - Different sayings that make the same point: **[Semantic equivalent](#semantic-equivalent)**
+   - Nearly the same line, which two people arrived at separately: **[Independent coinage](#independent-coinage)**
+   - A new line made by reworking the other on purpose: **[Adaptation](#adaptation)**
 
 <a id="attribution-types"></a>
 ## Attribution types
@@ -168,6 +184,7 @@ The meaning is the named speaker's and the wording is not. The original statemen
 - From [Variant](#variant): A variant is another wording of the same line. Paraphrased is the verdict that this wording is not what the credited speaker said.
 - From [Excerpt](#excerpt): An excerpt is shorter but keeps the words. A paraphrase replaces them.
 - From [Misattribution](#misattribution): If the speaker's own work documents the thought, a rewording is paraphrased, whoever reworded it. If neither the thought nor the wording is the speaker's, misattribution.
+- From [Free translation](#free-translation): A free translation is a paraphrase in another language. The wording has an author, the translator, so credit them.
 
 **What to tell people:** Take off the quotation marks or give the original wording, and link to the original.
 
@@ -903,66 +920,10 @@ Both parts come from one passage, in their original order. The dots mark the lin
 
 ---
 
-<a id="translation"></a>
-### Translation
-
-The line in a language other than the one it was said or written in. The words belong to the translator, and the thought to the speaker.[^30]
-
-**People also say:** "it was said in another language"; "the English version"; "what does the original say"
-
-**How to tell it apart**
-
-- From [Literal translation](#literal-translation): Most published translations aim to read well. A literal translation follows the original word by word.
-- From [Variant](#variant): Two translations of one line are not variants of each other. Each is a translation of the original.
-- From [Direct](#direct): A faithful translation is direct when the original words are documented. Name the translator as well as the speaker.
-
-**What to tell people:** Name the translator, and give the original wording if you have it.
-
-**Example**
-
-> Whereof one cannot speak, thereof one must be silent.
->
-> Credited to Ludwig Wittgenstein, translated by C. K. Ogden
-
-Wittgenstein wrote "Wovon man nicht sprechen kann, darüber muss man schweigen." Pears and McGuinness translated the same sentence as "What we cannot speak about we must pass over in silence."
-
-- [Tractatus Logico-Philosophicus, German and both translations side by side](https://people.umass.edu/klement/tlp/tlp.html)
-- [The quote on Quotewise](https://quotewise.io/q/69f8g4/)
-
-**Quotewise label:** `translation`, `intra_translation`, `cross_translation`
-
----
-
-<a id="literal-translation"></a>
-### Literal translation
-
-A translation that stays as close as it can to the original's words and order, even where it reads awkwardly.[^31]
-
-**People also say:** "word-for-word translation"; "what it actually says"
-
-**How to tell it apart**
-
-- From [Translation](#translation): Use a literal translation to show what the original says. Use a published translation to quote it.
-- From [Verbatim](#verbatim): Verbatim needs a named text to compare with. You can quote a printed translation verbatim from that edition. No translation is verbatim from the original.
-
-**What to tell people:** Label it as literal, and say who made it.
-
-**Example**
-
-> Seven times falling down, eight times rising up.
->
-> Credited to Japanese proverb
-
-This follows the Japanese "nana korobi ya oki" piece by piece. The version people quote in English is "Fall down seven times, stand up eight."
-
-- [Wiktionary: nana korobi ya oki](https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D)
-
----
-
 <a id="revision"></a>
 ### Revision
 
-A later wording made on purpose by the speaker or an editor of their work, such as a line changed between two editions.[^32]
+A later wording made on purpose by the speaker or an editor of their work, such as a line changed between two editions.[^30]
 
 **People also say:** "they reworded it later"; "the second edition says it differently"; "an updated version"
 
@@ -991,7 +952,7 @@ The poem said "dancing Daffodils" when it was first published in 1807. Wordswort
 <a id="canonical-wording"></a>
 ### Canonical wording
 
-The wording chosen as the reference for a line, because it has the best evidence. Other wordings are recorded against it.[^33]
+The wording chosen as the reference for a line, because it has the best evidence. Other wordings are recorded against it.[^31]
 
 **People also say:** "the correct version"; "the official wording"; "which version should I use"
 
@@ -1020,7 +981,7 @@ Quotewise uses the wording Armstrong said he intended as the reference, and reco
 <a id="nested-quote"></a>
 ### Nested quote
 
-One person's quoted words with another person's words quoted inside them.[^34]
+One person's quoted words with another person's words quoted inside them.[^32]
 
 **People also say:** "a quote inside a quote"; "quoting someone who is quoting someone"; "she said that he said"
 
@@ -1045,6 +1006,350 @@ The sentence is Walker's. The words inside the quotation marks are Jordan's.
 
 [Back to contents](#contents)
 
+<a id="translations"></a>
+## Translation
+
+Who put a line into another language, how closely, and what is known about it. Evidence for the original does not settle where its translation came from.
+
+<a id="translation"></a>
+### Translation
+
+The line in a language other than the one it was said or written in. The words belong to the translator, and the thought to the speaker.[^33]
+
+**People also say:** "it was said in another language"; "the English version"; "what does the original say"
+
+**How to tell it apart**
+
+- From [Literal translation](#literal-translation): Most published translations aim to read well. A literal translation follows the original word by word.
+- From [Variant](#variant): Two translations of one line are not variants of each other. Each is a translation of the original.
+- From [Direct](#direct): A faithful translation is direct when the original words are documented. A free translation is paraphrased. Name the translator as well as the speaker.
+
+**What to tell people:** Name the translator, or say that none is named, and give the original wording if you have it.
+
+**Example**
+
+> Whereof one cannot speak, thereof one must be silent.
+>
+> Credited to Ludwig Wittgenstein, translated by C. K. Ogden
+
+Wittgenstein wrote "Wovon man nicht sprechen kann, darüber muss man schweigen." Pears and McGuinness translated the same sentence as "What we cannot speak about we must pass over in silence."
+
+- [Tractatus Logico-Philosophicus, German and both translations side by side](https://people.umass.edu/klement/tlp/tlp.html)
+- [The quote on Quotewise](https://quotewise.io/q/69f8g4/)
+
+**Quotewise label:** `translation`, `intra_translation`
+
+---
+
+<a id="translator"></a>
+### Translator
+
+The person who put the words into another language. The wording is theirs, and the thought is the originator's.[^34]
+
+**People also say:** "who put it into English"; "whose English is this"
+
+**How to tell it apart**
+
+- From [Originator](#originator): The originator made the line in its first language. The translator chose the words you are reading.
+- From [Relayer](#relayer): A relayer passes a line on. A translator writes it again in another language.
+
+**What to tell people:** Name both: "Erich Maria Remarque, translated by Denver Lindley".
+
+**Example**
+
+> One dead man is death—and two million are only a statistic.
+>
+> Credited to Erich Maria Remarque, translated by Denver Lindley
+
+Remarque wrote it in German, in Der schwarze Obelisk (1956). The English words are Lindley's, from The Black Obelisk (1957). A similar saying is often credited to Joseph Stalin, and Quote Investigator found the evidence for him unclear.
+
+- [Quote Investigator: A Single Death Is a Tragedy; A Million Deaths Is a Statistic](https://quoteinvestigator.com/2010/05/21/death-statistic/)
+- [The quote on Quotewise](https://quotewise.io/q/75967m/)
+
+---
+
+<a id="literal-translation"></a>
+### Literal translation
+
+A translation that stays as close as it can to the original's words and order, even where it reads awkwardly.[^35]
+
+**People also say:** "word-for-word translation"; "what it actually says"
+
+**How to tell it apart**
+
+- From [Translation](#translation): Use a literal translation to show what the original says. Use a published translation to quote it.
+- From [Verbatim](#verbatim): Verbatim needs a named text to compare with. You can quote a printed translation verbatim from that edition. No translation is verbatim from the original.
+
+**What to tell people:** Label it as literal, and say who made it.
+
+**Example**
+
+> Seven times falling down, eight times rising up.
+>
+> Credited to Japanese proverb
+
+This follows the Japanese "nana korobi ya oki" piece by piece. The version people quote in English is "Fall down seven times, stand up eight."
+
+- [Wiktionary: nana korobi ya oki](https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D)
+
+---
+
+<a id="free-translation"></a>
+### Free translation
+
+A translation that departs from the original's wording or imagery to carry its sense.[^36]
+
+**People also say:** "a version"; "a rendering"; "a loose translation"
+
+**How to tell it apart**
+
+- From [Literal translation](#literal-translation): A literal translation stays with the original's words, even at the cost of style. A free one changes the words to keep the sense or the effect.
+- From [Paraphrased](#paraphrased): Paraphrased is the attribution type that a free translation gets: the original is documented, and this wording does not follow it. A thought that the translator added belongs to the translator.
+- From [Misquotation](#misquotation): A translator who changes the wording openly, under their own name, has made a free translation. Passing the result around as the originator's exact words makes it a misquotation.
+
+**What to tell people:** Credit the version to the person who made it: "Rumi, in Coleman Barks's version". If the difference matters, give a literal translation beside it.
+
+**Example**
+
+> Out beyond ideas of wrongdoing and rightdoing, there is a field. I'll meet you there.
+>
+> Credited to Rumi
+
+This is Coleman Barks's version. Ibrahim Gamard and Rawan Farhadi translate the Persian as "Beyond Islam and unbelief there is a 'desert plain.'" The open ground is Rumi's. "Wrongdoing and rightdoing" is Barks's, who told an interviewer, "I took the Islam out of it."
+
+- [Dar-al-Masnavi: Corrections of Popular Versions](https://dar-al-masnavi.org/corrections_popular.html)
+
+---
+
+<a id="self-translation"></a>
+### Self-translation
+
+A translation made by the originator. Both wordings are the originator's own.[^37]
+
+**People also say:** "translated by the author"; "the author's own English"
+
+**How to tell it apart**
+
+- From [Translation](#translation): In most translations the words belong to someone else. Here they belong to the person who made the original.
+- From [Revision](#revision): A revision changes a line within one language. A self-translation carries it into another, and may change it on the way.
+
+**What to tell people:** Say "translated by the author". Do not treat the second wording as less authentic than the first.
+
+**Example**
+
+> Where the mind is without fear and the head is held high
+>
+> Credited to Rabindranath Tagore
+
+It opens poem 35 of the English Gitanjali. The title page of the 1913 Macmillan edition calls the book "a collection of prose translations made by the author from the original Bengali", so the English is credited to Tagore as well as the Bengali.
+
+- [Wikisource: Gitanjali, title page](https://en.wikisource.org/wiki/Gitanjali)
+- [Wikisource: Gitanjali, poem 35](https://en.wikisource.org/wiki/Gitanjali/35)
+
+---
+
+<a id="back-translation"></a>
+### Back-translation
+
+A translation returned to its original language from another one. It is not the original wording.[^38]
+
+**People also say:** "translated back into English"; "it came back through another language"
+
+**How to tell it apart**
+
+- From [Translation](#translation): Find the language the line was first said in. An English text made from a French copy of an English line is a back-translation.
+- From [Misquotation](#misquotation): Back-translation is one way that the wrong words come about. Presented as the speaker's exact words, the result is also a misquotation.
+
+**What to tell people:** Replace it with the original wording. If you cannot find the original, say that the line has come back through another language.
+
+**Example**
+
+> I no saw not that that frog had nothing of better than each frog.
+>
+> Credited to Mark Twain
+
+Twain made this from a French translation of his own story, to complain about the translation. He had written, "I don't see no p'ints about that frog that's any better'n any other frog."
+
+- [Wikisource: The "Jumping Frog," in English, then in French, then clawed back into a civilized language once more](https://en.wikisource.org/wiki/Sketches_by_Mark_Twain/The_Jumping_Frog)
+- [The original line on Quotewise](https://quotewise.io/q/ze988d/)
+
+---
+
+<a id="machine-translation"></a>
+### Machine translation
+
+A translation produced by software, including a language model.[^39][^40]
+
+**People also say:** "Google Translate"; "an AI translated it"
+
+**How to tell it apart**
+
+- From [Uncredited translation](#uncredited-translation): Call it a machine translation only when you know that software made it. A missing name does not show that.
+- From [Translator](#translator): If a person checked or corrected the output, both had a part in it. Name the tool and the person.
+
+**What to tell people:** Name the tool, and say whether a person reviewed the result: "Translated using ChatGPT, reviewed by Jane Smith". If you are an AI assistant and you made the translation, say that it is yours and cite the passage in the original. Never present it as a published translation, or as evidence that the line was already in circulation.
+
+**Example**
+
+> We transmit thoughts by means of speech.
+>
+> Credited to An IBM 701 computer, translating from Russian
+
+At a demonstration in New York on January 7, 1954, an operator punched in "Mi pyeryedayem mislyi posryedstvom ryechyi" and the machine answered with this sentence. The operator did not know Russian.
+
+- [IBM Archives: 701 Translator, press release of January 8, 1954](https://ibm.com/ibm/history/exhibits/701/701_translator.html)
+- [John Hutchins: The Georgetown-IBM demonstration, 7th January 1954](https://aclanthology.org/www.mt-archive.info/90/MTNI-1994-Hutchins.pdf)
+
+---
+
+<a id="uncredited-translation"></a>
+### Uncredited translation
+
+A translation whose source names no translator. It may be the work of a person or a machine.[^41]
+
+**People also say:** "no translator given"; "it doesn't say who translated it"
+
+**How to tell it apart**
+
+- From [Machine translation](#machine-translation): Uncredited says what the source leaves out. Machine translation says how the text was made.
+- From [Translation provenance](#translation-provenance): An uncredited translation can still have a known edition and date. If nothing at all is known about it, call it a translation of unknown provenance.
+
+**What to tell people:** Say where it was published and that no translator is named: "Translator uncredited in the 1850 printing". If research has named the translator since, give the name.
+
+**Example**
+
+> A frightful hobgoblin stalks throughout Europe.
+>
+> Credited to Karl Marx and Friedrich Engels
+
+This opened the first English version of the Communist Manifesto, printed in the Red Republican in November 1850. The paper did not credit a translator. Marx and Engels did in their preface of 1872: Helen Macfarlane.
+
+- [Marxists Internet Archive: a discussion of Helen Macfarlane and the Red Republican](https://www.marxists.org/reference/archive/hegel/txt/cyril-07.htm)
+- [Marxists Internet Archive: prefaces to the Communist Manifesto](https://www.marxists.org/archive/marx/works/1848/communist-manifesto/preface.htm)
+
+---
+
+<a id="translation-provenance"></a>
+### Translation provenance
+
+What is known about a translation: who made it, from which text, and where it was published. Evidence for the original line does not supply any of this.[^42]
+
+**People also say:** "where did this English version come from"; "which translation is this"
+
+**How to tell it apart**
+
+- From [Translation](#translation): The translation is the text. Its provenance is the record of who made it, and from what.
+- From [Primary source](#primary-source): A primary source can show that the speaker said the line in the original language. It does not show who wrote the version you have.
+
+**What to tell people:** Give the translator, the text translated and the edition: "Translated by Jane Smith, 1987". If none of it is known, say "translation of unknown provenance". If you have only an English line for an author who wrote in another language, do not call it a translation until someone finds the original. If you translated it, say "my translation".
+
+**Example**
+
+> Don't walk behind me, I may not lead. Don't walk in front of me, I may not follow. Just walk beside me and be my friend.
+>
+> Credited to Albert Camus
+
+Camus wrote in French, so the line looks like a translation. Quote Investigator found the earliest printings in English, from 1971, eleven years after he died, and conjectures that the French version was made from the English one.
+
+- [Quote Investigator: Just Walk Beside Me and Be My Friend](https://quoteinvestigator.com/2015/08/23/friend/)
+
+**Our own term.** Quotewise has no stored label for it.
+
+[Back to contents](#contents)
+
+<a id="related-sayings"></a>
+## Related sayings
+
+How a line stands to another one like it. A likeness does not show a shared origin.
+
+<a id="semantic-equivalent"></a>
+### Semantic equivalent
+
+A different saying that makes the same point in its own words and images. Proverbs of two languages are often paired this way.[^43]
+
+**People also say:** "we have a saying like that"; "the English version of that proverb"; "equivalent proverb"
+
+**How to tell it apart**
+
+- From [Translation](#translation): A translation carries over the words or the image. If only the point is the same, it is a semantic equivalent.
+- From [Variant](#variant): A variant is the same line in other words. A semantic equivalent is another line.
+- From [Independent coinage](#independent-coinage): In an independent coinage the two lines are nearly the same. Here only the meaning is.
+
+**What to tell people:** Say "the English equivalent is", and give a literal translation as well. Do not say that one saying came from the other.
+
+**Example**
+
+> Morgenstund hat Gold im Mund.
+>
+> Credited to German proverb
+
+Word for word, "The morning hour has gold in its mouth." PONS, a dictionary publisher, gives "The early bird catches the worm" as its English counterpart. Both praise an early start. That does not show that either came from the other.
+
+- [PONS (in German): Morgenstund hat Gold im Mund](https://de.pons.com/p/wissensecke/phrasen-und-wendungen/morgenstund-hat-gold-im-mund)
+- [The English proverb on Quotewise](https://quotewise.io/q/wexdub/)
+
+**Quotewise label:** `semantic_equivalent`
+
+---
+
+<a id="independent-coinage"></a>
+### Independent coinage
+
+Substantially the same line, arrived at separately by two people.[^44]
+
+**People also say:** "they both came up with it"; "great minds think alike"
+
+**How to tell it apart**
+
+- From [Adaptation](#adaptation): The maker of an adaptation knew the earlier line. In an independent coinage the second person did not.
+- From [Popularized](#popularized): Popularized is an attribution type for a speaker who made a line famous, whether or not they knew of the earlier one. Independent coinage says how the two lines came about.
+- From [Semantic equivalent](#semantic-equivalent): Compare the words. If they are nearly the same, it can be an independent coinage. If only the point is the same, it is a semantic equivalent.
+
+**What to tell people:** Name the earlier person as the first known, and say why you think the second did not copy. The evidence seldom allows more than "probably".
+
+**Example**
+
+> It rolls off my back like a duck.
+>
+> Credited to Samuel Goldwyn
+
+George Oppenheimer said that he made this up in the 1930s, when he worked for Goldwyn, and pinned it on him. Ellenor Stoothoff had already printed "let criticism roll off my back like a duck" in 1914. Quote Investigator suspects that the two wrote it independently.
+
+- [Quote Investigator: It Rolls Off My Back Like a Duck](https://quoteinvestigator.com/2015/10/16/duck/)
+
+**Quotewise label:** `contemporaneous_with`
+
+---
+
+<a id="adaptation"></a>
+### Adaptation
+
+A new line that deliberately reworks an earlier one.[^45]
+
+**People also say:** "a play on"; "a twist on"; "based on an old saying"
+
+**How to tell it apart**
+
+- From [Variant](#variant): A variant is still the same line. An adaptation makes a new one out of it.
+- From [Misquotation](#misquotation): A misquotation gives changed words as the speaker's own. An adaptation changes them to make a new point.
+- From [Independent coinage](#independent-coinage): Ask whether the later person knew the earlier line. Call it an adaptation only if the evidence or the wording shows that they did.
+
+**What to tell people:** Credit the new line to the person who made it, and name the line it reworks.
+
+**Example**
+
+> Don't just do something; stand there.
+>
+> Credited to Martin Gabel
+
+It turns around "Don't just stand there, do something." A newspaper column of 1945 has Gabel, a producer, shouting it at an actress in rehearsal. Quote Investigator names him as the leading candidate for its author, and allows that others may have made the same joke on their own.
+
+- [Quote Investigator: Don't Just Do Something; Stand There](https://quoteinvestigator.com/2014/03/22/stand-there/)
+
+**Quotewise label:** `inspired_by`
+
+[Back to contents](#contents)
+
 <a id="people"></a>
 ## People and origins
 
@@ -1053,7 +1358,7 @@ Who the words come from, and who passed them on.
 <a id="originator"></a>
 ### Originator
 
-The person, character, group, work or tradition that the words come from. It is wider than "author" or "speaker", because a line can come from a film, a proverb or a committee.[^35]
+The person, character, group, work or tradition that the words come from. It is wider than "author" or "speaker", because a line can come from a film, a proverb or a committee.[^46]
 
 **People also say:** "who said it first"; "the author of the quote"; "where it comes from"
 
@@ -1082,7 +1387,7 @@ Jordan is the originator: the line ends her "Poem for South African Women." Alic
 <a id="character"></a>
 ### Character
 
-A fictional speaker. The words are the character's inside the story and the writer's outside it.[^36]
+A fictional speaker. The words are the character's inside the story and the writer's outside it.[^47]
 
 **People also say:** "a line from a movie"; "a character said it, not the writer"; "from a novel"
 
@@ -1111,7 +1416,7 @@ Atticus says it to his daughter Scout in chapter 3. A full credit names the char
 <a id="tradition"></a>
 ### Tradition
 
-A culture or people credited as the source of its proverbs and folk sayings.[^37]
+A culture or people credited as the source of its proverbs and folk sayings.[^48]
 
 **People also say:** "an African proverb"; "where a proverb comes from"; "a people's saying"
 
@@ -1141,7 +1446,7 @@ The credit goes to Japanese tradition. There is no single speaker to name.
 <a id="lore"></a>
 ### Lore
 
-The sayings of a family, a team, a workplace or an online community, passed around inside the group with no settled author.[^38]
+The sayings of a family, a team, a workplace or an online community, passed around inside the group with no settled author.[^49]
 
 **People also say:** "something my dad always says"; "an office saying"; "people on Twitter say"
 
@@ -1169,7 +1474,7 @@ The saying was passed around in military training, and no author is known. It ha
 <a id="collective"></a>
 ### Collective
 
-A named group whose members can be listed and which is credited as one voice, such as a band or the signers of a declaration.[^39]
+A named group whose members can be listed and which is credited as one voice, such as a band or the signers of a declaration.[^50]
 
 **People also say:** "the band said it"; "the Founding Fathers"; "written by a group"
 
@@ -1197,7 +1502,7 @@ Seventeen named people signed the manifesto and speak in it as "we."
 <a id="anonymous"></a>
 ### Anonymous
 
-The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.[^40]
+The line has an author, and research has not been able to identify one. The credit changes if an earlier source turns up that names the author.[^51]
 
 **People also say:** "nobody knows who wrote it"; "author lost"; "anon"
 
@@ -1227,7 +1532,7 @@ Many researchers have looked for an author. The evidence points to a twelve-step
 <a id="unknown"></a>
 ### Unknown
 
-The author has not been identified, and the research has not been done.[^41]
+The author has not been identified, and the research has not been done.[^52]
 
 **People also say:** "no name on it"; "not sure who said it"; "author not listed"
 
@@ -1255,7 +1560,7 @@ The page says "Unknown" and does not say that anyone looked. If you research the
 <a id="pen-name"></a>
 ### Pen name
 
-A name that a writer publishes under instead of their own.[^42]
+A name that a writer publishes under instead of their own.[^53]
 
 **People also say:** "not their real name"; "a pseudonym"; "wrote as"
 
@@ -1285,7 +1590,7 @@ George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Mi
 <a id="ghostwriter"></a>
 ### Ghostwriter
 
-A person who writes words that another person delivers or publishes as their own, by agreement.[^43]
+A person who writes words that another person delivers or publishes as their own, by agreement.[^54]
 
 **People also say:** "a speechwriter wrote it"; "someone else wrote it for them"
 
@@ -1312,7 +1617,7 @@ Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to
 <a id="relayer"></a>
 ### Relayer
 
-A person who reports another person's words. The report is only as good as the relayer's access and memory.[^44]
+A person who reports another person's words. The report is only as good as the relayer's access and memory.[^55]
 
 **People also say:** "I heard it from"; "as told by"; "a friend once told me"
 
@@ -1346,7 +1651,7 @@ Named patterns that put the wrong name or wording on a line.
 <a id="churchillian-drift"></a>
 ### Churchillian Drift
 
-The way a line moves from a lesser-known originator to a more famous person whose reputation fits it.[^45][^46]
+The way a line moves from a lesser-known originator to a more famous person whose reputation fits it.[^56][^57]
 
 **People also say:** "it always ends up credited to someone famous"; "witty lines go to Churchill"
 
@@ -1373,7 +1678,7 @@ The saying grew out of older ones over several decades. By the 1960s it was cred
 <a id="quotation-magnet"></a>
 ### Quotation magnet
 
-A famous person to whom many lines are credited that they never said, such as Mark Twain or Albert Einstein.[^47][^48]
+A famous person to whom many lines are credited that they never said, such as Mark Twain or Albert Einstein.[^58][^59]
 
 **People also say:** "Einstein, Twain, Churchill again"; "every quote is credited to them"
 
@@ -1400,7 +1705,7 @@ There is no good evidence that Einstein said it, and the link to him appeared ma
 <a id="matthew-effect"></a>
 ### Matthew Effect
 
-The tendency of people who are already well known to receive more credit than lesser-known people for similar or shared work.[^49][^50]
+The tendency of people who are already well known to receive more credit than lesser-known people for similar or shared work.[^60][^61]
 
 **People also say:** "the famous get the credit"; "credit goes to the bigger name"
 
@@ -1429,7 +1734,7 @@ William Nicholson wrote it for Shadowlands (1993), a film about Lewis. The credi
 <a id="stigler-s-law"></a>
 ### Stigler's Law
 
-The observation that no scientific discovery is named after its original discoverer. In quotation research it is a reminder that a line's usual name and its origin are different facts.[^51]
+The observation that no scientific discovery is named after its original discoverer. In quotation research it is a reminder that a line's usual name and its origin are different facts.[^62]
 
 **People also say:** "nothing is named after who invented it"; "named after the wrong person"
 
@@ -1457,7 +1762,7 @@ Stigler himself credited the idea to the sociologist Robert K. Merton, so the la
 <a id="paraphrase-hardening"></a>
 ### Paraphrase hardening
 
-What happens when a summary of someone's view gains quotation marks as it is repeated, and then passes for their own words.[^52]
+What happens when a summary of someone's view gains quotation marks as it is repeated, and then passes for their own words.[^63]
 
 **People also say:** "a summary that turned into a quote"; "someone added quotation marks"
 
@@ -1489,7 +1794,7 @@ The job a quote does in a piece of writing, and how to credit it.
 <a id="epigraph"></a>
 ### Epigraph
 
-A quotation set at the head of a book, chapter or article to open its question or theme.[^53]
+A quotation set at the head of a book, chapter or article to open its question or theme.[^64]
 
 **People also say:** "the quote at the start of a book"; "a quote above the first chapter"
 
@@ -1517,7 +1822,7 @@ Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (19
 <a id="endograph"></a>
 ### Endograph
 
-A quotation set inside the body of a work, where one writer quotes another in the running text.[^54][^55][^56]
+A quotation set inside the body of a work, where one writer quotes another in the running text.[^65][^66][^67]
 
 **People also say:** "a quote in the middle of a chapter"; "a quote inside the text"; "one author quoting another"
 
@@ -1551,7 +1856,7 @@ Martin Luther King Jr. quotes the line inside his "Letter from a Birmingham Jail
 <a id="borrowed-authority"></a>
 ### Borrowed authority
 
-A quotation used because the reader trusts the speaker on this subject.[^57]
+A quotation used because the reader trusts the speaker on this subject.[^68]
 
 **People also say:** "a big name to back me up"; "an expert who agrees"
 
@@ -1576,7 +1881,7 @@ An editor who puts this in a style guide is relying on Strunk's standing as the 
 <a id="evidence-quote"></a>
 ### Evidence quote
 
-A quotation from someone who was there, or who did the thing, used to show what happened.[^58]
+A quotation from someone who was there, or who did the thing, used to show what happened.[^69]
 
 **People also say:** "someone who was there"; "a first-hand account"
 
@@ -1605,7 +1910,7 @@ A history of Apollo 13 quotes it to show what the crew reported, and when. It wo
 <a id="counterpoint"></a>
 ### Counterpoint
 
-A quotation that puts the strongest fair version of the view a piece argues against.[^59]
+A quotation that puts the strongest fair version of the view a piece argues against.[^70]
 
 **People also say:** "a quote that disagrees"; "the other side"
 
@@ -1631,7 +1936,7 @@ A writer arguing that good thinkers are consistent could quote Whitman against t
 <a id="closer"></a>
 ### Closer
 
-A quotation used as the last line of a piece to leave its idea with the reader.[^60]
+A quotation used as the last line of a piece to leave its idea with the reader.[^71]
 
 **People also say:** "a quote to end on"; "a last line"
 
@@ -1657,7 +1962,7 @@ A speaker could end a thank-you talk to volunteers on this question.
 <a id="pull-quote"></a>
 ### Pull quote
 
-A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^61]
+A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^72]
 
 **People also say:** "the big quote in the middle of an article"; "a highlighted line"
 
@@ -1683,7 +1988,7 @@ A magazine that reprinted Ulrich's article could set this sentence in large type
 <a id="credit-line"></a>
 ### Credit line
 
-The short line shown with a quote that says who said it and, at its best, where and when.[^62]
+The short line shown with a quote that says who said it and, at its best, where and when.[^73]
 
 **People also say:** "the name under the quote"; "the dash and the name"; "how do I credit it"
 
@@ -1709,7 +2014,7 @@ A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of 
 <a id="citation"></a>
 ### Citation
 
-A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^63]
+A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^74]
 
 **People also say:** "a footnote"; "how do I cite this"; "MLA, Chicago or APA"
 
@@ -1768,37 +2073,48 @@ In MLA style, the list of works cited has "Woolf, Virginia. A Room of One's Own.
 [^27]: Modern Language Association, Guidelines for Editors of Scholarly Editions, glossary, "variants": "Textual differences between two or more texts." <https://www.mla.org/Resources/Guidelines-and-Data/Reports-and-Professional-Guidelines/Guidelines-for-Editors-of-Scholarly-Editions>
 [^28]: Society of American Archivists, Dictionary of Archives Terminology, "excerpt": "A portion of a larger work reproduced without change to the content." <https://dictionary.archivists.org/entry/excerpt.html>
 [^29]: Merriam-Webster.com, "elision", sense 2: "the act or an instance of omitting something". <https://www.merriam-webster.com/dictionary/elision>
-[^30]: Merriam-Webster.com, "translation": "a rendering from one language into another". <https://www.merriam-webster.com/dictionary/translation>
-[^31]: SIL Glossary of Linguistic Terms, citing Larson 1984: "a translation that follows closely the form of the source language". <https://glossary.sil.org/term/literal-translation>
-[^32]: W3C, PROV-DM: "A revision is a derivation for which the resulting entity is a revised version of some original." <https://www.w3.org/TR/prov-dm/>
-[^33]: Origin of the phrase not known. Editors of printed texts have a related idea, the "copy-text", a term W. W. Greg credits to R. B. McKerrow's edition of Nashe. A copy-text is the base an editor starts from and may depart from. <https://socrates.acadiau.ca/courses/engl/rcunningham/Fall2008/4313-5013/pdf/Greg.pdf>
-[^34]: Origin of the phrase not known. The MLA Style Center covers how to punctuate "a quotation within a quotation". <https://style.mla.org/quoted-material-in-quoted-material/>
-[^35]: Merriam-Webster.com, "originator": "someone or something that originates or gives rise to something". <https://www.merriam-webster.com/dictionary/originator>
-[^36]: An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: "it was spoken by a character in his novel" and "may not reflect Maugham's personal viewpoint". <https://quoteinvestigator.com/2021/01/26/only-praise/>
-[^37]: The study of such sayings took its English name in 1846, when William Thoms coined "folk-lore" in a letter to The Athenaeum. <https://blogs.loc.gov/folklife/2014/08/the-two-first-folk-lore-columns/>
-[^38]: Merriam-Webster.com, "lore": "traditional knowledge or belief". <https://www.merriam-webster.com/dictionary/lore>
-[^39]: IFLA Library Reference Model (2017), "Collective Agent": "A gathering or organization of persons bearing a particular name and capable of acting as a unit". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
-[^40]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. <https://libguides.tru.ca/chicago/books-noauthor>
-[^41]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. The research test used here is ours. <https://libguides.tru.ca/chicago/books-noauthor>
-[^42]: Merriam-Webster.com, "pen name": "an author's pseudonym". <https://www.merriam-webster.com/dictionary/pen%20name>
-[^43]: Merriam-Webster.com, "ghostwrite": "to write (a speech, a book, etc.) for another who is the presumed or credited author". <https://www.merriam-webster.com/dictionary/ghostwrite>
-[^44]: An ordinary word. Its use for this part in a quote's history is ours.
-[^45]: Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019. <https://quoteinvestigator.com/2019/11/14/churchillian-drift/>
-[^46]: Rees described it again in 2009: "the actual originator of a quotation is often elbowed to one side and replaced by someone more famous". <https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html>
-[^47]: Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use. <https://grammarphobia.com/blog/2013/01/quote-magnets.html>
-[^48]: Ralph Keyes uses "flypaper figure" for the same thing in The Quote Verifier (2006). <https://ralphkeyes.com/books/quote-verifier>
-[^49]: Named by Robert K. Merton in "The Matthew Effect in Science", Science 159 (1968), after a verse in the Gospel of Matthew. <https://garfield.library.upenn.edu/merton/matthew1.pdf>
-[^50]: Merton later wrote that he had drawn so much on Harriet Zuckerman's study that "clearly, the paper should have appeared under joint authorship". Isis 79 (1988). <https://garfield.library.upenn.edu/merton/matthewii.pdf>
-[^51]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
-[^52]: Origin not known. A few recent web pages use the phrase.
-[^53]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
-[^54]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
-[^55]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
-[^56]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
-[^57]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
-[^58]: The name is ours, for a common practice.
-[^59]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
-[^60]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
-[^61]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
-[^62]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
-[^63]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
+[^30]: W3C, PROV-DM: "A revision is a derivation for which the resulting entity is a revised version of some original." <https://www.w3.org/TR/prov-dm/>
+[^31]: Origin of the phrase not known. Editors of printed texts have a related idea, the "copy-text", a term W. W. Greg credits to R. B. McKerrow's edition of Nashe. A copy-text is the base an editor starts from and may depart from. <https://socrates.acadiau.ca/courses/engl/rcunningham/Fall2008/4313-5013/pdf/Greg.pdf>
+[^32]: Origin of the phrase not known. The MLA Style Center covers how to punctuate "a quotation within a quotation". <https://style.mla.org/quoted-material-in-quoted-material/>
+[^33]: Merriam-Webster.com, "translation": "a rendering from one language into another". <https://www.merriam-webster.com/dictionary/translation>
+[^34]: Merriam-Webster.com, "translator": "one that translates or renders from one language or system to another". <https://www.merriam-webster.com/dictionary/translator>
+[^35]: SIL Glossary of Linguistic Terms, citing Larson 1984: "a translation that follows closely the form of the source language". <https://glossary.sil.org/term/literal-translation>
+[^36]: John Dryden, preface to Ovid's Epistles (1680), calls this "Paraphrase, or Translation with Latitude", in which the author's "words are not so strictly follow'd as his sense". <https://bartleby.com/204/207.html>
+[^37]: Rainier Grutman, "Self-translation", Routledge Encyclopedia of Translation Studies, 2nd ed. (2009), p. 257, as quoted in the journal TTR: "the act of translating one's own writings into another language and the result of such an undertaking". <https://erudit.org/en/journals/ttr/2019-v32-n2-ttr05252/1068905ar>
+[^38]: Wiktionary, "back-translation": "The process of translating a previously translated document back into the original language." <https://en.wiktionary.org/wiki/back-translation>
+[^39]: Merriam-Webster.com, "machine translation": "automatic translation from one language to another". <https://www.merriam-webster.com/dictionary/machine%20translation>
+[^40]: The advice to name the tool agrees with the MLA Style Center, which asks writers to "acknowledge all functional uses of the tool (like editing your prose or translating words)". <https://style.mla.org/citing-generative-ai/>
+[^41]: Origin of this use not known.
+[^42]: Our own phrase. The advice to mark your own translation agrees with the MLA Style Center, which asks for "my trans." in the citation. <https://style.mla.org/when-to-use-my-trans/>
+[^43]: Origin of this use not known.
+[^44]: Origin of this use not known.
+[^45]: Merriam-Webster.com, "adaptation": "something that is adapted", and specifically "a composition rewritten into a new form". <https://www.merriam-webster.com/dictionary/adaptation>
+[^46]: Merriam-Webster.com, "originator": "someone or something that originates or gives rise to something". <https://www.merriam-webster.com/dictionary/originator>
+[^47]: An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: "it was spoken by a character in his novel" and "may not reflect Maugham's personal viewpoint". <https://quoteinvestigator.com/2021/01/26/only-praise/>
+[^48]: The study of such sayings took its English name in 1846, when William Thoms coined "folk-lore" in a letter to The Athenaeum. <https://blogs.loc.gov/folklife/2014/08/the-two-first-folk-lore-columns/>
+[^49]: Merriam-Webster.com, "lore": "traditional knowledge or belief". <https://www.merriam-webster.com/dictionary/lore>
+[^50]: IFLA Library Reference Model (2017), "Collective Agent": "A gathering or organization of persons bearing a particular name and capable of acting as a unit". <https://ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbr-lrm/ifla-lrm-august-2017.pdf>
+[^51]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. <https://libguides.tru.ca/chicago/books-noauthor>
+[^52]: Thompson Rivers University Library's Chicago guide separates a work signed "Anonymous" from one whose author is unknown. The research test used here is ours. <https://libguides.tru.ca/chicago/books-noauthor>
+[^53]: Merriam-Webster.com, "pen name": "an author's pseudonym". <https://www.merriam-webster.com/dictionary/pen%20name>
+[^54]: Merriam-Webster.com, "ghostwrite": "to write (a speech, a book, etc.) for another who is the presumed or credited author". <https://www.merriam-webster.com/dictionary/ghostwrite>
+[^55]: An ordinary word. Its use for this part in a quote's history is ours.
+[^56]: Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019. <https://quoteinvestigator.com/2019/11/14/churchillian-drift/>
+[^57]: Rees described it again in 2009: "the actual originator of a quotation is often elbowed to one side and replaced by someone more famous". <https://www.forbes.com/2009/08/12/nigel-rees-misquotes-opinions-rees.html>
+[^58]: Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use. <https://grammarphobia.com/blog/2013/01/quote-magnets.html>
+[^59]: Ralph Keyes uses "flypaper figure" for the same thing in The Quote Verifier (2006). <https://ralphkeyes.com/books/quote-verifier>
+[^60]: Named by Robert K. Merton in "The Matthew Effect in Science", Science 159 (1968), after a verse in the Gospel of Matthew. <https://garfield.library.upenn.edu/merton/matthew1.pdf>
+[^61]: Merton later wrote that he had drawn so much on Harriet Zuckerman's study that "clearly, the paper should have appeared under joint authorship". Isis 79 (1988). <https://garfield.library.upenn.edu/merton/matthewii.pdf>
+[^62]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
+[^63]: Origin not known. A few recent web pages use the phrase.
+[^64]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
+[^65]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
+[^66]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
+[^67]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
+[^68]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
+[^69]: The name is ours, for a common practice.
+[^70]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
+[^71]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
+[^72]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
+[^73]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
+[^74]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
