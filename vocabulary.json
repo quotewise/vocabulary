@@ -44,8 +44,8 @@
     },
     {
       "id": "errors",
-      "name": "How errors spread",
-      "description": "Named patterns that put the wrong name or wording on a line."
+      "name": "How errors start and spread",
+      "description": "Named patterns that put the wrong name, wording or meaning on a line."
     },
     {
       "id": "usage",
@@ -166,7 +166,7 @@
     },
     {
       "id": "online",
-      "question": "Does it look like a social-media-era fabrication: no trace before about 2008, and spread through websites and social posts?",
+      "question": "Does it look like a line made up in the social-media era: no trace before about 2008, and spread through websites and social posts?",
       "answers": [
         {
           "answer": "Yes",
@@ -614,7 +614,7 @@
         "too good to be true",
         "probably made up long ago"
       ],
-      "definition": "The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a social-media-era fabrication.",
+      "definition": "The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a line made up in the social-media era.",
       "tests": [
         {
           "versus": "attributed",
@@ -1450,7 +1450,7 @@
         "one of those quote websites",
         "quotes with no source"
       ],
-      "definition": "A site, app or account that collects quotations in bulk and usually gives a name with no source.",
+      "definition": "A site, app or account that collects quotes in bulk and usually gives a name with no source.",
       "tests": [
         {
           "versus": "compendium",
@@ -1664,6 +1664,10 @@
         {
           "versus": "composite",
           "how_to_tell": "An excerpt comes from one passage. A composite joins several."
+        },
+        {
+          "versus": "contextomy",
+          "how_to_tell": "An excerpt keeps the meaning the line has in its passage. Contextomy changes it."
         }
       ],
       "tell_user": "Check that the part means the same alone as it does in the passage, and link to the whole passage if you can.",
@@ -3052,7 +3056,7 @@
         },
         {
           "versus": "matthew-effect",
-          "how_to_tell": "Churchillian Drift is about quotations. The Matthew Effect is about credit in general."
+          "how_to_tell": "Churchillian Drift is about quotes. The Matthew Effect is about credit in general."
         }
       ],
       "tell_user": "Treat a perfect match between a line and a famous personality as a reason to check it.",
@@ -3154,7 +3158,7 @@
       "tests": [
         {
           "versus": "churchillian-drift",
-          "how_to_tell": "The Matthew Effect explains why drift happens. It covers science, art and business as well as quotations."
+          "how_to_tell": "The Matthew Effect explains why drift happens. It covers science, art and business as well as quotes."
         },
         {
           "versus": "stigler-s-law",
@@ -3292,6 +3296,134 @@
       "replaced_by": null
     },
     {
+      "id": "contextomy",
+      "term": "Contextomy",
+      "group": "errors",
+      "everyday_phrases": [
+        "quoted out of context",
+        "quote mining",
+        "they left out the next sentence"
+      ],
+      "definition": "Cutting a person's real words away from the passage that explains them, so that they give a false idea of what the person meant.",
+      "tests": [
+        {
+          "versus": "excerpt",
+          "how_to_tell": "Every excerpt leaves something out. Read the line with the missing sentences back in. If a fair reader would now take it to mean something else, it is contextomy."
+        },
+        {
+          "versus": "misquotation",
+          "how_to_tell": "In contextomy every word can be exact, because the cut is around the line. If words are cut or changed inside the line, it is a misquotation."
+        },
+        {
+          "versus": "direct",
+          "how_to_tell": "Contextomy does not change the attribution type. The words are still the speaker's, and the credit stays direct if a primary source is documented. The meaning is what is wrong."
+        }
+      ],
+      "tell_user": "Keep the credit, give the sentences that were left out, and say what the person meant. Do not use the short version as evidence of their view.",
+      "example": {
+        "text": "This would be the best of all possible Worlds, if there were no Religion in it",
+        "credited_to": "John Adams",
+        "why": "Adams wrote this to Thomas Jefferson in 1817 as something he had often been tempted to say. In the next sentence he called the thought fanatical, and he went on: \"Without Religion this World would be Something not fit to be mentioned in polite Company, I mean Hell.\"",
+        "sources": [
+          {
+            "title": "Founders Online: John Adams to Thomas Jefferson, 19 April 1817",
+            "url": "https://founders.archives.gov/documents/Jefferson/03-11-02-0236"
+          },
+          {
+            "title": "The short version on Quotewise",
+            "url": "https://quotewise.io/q/ev9deh/"
+          },
+          {
+            "title": "The longer passage on Quotewise",
+            "url": "https://quotewise.io/q/hx7mtp/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "Boller and George use the word for a cut made on purpose. Here, the effect on the meaning is enough, because the reason for a cut can seldom be shown.",
+      "footnotes": [
+        {
+          "text": "Coined by Milton Mayer. Matthew S. McGlone cites a 1966 work by Mayer, but Wiktionary lists an earlier use, in Mayer's What Can a Man Do? (1964), p. 33. We have not seen either book.",
+          "url": "https://en.wiktionary.org/wiki/contextomy"
+        },
+        {
+          "text": "McGlone defines it as excerpting \"in a way that distorts the source's intended meaning\". He reports that the false impression can last after the context is restored. \"Contextomy: The Art of Quoting Out of Context\", Media, Culture & Society 27 (2005).",
+          "url": "https://www.researchgate.net/publication/249723004_Contextomy_The_art_of_quoting_out_of_context"
+        },
+        {
+          "text": "Paul F. Boller Jr. and John George give Adams on religion as their example. Adams made the statement, they write, \"but only to repudiate it\". They Never Said It (1989), pp. viii and 3.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
+      "id": "fabricated-quote",
+      "term": "Fabricated quote",
+      "group": "errors",
+      "everyday_phrases": [
+        "a made-up quote",
+        "a fake quote",
+        "putting words in someone's mouth"
+      ],
+      "definition": "Words that someone made up and knowingly passed off as another person's.",
+      "tests": [
+        {
+          "versus": "apocryphal",
+          "how_to_tell": "Apocryphal rejects the credit without saying how the line began. Fabricated also says that someone made it up on purpose, so it needs evidence of that, such as an admission."
+        },
+        {
+          "versus": "misattribution",
+          "how_to_tell": "Fabricated says how the line was made. It does not replace the attribution type. If the person who made it up is known, the type is misattribution. If not, it is apocryphal or digital apocrypha."
+        },
+        {
+          "versus": "ghostwriter",
+          "how_to_tell": "A ghostwriter has the speaker's agreement. Someone who fabricates a quote does not."
+        },
+        {
+          "versus": "paraphrase-hardening",
+          "how_to_tell": "Paraphrase hardening begins with an honest summary. No one set out to deceive."
+        }
+      ],
+      "tell_user": "Say that the line was made up, by whom, and how that is known. If nothing shows that it was done on purpose, give only the attribution type.",
+      "example": {
+        "text": "There is much that divides us, but I believe the world breathes easier because we are talking here together.",
+        "credited_to": "Ronald Reagan",
+        "why": "Larry Speakes, Reagan's spokesman, told reporters that Reagan had said this to Mikhail Gorbachev in Geneva in 1985. In his 1988 memoir Speakes wrote that he had an aide draft it and then polished it himself. Reagan said he had not known until the book came out. The true source is known, so the attribution type is misattribution.",
+        "sources": [
+          {
+            "title": "Los Angeles Times, 12 April 1988: Speakes Relates How He Made Up Reagan Quotes",
+            "url": "https://www.latimes.com/archives/la-xpm-1988-04-12-mn-789-story.html"
+          },
+          {
+            "title": "UPI, 13 April 1988: Reagan says he didn't know of phony quotes",
+            "url": "https://www.upi.com/Archives/1988/04/13/Reagan-says-he-didnt-know-of-phony-quotes/8126576907200"
+          },
+          {
+            "title": "The quote on Quotewise",
+            "url": "https://quotewise.io/q/cz2krf/"
+          }
+        ]
+      },
+      "quotewise_labels": [],
+      "quotewise_term": false,
+      "other_usage": "",
+      "footnotes": [
+        {
+          "text": "Origin of the phrase not known. Merriam-Webster.com, \"fabricate\", sense 1b: \"to make up for the purpose of deception\".",
+          "url": "https://www.merriam-webster.com/dictionary/fabricate"
+        },
+        {
+          "text": "Paul F. Boller Jr. and John George draw the same line, between \"misquotations and misattributions (usually unintentional)\" and \"deliberate forgeries\". They Never Said It (1989), p. x.",
+          "url": ""
+        }
+      ],
+      "retired": false,
+      "replaced_by": null
+    },
+    {
       "id": "epigraph",
       "term": "Epigraph",
       "group": "usage",
@@ -3422,7 +3554,7 @@
         "a big name to back me up",
         "an expert who agrees"
       ],
-      "definition": "A quotation used because the reader trusts the speaker on this subject.",
+      "definition": "A quote used because the reader trusts the speaker on this subject.",
       "tests": [
         {
           "versus": "evidence-quote",
@@ -3465,7 +3597,7 @@
         "someone who was there",
         "a first-hand account"
       ],
-      "definition": "A quotation from someone who was there, or who did the thing, used to show what happened.",
+      "definition": "A quote from someone who was there, or who did the thing, used to show what happened.",
       "tests": [
         {
           "versus": "borrowed-authority",
@@ -3512,7 +3644,7 @@
         "a quote that disagrees",
         "the other side"
       ],
-      "definition": "A quotation that puts the strongest fair version of the view a piece argues against.",
+      "definition": "A quote that puts the strongest fair version of the view a piece argues against.",
       "tests": [
         {
           "versus": "borrowed-authority",
@@ -3555,7 +3687,7 @@
         "a quote to end on",
         "a last line"
       ],
-      "definition": "A quotation used as the last line of a piece to leave its idea with the reader.",
+      "definition": "A quote used as the last line of a piece to leave its idea with the reader.",
       "tests": [
         {
           "versus": "epigraph",

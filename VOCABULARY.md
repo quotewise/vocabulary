@@ -20,7 +20,7 @@ Credit line: "The Quote Vocabulary" by Quotewise, https://quotewise.io/vocabular
 - [Translation](#translations): [Translation](#translation), [Translator](#translator), [Literal translation](#literal-translation), [Free translation](#free-translation), [Self-translation](#self-translation), [Back-translation](#back-translation), [Machine translation](#machine-translation), [Uncredited translation](#uncredited-translation), [Translation provenance](#translation-provenance)
 - [Related sayings](#related-sayings): [Semantic equivalent](#semantic-equivalent), [Independent coinage](#independent-coinage), [Adaptation](#adaptation), [Inspired by](#inspired-by)
 - [People and origins](#people): [Originator](#originator), [Character](#character), [Tradition](#tradition), [Lore](#lore), [Collective](#collective), [Anonymous](#anonymous), [Unknown](#unknown), [Pen name](#pen-name), [Ghostwriter](#ghostwriter), [Relayer](#relayer)
-- [How errors spread](#errors): [Churchillian Drift](#churchillian-drift), [Quotation magnet](#quotation-magnet), [Matthew Effect](#matthew-effect), [Stigler's Law](#stigler-s-law), [Paraphrase hardening](#paraphrase-hardening)
+- [How errors start and spread](#errors): [Churchillian Drift](#churchillian-drift), [Quotation magnet](#quotation-magnet), [Matthew Effect](#matthew-effect), [Stigler's Law](#stigler-s-law), [Paraphrase hardening](#paraphrase-hardening), [Contextomy](#contextomy), [Fabricated quote](#fabricated-quote)
 - [Using a quote](#usage): [Epigraph](#epigraph), [Endograph](#endograph), [Borrowed authority](#borrowed-authority), [Evidence quote](#evidence-quote), [Counterpoint](#counterpoint), [Closer](#closer), [Pull quote](#pull-quote), [Credit line](#credit-line), [Citation](#citation)
 - [Sources](#sources)
 
@@ -53,7 +53,7 @@ Start at question 1 with the quote you have. The last two questions stand apart:
 7. Are there grounds to reject the credit? One fact can be enough, such as a word from after the speaker's time or their own denial. Without one, answer yes only if all of these hold: the line surfaced long after their death, no copy accounts for where it came from, and a search of their documented words does not find it.
    - Yes: go to question 8
    - No: go to question 9
-8. Does it look like a social-media-era fabrication: no trace before about 2008, and spread through websites and social posts?
+8. Does it look like a line made up in the social-media era: no trace before about 2008, and spread through websites and social posts?
    - Yes: **[Digital apocrypha](#digital-apocrypha)**
    - No: **[Apocryphal](#apocryphal)**
 9. Does evidence support two or more named speakers, with none ruled out?
@@ -267,7 +267,7 @@ The remark answers the news that Calvin Coolidge was dead. A 1936 book gives it 
 <a id="apocryphal"></a>
 ### Apocryphal
 
-The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a social-media-era fabrication.[^9]
+The evidence either rules the named speaker out or, taken together, gives no reason to believe the credit. No true source has been identified, and the line does not show the pattern of a line made up in the social-media era.[^9]
 
 **People also say:** "they never said it"; "a legend"; "too good to be true"; "probably made up long ago"
 
@@ -747,7 +747,7 @@ Bartlett's Familiar Quotations prints the line and says where it comes from: The
 <a id="quote-aggregator"></a>
 ### Quote aggregator
 
-A site, app or account that collects quotations in bulk and usually gives a name with no source.[^33][^34]
+A site, app or account that collects quotes in bulk and usually gives a name with no source.[^33][^34]
 
 **People also say:** "a quote site"; "one of those quote websites"; "quotes with no source"
 
@@ -874,6 +874,7 @@ A part taken from one longer passage, with its words unchanged.[^39]
 
 - From [Elision](#elision): An excerpt takes a piece. An elision is a cut inside the piece.
 - From [Composite](#composite): An excerpt comes from one passage. A composite joins several.
+- From [Contextomy](#contextomy): An excerpt keeps the meaning the line has in its passage. Contextomy changes it.
 
 **What to tell people:** Check that the part means the same alone as it does in the passage, and link to the whole passage if you can.
 
@@ -1678,9 +1679,9 @@ Johnson said it in conversation. We have it because James Boswell wrote it down,
 [Back to contents](#contents)
 
 <a id="errors"></a>
-## How errors spread
+## How errors start and spread
 
-Named patterns that put the wrong name or wording on a line.
+Named patterns that put the wrong name, wording or meaning on a line.
 
 <a id="churchillian-drift"></a>
 ### Churchillian Drift
@@ -1692,7 +1693,7 @@ The way a line moves from a lesser-known originator to a more famous person whos
 **How to tell it apart**
 
 - From [Quotation magnet](#quotation-magnet): Drift is the movement. The magnet is the person it moves to.
-- From [Matthew Effect](#matthew-effect): Churchillian Drift is about quotations. The Matthew Effect is about credit in general.
+- From [Matthew Effect](#matthew-effect): Churchillian Drift is about quotes. The Matthew Effect is about credit in general.
 
 **What to tell people:** Treat a perfect match between a line and a famous personality as a reason to check it.
 
@@ -1745,7 +1746,7 @@ The tendency of people who are already well known to receive more credit than le
 
 **How to tell it apart**
 
-- From [Churchillian Drift](#churchillian-drift): The Matthew Effect explains why drift happens. It covers science, art and business as well as quotations.
+- From [Churchillian Drift](#churchillian-drift): The Matthew Effect explains why drift happens. It covers science, art and business as well as quotes.
 - From [Stigler's Law](#stigler-s-law): The Matthew Effect says who gains the credit. Stigler's Law says the originator seldom does.
 
 **What to tell people:** Use it to explain a pattern of credit, not as evidence about one line.
@@ -1818,6 +1819,67 @@ In 1976 Bob Samples summed up what he took to be Einstein's view, without quotat
 - [Quote Investigator: The Intuitive Mind Is a Sacred Gift](https://quoteinvestigator.com/2013/09/18/intuitive-mind/)
 - [The quote on Quotewise](https://quotewise.io/q/xy45gb/)
 
+---
+
+<a id="contextomy"></a>
+### Contextomy
+
+Cutting a person's real words away from the passage that explains them, so that they give a false idea of what the person meant.[^84][^85][^86]
+
+**People also say:** "quoted out of context"; "quote mining"; "they left out the next sentence"
+
+**How to tell it apart**
+
+- From [Excerpt](#excerpt): Every excerpt leaves something out. Read the line with the missing sentences back in. If a fair reader would now take it to mean something else, it is contextomy.
+- From [Misquotation](#misquotation): In contextomy every word can be exact, because the cut is around the line. If words are cut or changed inside the line, it is a misquotation.
+- From [Direct](#direct): Contextomy does not change the attribution type. The words are still the speaker's, and the credit stays direct if a primary source is documented. The meaning is what is wrong.
+
+**What to tell people:** Keep the credit, give the sentences that were left out, and say what the person meant. Do not use the short version as evidence of their view.
+
+**Example**
+
+> This would be the best of all possible Worlds, if there were no Religion in it
+>
+> Credited to John Adams
+
+Adams wrote this to Thomas Jefferson in 1817 as something he had often been tempted to say. In the next sentence he called the thought fanatical, and he went on: "Without Religion this World would be Something not fit to be mentioned in polite Company, I mean Hell."
+
+- [Founders Online: John Adams to Thomas Jefferson, 19 April 1817](https://founders.archives.gov/documents/Jefferson/03-11-02-0236)
+- [The short version on Quotewise](https://quotewise.io/q/ev9deh/)
+- [The longer passage on Quotewise](https://quotewise.io/q/hx7mtp/)
+
+**Used differently elsewhere:** Boller and George use the word for a cut made on purpose. Here, the effect on the meaning is enough, because the reason for a cut can seldom be shown.
+
+---
+
+<a id="fabricated-quote"></a>
+### Fabricated quote
+
+Words that someone made up and knowingly passed off as another person's.[^87][^88]
+
+**People also say:** "a made-up quote"; "a fake quote"; "putting words in someone's mouth"
+
+**How to tell it apart**
+
+- From [Apocryphal](#apocryphal): Apocryphal rejects the credit without saying how the line began. Fabricated also says that someone made it up on purpose, so it needs evidence of that, such as an admission.
+- From [Misattribution](#misattribution): Fabricated says how the line was made. It does not replace the attribution type. If the person who made it up is known, the type is misattribution. If not, it is apocryphal or digital apocrypha.
+- From [Ghostwriter](#ghostwriter): A ghostwriter has the speaker's agreement. Someone who fabricates a quote does not.
+- From [Paraphrase hardening](#paraphrase-hardening): Paraphrase hardening begins with an honest summary. No one set out to deceive.
+
+**What to tell people:** Say that the line was made up, by whom, and how that is known. If nothing shows that it was done on purpose, give only the attribution type.
+
+**Example**
+
+> There is much that divides us, but I believe the world breathes easier because we are talking here together.
+>
+> Credited to Ronald Reagan
+
+Larry Speakes, Reagan's spokesman, told reporters that Reagan had said this to Mikhail Gorbachev in Geneva in 1985. In his 1988 memoir Speakes wrote that he had an aide draft it and then polished it himself. Reagan said he had not known until the book came out. The true source is known, so the attribution type is misattribution.
+
+- [Los Angeles Times, 12 April 1988: Speakes Relates How He Made Up Reagan Quotes](https://www.latimes.com/archives/la-xpm-1988-04-12-mn-789-story.html)
+- [UPI, 13 April 1988: Reagan says he didn't know of phony quotes](https://www.upi.com/Archives/1988/04/13/Reagan-says-he-didnt-know-of-phony-quotes/8126576907200)
+- [The quote on Quotewise](https://quotewise.io/q/cz2krf/)
+
 [Back to contents](#contents)
 
 <a id="usage"></a>
@@ -1828,7 +1890,7 @@ The job a quote does in a piece of writing, and how to credit it.
 <a id="epigraph"></a>
 ### Epigraph
 
-A quotation set at the head of a book, chapter or article to open its question or theme.[^84][^85]
+A quotation set at the head of a book, chapter or article to open its question or theme.[^89][^90]
 
 **People also say:** "the quote at the start of a book"; "a quote above the first chapter"
 
@@ -1856,7 +1918,7 @@ Ernest Hemingway put Donne's passage at the front of For Whom the Bell Tolls (19
 <a id="endograph"></a>
 ### Endograph
 
-A quotation set inside the body of a work, where one writer quotes another in the running text.[^86][^87][^88]
+A quotation set inside the body of a work, where one writer quotes another in the running text.[^91][^92][^93]
 
 **People also say:** "a quote in the middle of a chapter"; "a quote inside the text"; "one author quoting another"
 
@@ -1890,7 +1952,7 @@ Martin Luther King Jr. quotes the line inside his "Letter from a Birmingham Jail
 <a id="borrowed-authority"></a>
 ### Borrowed authority
 
-A quotation used because the reader trusts the speaker on this subject.[^89][^90]
+A quote used because the reader trusts the speaker on this subject.[^94][^95]
 
 **People also say:** "a big name to back me up"; "an expert who agrees"
 
@@ -1915,7 +1977,7 @@ An editor who puts this in a style guide is relying on Strunk's standing as the 
 <a id="evidence-quote"></a>
 ### Evidence quote
 
-A quotation from someone who was there, or who did the thing, used to show what happened.[^91]
+A quote from someone who was there, or who did the thing, used to show what happened.[^96]
 
 **People also say:** "someone who was there"; "a first-hand account"
 
@@ -1944,7 +2006,7 @@ A history of Apollo 13 quotes it to show what the crew reported, and when. It wo
 <a id="counterpoint"></a>
 ### Counterpoint
 
-A quotation that puts the strongest fair version of the view a piece argues against.[^92]
+A quote that puts the strongest fair version of the view a piece argues against.[^97]
 
 **People also say:** "a quote that disagrees"; "the other side"
 
@@ -1970,7 +2032,7 @@ A writer arguing that good thinkers are consistent could quote Whitman against t
 <a id="closer"></a>
 ### Closer
 
-A quotation used as the last line of a piece to leave its idea with the reader.[^93]
+A quote used as the last line of a piece to leave its idea with the reader.[^98]
 
 **People also say:** "a quote to end on"; "a last line"
 
@@ -1996,7 +2058,7 @@ A speaker could end a thank-you talk to volunteers on this question.
 <a id="pull-quote"></a>
 ### Pull quote
 
-A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^94]
+A short passage taken from a piece and set in large type inside the same piece to draw the reader in.[^99]
 
 **People also say:** "the big quote in the middle of an article"; "a highlighted line"
 
@@ -2022,7 +2084,7 @@ A magazine that reprinted Ulrich's article could set this sentence in large type
 <a id="credit-line"></a>
 ### Credit line
 
-The short line shown with a quote that says who said it and, at its best, where and when.[^95]
+The short line shown with a quote that says who said it and, at its best, where and when.[^100]
 
 **People also say:** "the name under the quote"; "the dash and the name"; "how do I credit it"
 
@@ -2048,7 +2110,7 @@ A good credit line for it: Samuel Johnson, quoted in James Boswell, The Life of 
 <a id="citation"></a>
 ### Citation
 
-A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^96]
+A reference to a source written in a set style, such as MLA, Chicago or APA, so that a reader can find the source.[^101]
 
 **People also say:** "a footnote"; "how do I cite this"; "MLA, Chicago or APA"
 
@@ -2161,16 +2223,21 @@ In MLA style, the list of works cited has "Woolf, Virginia. A Room of One's Own.
 [^81]: Merton traced a quotation too. He wrote that the line about the shoulders of giants "became Newton's own, not because he deliberately made it so but because admirers of Newton made it so". Read as quoted by Ralph Keyes in The Quote Verifier (2006), p. xiii.
 [^82]: Stephen M. Stigler, "Stigler's Law of Eponymy" (1980): "No scientific discovery is named after its original discoverer." Stigler credits the ideas in the paper to Robert K. Merton. <https://doi.org/10.1111/j.2164-0947.1980.tb02775.x>
 [^83]: Origin not known. A few recent web pages use the phrase.
-[^84]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
-[^85]: An epigraph can move the credit. Bernard Darwin recalled that Thomas Osbert Mordaunt had "to endure the attribution of his lines to Sir Walter Scott, who in pure innocency put them at the head of a chapter". Introduction (1941) to The Oxford Dictionary of Quotations, in the 8th ed. (2014), p. xxi.
-[^86]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
-[^87]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
-[^88]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
-[^89]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
-[^90]: Paul F. Boller Jr. and John George describe the habit: people "quote a highly esteemed authority—Jefferson, Lincoln, Emerson—in order to bolster their own position". They Never Said It (1989), p. vii.
-[^91]: The name is ours, for a common practice.
-[^92]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
-[^93]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
-[^94]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
-[^95]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
-[^96]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
+[^84]: Coined by Milton Mayer. Matthew S. McGlone cites a 1966 work by Mayer, but Wiktionary lists an earlier use, in Mayer's What Can a Man Do? (1964), p. 33. We have not seen either book. <https://en.wiktionary.org/wiki/contextomy>
+[^85]: McGlone defines it as excerpting "in a way that distorts the source's intended meaning". He reports that the false impression can last after the context is restored. "Contextomy: The Art of Quoting Out of Context", Media, Culture & Society 27 (2005). <https://www.researchgate.net/publication/249723004_Contextomy_The_art_of_quoting_out_of_context>
+[^86]: Paul F. Boller Jr. and John George give Adams on religion as their example. Adams made the statement, they write, "but only to repudiate it". They Never Said It (1989), pp. viii and 3.
+[^87]: Origin of the phrase not known. Merriam-Webster.com, "fabricate", sense 1b: "to make up for the purpose of deception". <https://www.merriam-webster.com/dictionary/fabricate>
+[^88]: Paul F. Boller Jr. and John George draw the same line, between "misquotations and misattributions (usually unintentional)" and "deliberate forgeries". They Never Said It (1989), p. x.
+[^89]: Merriam-Webster.com, "epigraph", sense 2: "a quotation set at the beginning of a literary work or one of its divisions to suggest its theme". <https://www.merriam-webster.com/dictionary/epigraph>
+[^90]: An epigraph can move the credit. Bernard Darwin recalled that Thomas Osbert Mordaunt had "to endure the attribution of his lines to Sir Walter Scott, who in pure innocency put them at the head of a chapter". Introduction (1941) to The Oxford Dictionary of Quotations, in the 8th ed. (2014), p. xxi.
+[^91]: Coined at Quotewise in July 2026 to pair with "epigraph". It joins the Greek éndon (ἔνδον), "within", to gráphein (γράφειν), "to write", so it means "written within". The first part has nothing to do with the English word "end". For éndon, see Wiktionary, "endo-". <https://en.wiktionary.org/wiki/endo->
+[^92]: Merriam-Webster.com, "-graph": from the Greek graphein, "to write". <https://www.merriam-webster.com/dictionary/-graph>
+[^93]: Wiktionary, "endograph", for the use in mathematics. <https://en.wiktionary.org/wiki/endograph>
+[^94]: Origin of the phrase not known. The argument behind it is old: John Locke wrote that it "may be called argumentum ad verecundiam". An Essay Concerning Human Understanding, IV.xvii.19. <https://freddoso.com//courses/439/locke0417.htm>
+[^95]: Paul F. Boller Jr. and John George describe the habit: people "quote a highly esteemed authority—Jefferson, Lincoln, Emerson—in order to bolster their own position". They Never Said It (1989), p. vii.
+[^96]: The name is ours, for a common practice.
+[^97]: Merriam-Webster.com, "counterpoint": "a complementing or contrasting item : opposite". The word comes from music. <https://www.merriam-webster.com/dictionary/counterpoint>
+[^98]: Origin of this use not known. Journalists call the last line of a story the "kicker", whether or not it is a quotation. <https://www.poynter.org/reporting-editing/2025/journalism-words-reporting-terms-off-the-record/>
+[^99]: Merriam-Webster.com, "pull quote". <https://www.merriam-webster.com/dictionary/pull-quote>
+[^100]: Merriam-Webster.com, "credit line", sense 2: "a line, note, or name that acknowledges the source of an item". <https://www.merriam-webster.com/dictionary/credit%20line>
+[^101]: Merriam-Webster.com, "citation". <https://www.merriam-webster.com/dictionary/citation>
