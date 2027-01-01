@@ -11,7 +11,7 @@ def make_term(id, **over):
         "id": id, "term": id.title(), "group": "g", "everyday_phrases": ["so-called " + id],
         "definition": f"What {id} means.", "tests": [], "tell_user": "Say so.",
         "example": {"text": "Hello.", "credited_to": "A. Person", "why": "It fits.", "sources": []},
-        "quotewise_labels": [], "quotewise_term": False, "other_usage": "",
+        "quotewise_labels": [], "quotewise_term": False, "other_usage": "", "wikidata": None,
         "footnotes": [{"text": f"Source for {id}.", "url": "https://example.org/" + id}],
         "retired": False, "replaced_by": None, **over,
     }  # fmt: skip
@@ -50,6 +50,14 @@ class BuildTest(unittest.TestCase):
         md = render(data)
         self.assertIn("**Our own term.** Quotewise label: `x`", md)
         self.assertIn("**Our own term.** Quotewise has no stored label for it.", md)
+
+    def test_wikidata_item_is_linked_with_how_well_it_fits(self):
+        data = copy.deepcopy(DATA)
+        data["terms"][0]["wikidata"] = {"id": "Q5", "label": "human", "match": "closeMatch"}
+        data["terms"][1]["wikidata"] = {"id": "Q386724", "label": "work", "match": "broadMatch"}
+        md = render(data)
+        self.assertIn("[human (Q5)](https://www.wikidata.org/wiki/Q5), a close match.", md)
+        self.assertIn("[work (Q386724)](https://www.wikidata.org/wiki/Q386724), which is broader.", md)
 
     def test_unknown_term_is_named(self):
         data = copy.deepcopy(DATA)

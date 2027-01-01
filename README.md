@@ -17,6 +17,8 @@ Give either file to an AI assistant, link to a term, or build the labels into yo
 
 A term's `id` is permanent and is never reused for another term. If a term is retired, its entry stays and names its replacement.
 
+Where a Wikidata item fits a term, `wikidata` gives it. `match` is the [SKOS](https://www.w3.org/TR/skos-reference/#mapping) name for the fit: `closeMatch`, or `broadMatch` when the Wikidata item covers more than our term does.
+
 ## License and credit
 
 Use these terms freely. If you reuse our wording, credit us; if you adapt it, share it under the same license: [CC BY-SA 4.0](LICENSE).

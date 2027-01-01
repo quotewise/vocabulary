@@ -304,6 +304,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "The types answer one question, what the evidence says about the speaker, and follow the attribution whitepaper by Quotewise. \"Direct\" is an ordinary word, and we know of no single origin for this use.",
@@ -363,6 +364,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Simple English Wikiquote needs only that \"many people believe\" the quote is from that person. Here, someone must have looked at the evidence. The Yale Book of Quotations (2006, p. xxii) keeps \"Attributed in\" for cases with \"substantial reason to doubt that the author actually wrote or said the item in question\". Here, the word does not signal that much doubt.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "English Wikiquote uses the word in the same way: \"Quotes sourced to a reputable secondary publication but not to an original work appear in an 'Attributed' section.\"",
@@ -418,6 +420,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known.",
@@ -485,6 +488,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"paraphrase\": \"a restatement of a text, passage, or work giving the meaning in another form\".",
@@ -541,6 +545,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Walter Kaufmann used \"composite quotations\" for the practice in \"The Hegel Myth and Its Method\": \"Sentences are picked out of various contexts, often out of different books, and arranged so that they seem more or less continuous\". It is the earliest use we found, not a proven first.",
@@ -595,6 +600,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known. We found no published definition for quotations.",
@@ -650,6 +656,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Dictionaries use the word for anything of doubtful authenticity, and The Oxford Dictionary of Quotations (8th ed., 2014, p. xxvi) writes \"perhaps apocryphal\" where authenticity \"is doubted\". Here, doubt is not enough: there must be grounds to reject the credit, and no known true source.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"apocryphal\", sense 1: \"of doubtful authenticity : spurious\".",
@@ -704,6 +711,7 @@
       ],
       "quotewise_term": true,
       "other_usage": "Scholars of games and online fiction have used the phrase for stories outside an official canon. That is a different meaning.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "We found no earlier source for the term in this sense.",
@@ -765,6 +773,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "English Wikiquote also accepts \"an unsuccessful search for evidence\" as grounds, and does not require the true source. It does require a verifiable source showing that someone made the wrong credit. Here, a failed search alone leaves the quote attributed, and a quote whose true source is unknown is apocryphal or digital apocrypha.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"misattribute\": \"to attribute wrongly\".",
@@ -820,6 +829,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "The folklorist Archer Taylor held that the definition of a proverb is \"too difficult to repay the undertaking\". This entry defines a label for credit, not the proverb itself.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Wolfgang Mieder (1985) calls a proverb \"a short, generally known sentence of the folk\" that is \"handed down from generation to generation\". Read as quoted by Damien Villers in Proverbium.",
@@ -869,6 +879,7 @@
       "quotewise_labels": [],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "An ordinary word. Its use here as a declared research state is ours.",
@@ -919,6 +930,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "The W3C's PROV standard asks for knowledge recorded at the time, \"without benefit from hindsight\". Archivists also accept an eyewitness's later recollection, and so does this entry when the speaker is the eyewitness.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Society of American Archivists, Dictionary of Archives Terminology, \"primary source\": \"material that contains firsthand accounts of events and that was created contemporaneous to those events or later recalled by an eyewitness\".",
@@ -963,6 +975,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Society of American Archivists, Dictionary of Archives Terminology, \"secondary source\".",
@@ -1009,6 +1022,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "The Oxford English Dictionary asks contributors for \"earlier (antedating) evidence\" of words. Quotation research uses the same method.",
@@ -1067,6 +1081,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"corroborate\": \"to support or help prove with evidence or authority\".",
@@ -1121,6 +1136,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Dictionaries use \"refute\" for proving something wrong. Here it also covers evidence that weakens a credit without settling it.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"refute\": \"to prove wrong by argument or evidence\".",
@@ -1171,6 +1187,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Genealogists use the same term. Thomas W. Jones: \"A search that yields no useful evidence; compare with negative evidence\".",
@@ -1225,6 +1242,7 @@
       ],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Our own phrase, from the Quotewise attribution methodology.",
@@ -1275,6 +1293,7 @@
       ],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Our own phrase, from the Quotewise attribution methodology.",
@@ -1329,6 +1348,7 @@
       ],
       "quotewise_term": true,
       "other_usage": "The Chicago Manual of Style writes \"quoted in\" where APA Style writes \"as cited in\".",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "The name is ours. The practice is old: APA Style tells writers to name the primary source and write \"as cited in\" the work they used, and some citation guides mark an unseen source \"non vidi\" (not seen).",
@@ -1379,6 +1399,7 @@
       ],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "An ordinary word. Its use for a recorded appearance of a quote is ours; we know of no earlier origin.",
@@ -1428,6 +1449,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"compendium\", sense 2b: \"collection, compilation\".",
@@ -1476,6 +1498,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"aggregator\": \"someone or something that gathers together materials from a variety of sources\". Origin of the full phrase not known.",
@@ -1531,6 +1554,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"verbatim\": \"in the exact words : word for word\".",
@@ -1583,6 +1607,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"misquotation\": \"the act or an instance of quoting something or someone incorrectly\".",
@@ -1637,6 +1662,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Merriam-Webster describes a variant as varying from a standard form. Textual editors use it for any difference between texts, as this entry does.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Modern Language Association, Guidelines for Editors of Scholarly Editions, glossary, \"variants\": \"Textual differences between two or more texts.\"",
@@ -1691,6 +1717,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Merriam-Webster does not require the words to be unchanged. Archivists do, and so does this entry.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Society of American Archivists, Dictionary of Archives Terminology, \"excerpt\": \"A portion of a larger work reproduced without change to the content.\"",
@@ -1739,6 +1766,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"elision\", sense 2: \"the act or an instance of omitting something\".",
@@ -1789,6 +1817,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "W3C, PROV-DM: \"A revision is a derivation for which the resulting entity is a revised version of some original.\"",
@@ -1839,6 +1868,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Some editors also weigh style. Gyles Brandreth, in the Oxford Dictionary of Humorous Quotations (5th ed., 2013, p. xi), picks \"the version we most trust and the one that best expresses the idea involved\". Here, only the evidence decides.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of the phrase not known. Editors of printed texts have a related idea, the \"copy-text\", a term W. W. Greg credits to R. B. McKerrow's edition of Nashe. A copy-text is the base an editor starts from and may depart from.",
@@ -1885,6 +1915,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of the phrase not known. The MLA Style Center covers how to punctuate \"a quotation within a quotation\".",
@@ -1940,6 +1971,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"translation\": \"a rendering from one language into another\".",
@@ -1987,6 +2019,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"translator\": \"one that translates or renders from one language or system to another\".",
@@ -2030,6 +2063,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "SIL Glossary of Linguistic Terms, citing Larson 1984: \"a translation that follows closely the form of the source language\".",
@@ -2078,6 +2112,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "John Dryden, preface to Ovid's Epistles (1680), calls this \"Paraphrase, or Translation with Latitude\", in which the author's \"words are not so strictly follow'd as his sense\".",
@@ -2125,6 +2160,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Rainier Grutman, \"Self-translation\", Routledge Encyclopedia of Translation Studies, 2nd ed. (2009), p. 257, as quoted in the journal TTR: \"the act of translating one's own writings into another language and the result of such an undertaking\".",
@@ -2172,6 +2208,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Wiktionary, \"back-translation\": \"The process of translating a previously translated document back into the original language.\"",
@@ -2219,6 +2256,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"machine translation\": \"automatic translation from one language to another\".",
@@ -2270,6 +2308,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known.",
@@ -2313,6 +2352,7 @@
       "quotewise_labels": [],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Our own phrase. The advice to mark your own translation agrees with the MLA Style Center, which asks for \"my trans.\" in the citation.",
@@ -2371,6 +2411,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known.",
@@ -2420,6 +2461,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known.",
@@ -2474,6 +2516,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"adaptation\": \"something that is adapted\", and specifically \"a composition rewritten into a new form\".",
@@ -2528,6 +2571,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"inspire\": \"if we say that something has inspired an emotion, thought, or idea, we are saying that it somehow had a part in its coming to be.\"",
@@ -2582,6 +2626,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"originator\": \"someone or something that originates or gives rise to something\".",
@@ -2640,6 +2685,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": {
+        "id": "Q5",
+        "label": "human",
+        "match": "closeMatch"
+      },
       "footnotes": [
         {
           "text": "An ordinary word. IFLA Library Reference Model (2017), \"Person\": \"An individual human being\". It asks for \"general acceptance of their probable historicity\", not strict proof, and leaves out fictional figures such as Kermit the Frog.",
@@ -2690,6 +2740,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": {
+        "id": "Q95074",
+        "label": "fictional character",
+        "match": "closeMatch"
+      },
       "footnotes": [
         {
           "text": "An ordinary word. For the difference between a character's view and the writer's, see Quote Investigator on a line from Somerset Maugham: \"it was spoken by a character in his novel\" and \"may not reflect Maugham's personal viewpoint\".",
@@ -2748,6 +2803,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "The study of such sayings took its English name in 1846, when William Thoms coined \"folk-lore\" in a letter to The Athenaeum.",
@@ -2794,6 +2850,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"lore\": \"traditional knowledge or belief\".",
@@ -2848,6 +2905,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "Library catalogs put organizations and collectives in one class, the collective agent.",
+      "wikidata": {
+        "id": "Q43229",
+        "label": "organization",
+        "match": "closeMatch"
+      },
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"organization\", sense 2b: \"an administrative and functional structure (such as a business or a political party)\".",
@@ -2902,6 +2964,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": {
+        "id": "Q16334295",
+        "label": "group of humans",
+        "match": "broadMatch"
+      },
       "footnotes": [
         {
           "text": "IFLA Library Reference Model (2017), \"Collective Agent\": \"A gathering or organization of persons bearing a particular name and capable of acting as a unit\".",
@@ -2960,6 +3027,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "In library catalogs, every distinct creation is a work, whoever made it. As a kind of originator, a work is a creation that gets the credit itself.",
+      "wikidata": {
+        "id": "Q386724",
+        "label": "work",
+        "match": "broadMatch"
+      },
       "footnotes": [
         {
           "text": "IFLA Library Reference Model (2017), \"Work\": \"The intellectual or artistic content of a distinct creation\".",
@@ -3010,6 +3082,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "In computing, an AI agent is a system that carries out tasks with little supervision. APA and MLA do not treat an AI as an author: APA credits its maker, and MLA names no author. Here, the system is named so that readers know where the words came from.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of the phrase not known. Merriam-Webster.com, \"agentic\": an AI system \"that acts autonomously or with little human supervision\".",
@@ -3068,6 +3141,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "Merriam-Webster treats \"anonymous\" as covering any unknown author. Style guides keep it for works signed that way. Here, it means that research was done and found no author.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Thompson Rivers University Library's Chicago guide separates a work signed \"Anonymous\" from one whose author is unknown.",
@@ -3114,6 +3188,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Thompson Rivers University Library's Chicago guide separates a work signed \"Anonymous\" from one whose author is unknown. The research test used here is ours.",
@@ -3168,6 +3243,11 @@
       ],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": {
+        "id": "Q127843",
+        "label": "pen name",
+        "match": "closeMatch"
+      },
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"pen name\": \"an author's pseudonym\".",
@@ -3215,6 +3295,11 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": {
+        "id": "Q623386",
+        "label": "ghostwriter",
+        "match": "closeMatch"
+      },
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"ghostwrite\": \"to write (a speech, a book, etc.) for another who is the presumed or credited author\".",
@@ -3267,6 +3352,7 @@
       "quotewise_labels": [],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "An ordinary word. Its use for this part in a quote's history is ours.",
@@ -3318,6 +3404,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Coined by Nigel Rees in the preface to Quote... Unquote 3 (1983). Traced by Garson O'Toole, Quote Investigator, 2019.",
@@ -3373,6 +3460,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Coined by Fred Shapiro, editor of The Yale Book of Quotations, according to Grammarphobia (2013). We have not found Shapiro's first use.",
@@ -3424,6 +3512,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "Merton named the effect for credit in science. Using the name for quotations is an extension.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Named by Robert K. Merton in \"The Matthew Effect in Science\", Science 159 (1968), after a verse in the Gospel of Matthew.",
@@ -3479,6 +3568,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "The law is about scientific discoveries. Its use for quotations is an extension.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Stephen M. Stigler, \"Stigler's Law of Eponymy\" (1980): \"No scientific discovery is named after its original discoverer.\" Stigler credits the ideas in the paper to Robert K. Merton.",
@@ -3526,6 +3616,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin not known. A few recent web pages use the phrase.",
@@ -3582,6 +3673,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "Boller and George use the word for a cut made on purpose. Here, the effect on the meaning is enough, because the reason for a cut can seldom be shown.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Coined by Milton Mayer. Matthew S. McGlone cites a 1966 work by Mayer, but Wiktionary lists an earlier use, in Mayer's What Can a Man Do? (1964), p. 33. We have not seen either book.",
@@ -3650,6 +3742,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of the phrase not known. Merriam-Webster.com, \"fabricate\", sense 1b: \"to make up for the purpose of deception\".",
@@ -3705,6 +3798,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"epigraph\", sense 2: \"a quotation set at the beginning of a literary work or one of its divisions to suggest its theme\".",
@@ -3769,6 +3863,7 @@
       "quotewise_labels": [],
       "quotewise_term": true,
       "other_usage": "In mathematics, an endograph is the set of points on or below the graph of a function, also called a hypograph.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Coined at Quotewise in July 2026 to pair with \"epigraph\". It joins the Greek éndon (ἔνδον), \"within\", to gráphein (γράφειν), \"to write\", so it means \"written within\". The first part has nothing to do with the English word \"end\". For éndon, see Wiktionary, \"endo-\".",
@@ -3816,6 +3911,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of the phrase not known. The argument behind it is old: John Locke wrote that it \"may be called argumentum ad verecundiam\". An Essay Concerning Human Understanding, IV.xvii.19.",
@@ -3867,6 +3963,7 @@
       "quotewise_labels": [],
       "quotewise_term": true,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "The name is ours, for a common practice.",
@@ -3910,6 +4007,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"counterpoint\": \"a complementing or contrasting item : opposite\". The word comes from music.",
@@ -3953,6 +4051,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Origin of this use not known. Journalists call the last line of a story the \"kicker\", whether or not it is a quotation.",
@@ -3996,6 +4095,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"pull quote\".",
@@ -4040,6 +4140,7 @@
       "quotewise_labels": [],
       "quotewise_term": false,
       "other_usage": "",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"credit line\", sense 2: \"a line, note, or name that acknowledges the source of an item\".",
@@ -4086,6 +4187,7 @@
       ],
       "quotewise_term": false,
       "other_usage": "\"Citation\" can also mean the act of quoting, or the quoted passage. Here, it means only the formatted reference.",
+      "wikidata": null,
       "footnotes": [
         {
           "text": "Merriam-Webster.com, \"citation\".",

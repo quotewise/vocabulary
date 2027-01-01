@@ -1446,6 +1446,8 @@ Lincoln said this in his second inaugural address, on 4 March 1865. One document
 - [National Park Service: the speech and its date](https://www.nps.gov/linc/learn/historyculture/lincoln-second-inaugural.htm)
 - [The quote on Quotewise](https://quotewise.io/q/aj3x6i/)
 
+**On Wikidata:** [human (Q5)](https://www.wikidata.org/wiki/Q5), a close match.
+
 **Quotewise label:** `person`
 
 ---
@@ -1474,6 +1476,8 @@ Atticus says it to his daughter Scout in chapter 3. A full credit names the char
 
 - [SparkNotes: Atticus Finch quotes](https://www.sparknotes.com/lit/mocking/quotes/character/atticus/)
 - [The quote on Quotewise](https://quotewise.io/q/u7gbck/)
+
+**On Wikidata:** [fictional character (Q95074)](https://www.wikidata.org/wiki/Q95074), a close match.
 
 **Quotewise label:** `character`
 
@@ -1565,6 +1569,8 @@ Representatives from all regions of the world drafted the Universal Declaration 
 
 **Used differently elsewhere:** Library catalogs put organizations and collectives in one class, the collective agent.
 
+**On Wikidata:** [organization (Q43229)](https://www.wikidata.org/wiki/Q43229), a close match.
+
 **Quotewise label:** `organization`
 
 ---
@@ -1593,6 +1599,8 @@ A named group whose members can be listed and which is credited as one voice, su
 Seventeen named people signed the manifesto and speak in it as "we."
 
 - [Manifesto for Agile Software Development](https://agilemanifesto.org/)
+
+**On Wikidata:** [group of humans (Q16334295)](https://www.wikidata.org/wiki/Q16334295), which is broader.
 
 **Quotewise label:** `collective`
 
@@ -1626,6 +1634,8 @@ Scholars trace Genesis to three literary traditions that hold much older oral an
 - [The longer passage on Quotewise](https://quotewise.io/q/riw93r/)
 
 **Used differently elsewhere:** In library catalogs, every distinct creation is a work, whoever made it. As a kind of originator, a work is a creation that gets the credit itself.
+
+**On Wikidata:** [work (Q386724)](https://www.wikidata.org/wiki/Q386724), which is broader.
 
 **Quotewise label:** `work`
 
@@ -1746,6 +1756,8 @@ George Eliot was the pen name of Mary Ann Evans. The line is in chapter 72 of Mi
 - [Wikipedia: George Eliot](https://en.wikipedia.org/wiki/George_Eliot)
 - [The quote on Quotewise](https://quotewise.io/q/jqex3m/)
 
+**On Wikidata:** [pen name (Q127843)](https://www.wikidata.org/wiki/Q127843), a close match.
+
 **Quotewise label:** `pen_name_of`
 
 ---
@@ -1774,6 +1786,8 @@ Reagan said it in Berlin in 1987. Peter Robinson has described being assigned to
 
 - [Peter Robinson, "Tear Down This Wall," National Archives, Prologue, Summer 2007](https://www.archives.gov/publications/prologue/2007/summer/berlin.html)
 - [The quote on Quotewise](https://quotewise.io/q/kpyiw8/)
+
+**On Wikidata:** [ghostwriter (Q623386)](https://www.wikidata.org/wiki/Q623386), a close match.
 
 ---
 

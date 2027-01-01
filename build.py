@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
+WIKIDATA_MATCH = {"closeMatch": "a close match", "broadMatch": "which is broader"}
 
 
 def check(data):
@@ -68,6 +69,9 @@ def render_term(t, names, first_note):
         out += [f"- {link(s['url'], s['title'])}" for s in e["sources"]] + [""]
     if t["other_usage"]:
         out += [f"**Used differently elsewhere:** {t['other_usage']}", ""]
+    if w := t["wikidata"]:
+        item = link(f"https://www.wikidata.org/wiki/{w['id']}", f"{w['label']} ({w['id']})")
+        out += [f"**On Wikidata:** {item}, {WIKIDATA_MATCH[w['match']]}.", ""]
     labels = ", ".join(f"`{x}`" for x in t["quotewise_labels"])
     if t["quotewise_term"]:
         label = f"Quotewise label: {labels}" if labels else "Quotewise has no stored label for it."
